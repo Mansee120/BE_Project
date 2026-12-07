@@ -43,7 +43,7 @@
     <td class="authors">Gr&eacute;goire Mialon, Cl&eacute;mentine Fourrier, Craig Swift, Thomas Wolf, Yann LeCun, Thomas Scialom</td>
     <td class="year">2023</td>
     <td class="gap">General-purpose English assistant benchmark with 466 real-world questions; tests reasoning, multimodality and tool use, but has no domain documents, no eligibility or entitlement reasoning, no verdict ground truth, and is not India-specific.</td>
-    <td class="sol">YojanaBench is a domain-specific benchmark built on real Indian welfare-scheme guideline PDFs with human-verified QA pairs, eligible/ineligible verdict references, and numerical entitlement targets — a task class GAIA does not cover.</td>
+    <td class="sol">YojanaBench is a domain-specific benchmark built on structured Indian welfare-scheme guideline documents (36 schemes rendered from the project&rsquo;s scheme schemas) with a 247-item QA set (56 hand-authored, 191 rule-derived), eligible/ineligible/needs_info verdict references, and numerical entitlement targets &mdash; a task class GAIA does not cover.</td>
   </tr>
 
   <tr>
@@ -97,7 +97,7 @@
     <td class="authors">Vaidheeswaran Vaishnav, Guru Omkar Nathan</td>
     <td class="year">2024</td>
     <td class="gap">Builds a RAG chatbot over 2,980 scraped government schemes and measures similarity, uncertainty and hallucination — but has no human-verified QA ground truth, no eligibility verdict labels, no entitlement computation checks, and no counterfactual/edge-case evaluation.</td>
-    <td class="sol">YojanaBench provides the missing evaluation standard: human-verified QA pairs and verdict references over 10&ndash;15 curated scheme guideline PDFs, with EM / F1 / verdict-accuracy / entitlement-error scoring and ablation of each agent.</td>
+    <td class="sol">YojanaBench provides the missing evaluation standard: a 247-item QA set (56 hand-authored, 191 rule-derived) and verdict references over 36 curated scheme guideline documents, with EM / F1 / verdict-accuracy / entitlement-error scoring and ablation of each agent.</td>
   </tr>
 
   <tr>

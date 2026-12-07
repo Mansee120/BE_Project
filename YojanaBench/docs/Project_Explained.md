@@ -66,15 +66,15 @@ files** are the knowledge the backend reads.
 This is the "study material" the system learns from and reasons over. It lives in
 the `data/` folder.
 
-- **`data/schemes/`** — 10 JSON files, one per scheme. Each file lists the rules:
+- **`data/schemes/`** — 36 JSON files, one per scheme. Each file lists the rules:
   who is eligible (conditions), how much benefit they get (formula), and which
   documents are required. Example: old-age pension needs age ≥ 60 and BPL status.
 
-- **`data/guidelines/`** — 10 text documents that look like official rulebooks.
+- **`data/guidelines/`** — 36 text documents that look like official rulebooks.
   They are split into small numbered pieces called **clauses** (e.g. `IGNOAPS-E1`).
   The system quotes these clauses as evidence for every decision.
 
-- **`data/cases/`** — 28 ready-made example applications (people) used for the live
+- **`data/cases/`** — 65 ready-made example applications (people) used for the live
   demo, so you can click an audit without typing anything.
 
 - **`data/qa/qa_benchmark.json`** — 100 test questions and their correct answers.

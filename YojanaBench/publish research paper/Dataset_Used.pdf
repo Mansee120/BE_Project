@@ -1,0 +1,756 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 87 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 86 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Mansee120/BE_Project/tree/main/YojanaBench/data)
+>> /Border [ 0 0 0 ] /Rect [ 208.0945 729.1508 425.2265 738.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Mansee120/BE_Project/blob/main/YojanaBench/docs/DATASET_README.md)
+>> /Border [ 0 0 0 ] /Rect [ 208.0945 713.5508 514.3289 723.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 208.0945 697.9508 379.5657 707.5508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.data.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 208.0945 682.3508 386.3677 691.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://dbtbharat.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 208.0945 666.7508 366.4937 676.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pib.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 208.0945 651.1508 333.5477 660.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Mansee120/BE_Project)
+>> /Border [ 0 0 0 ] /Rect [ 208.0945 635.5508 327.2169 645.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/premsargara/indian-government-beneficiary-schemes/data)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 441.6508 414.8485 451.2508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/premsargara/indian-government-beneficiary-schemes/data)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 432.0508 400.8949 441.6508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/jainamgada45/indian-government-schemes/data)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 406.8508 415.2817 416.4508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/jainamgada45/indian-government-schemes/data)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 397.2508 365.8437 406.8508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/ojaashampiholi/indian-government-schemes-data)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 372.0508 412.3177 381.6508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/ojaashampiholi/indian-government-schemes-data)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 362.4508 389.0769 372.0508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/nitishabharathi/indian-government-schemes)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 337.2508 415.2817 346.8508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.kaggle.com/datasets/nitishabharathi/indian-government-schemes)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 327.6508 367.5309 337.2508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.data.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 302.4508 413.6021 312.0508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.data.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 292.8508 296.5849 302.4508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 277.2508 397.9385 286.8508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 281.7953 267.6508 335.0105 277.2508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmfby.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 168.0508 366.3994 177.6508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmkisan.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 144.8508 373.9994 154.4508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmjdy.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 112.0508 365.9738 121.6508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.nabard.org/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 88.85079 360.0686 98.45079 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 
+  15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 
+  25 0 R 26 0 R 27 0 R ] /Contents 88 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 86 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.mudra.org.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 763.5508 365.9738 773.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://nrega.nic.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 740.3508 362.5994 749.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Prime+Minister%27s+Employment+Generation+Programme)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 707.5508 386.243 717.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmkusum.mnre.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 674.7508 398.0686 684.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.pmuy.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 641.9508 364.2866 651.5508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.standupmitra.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 618.7508 375.2686 628.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+35 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmfme.mofpi.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 595.5508 389.625 605.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+36 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://nfsa.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 562.7508 360.0686 572.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+37 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Ayushman+Bharat+Pradhan+Mantri+Jan+Arogya+Yojana+%28PM-JAY%29)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 529.9508 386.243 539.5508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+38 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Pradhan+Mantri+Awaas+Yojana+-+Gramin+%28PMAY-G%29)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 497.1508 386.243 506.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+39 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmaymis.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 464.3508 376.1046 473.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.jansuraksha.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 441.1508 386.6762 450.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.jansuraksha.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 408.3508 386.6762 417.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+42 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://eshram.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 385.1508 371.043 394.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Deendayal+Antyodaya+Yojana+-+National+Rural+Livelihoods+Mission)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 352.3508 386.243 361.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmsvanidhi.mohua.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 319.5508 409.4838 329.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmvishwakarma.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 286.7508 400.5994 296.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmmvy.wcd.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 263.5508 385.8174 273.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+47 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Integrated+Child+Development+Services)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 240.3508 386.243 249.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+48 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmposhan.education.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 217.1508 416.2554 226.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.pfrda.org.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 184.3508 361.7558 193.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+50 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Indira+Gandhi+National+Disability+Pension+Scheme)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 161.1508 386.243 170.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+51 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Indira+Gandhi+National+Old+Age+Pension+Scheme)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 128.3508 386.243 137.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+52 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Indira+Gandhi+National+Widow+Pension+Scheme)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 95.55079 386.243 105.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/Annots [ 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 
+  39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 
+  49 0 R 50 0 R 51 0 R 52 0 R ] /Contents 89 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 86 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+54 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pmkmy.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 763.5508 370.1918 773.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+55 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://swachhbharatmission.ddws.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 730.7508 438.6222 740.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+56 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Sukanya+Samriddhi+Yojana)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 707.5508 386.243 717.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+57 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholarships.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 684.3508 387.9378 693.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+58 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholarships.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 651.5508 387.9378 661.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+59 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.myscheme.gov.in/search?q=Deen+Dayal+Upadhyaya+Grameen+Kaushalya+Yojana)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 618.7508 386.243 628.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+60 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://jaljeevanmission.gov.in/)
+>> /Border [ 0 0 0 ] /Rect [ 323.315 585.9508 401.4506 595.5508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+61 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=%22Need+of+retrieval+augmented+generation+for+conversational+assistants+for+government+social+welfare+scheme+popularization%22)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 218.9508 438.0564 228.5508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+62 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=%22AI-driven+chatbot+for+government+scheme+accessibility+in+India+using+hybrid+retrieval-augmented+generation%22)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 193.7508 438.0564 203.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+63 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=%22AI-driven+welfare+scheme+recommendation+using+random+forest+and+RAG%22)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 168.5508 438.0564 178.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+64 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2606.08272)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 143.3508 445.246 152.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=site%3Apib.gov.in+PM-KISAN+AI+chatbot+2024)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 118.1508 422.8488 127.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+66 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=%22First+impressions+from+comparing+form-based+and+conversational+interfaces+for+public+service+access+in+India%22)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 102.5508 438.0564 112.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2508.21051)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 77.35079 445.246 86.95079 ] /Subtype /Link /Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/Annots [ 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 
+  64 0 R 65 0 R 66 0 R 67 0 R ] /Contents 90 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 86 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+69 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2509.00710)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 760.5508 445.246 770.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2311.12983)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 735.3508 445.246 744.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+71 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2007.00398)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 719.7508 445.246 729.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2309.16289)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 694.5508 445.246 704.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2308.11462)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 678.9508 445.246 688.5508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2312.10997)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 653.7508 445.246 663.3508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2402.01680)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 628.5508 445.246 638.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+76 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2503.03444)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 603.3508 445.246 612.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+77 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2508.20097)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 578.1508 445.246 587.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://arxiv.org/abs/2610.21314)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 562.5508 445.246 572.1508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+79 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.google.com/search?q=site%3Apib.gov.in+MuleHunter.AI+RBI+2025)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 537.3508 422.8488 546.9508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+80 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=%22Impact+assessment+of+the+Direct+Benefit+Transfer+scheme+in+India%3A+A+case+study+of+Haryana%22)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 512.1508 438.0564 521.7508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+81 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=%22Leveraging+artificial+intelligence+and+machine+learning+to+enhance+the+integrity+and+efficiency+of+India+social+protection+direct+benefit+transfer%22)
+>> /Border [ 0 0 0 ] /Rect [ 385.6772 486.9508 438.0564 496.5508 ] /Subtype /Link /Type /Annot
+>>
+endobj
+82 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Mansee120/BE_Project)
+>> /Border [ 0 0 0 ] /Rect [ 106.4399 451.4608 259.5831 461.3008 ] /Subtype /Link /Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/Annots [ 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 
+  79 0 R 80 0 R 81 0 R 82 0 R ] /Contents 91 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 86 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+84 0 obj
+<<
+/PageMode /UseNone /Pages 86 0 R /Type /Catalog
+>>
+endobj
+85 0 obj
+<<
+/Author (YojanaBench Project Team) /CreationDate (D:20261027075637+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261027075637+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Dataset Used and Project Objective - YojanaBench) /Trapped /False
+>>
+endobj
+86 0 obj
+<<
+/Count 5 /Kids [ 4 0 R 28 0 R 53 0 R 68 0 R 83 0 R ] /Type /Pages
+>>
+endobj
+87 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3461
+>>
+stream
+GauHN>EbO9(4OT5d%bg--AXai:S":oC8WDJ>Am5Qe\7tJ[RjtJ,j:9grI.7E%.-\$LYYQK%`m'YqS%%"OZBc<LRWdW%:a>Ef^%ESisr\*1@A9d]DIfJhS&dZapR1E%O5RSY4':M4sS,@?2"*g=8:@qX+L.u'uWkkR2]:(&;C\L0H^>h,:>UdbLr4`Xd%3'8PIp^YZsDK!gd&-/'7B+_ddFM'6pQl-cPU,48(e\hQY\JbHIWODe,!3fn-mNQ-cgGs3`Z6U.Es-<IU3)`BN)+8+nA2`pURH]3e*FIr4O3ik@3RqkI7b`d9L*!KR,C^hM=*"4mls3s(@oQ6"]+SllPHimF?d]aa^F1QNforXBKWK#06e#D)"6*bOG<b%B[XZP^tEWh*8BoD?[j!o@NAn[3'>`,<*F7UaoR4HF[npW3,ph%]4n<YinADM3=Db>PU73mB-oT1emEba1Z<`Kt*e2j1k<8Z&i"@%X:BAW[_.DKA/o(H1IGhW>#(i9_<>(hW,T[onT0g&u7CC3F_@&2nlFh-(g$0K$BUWnPOg@c`d/W%)"`8LAKOO.qe_Suo56Bio^8P''erp88V)gK1^9bN6"hmGY\!KhC%Q1=%6T&$+P&.nl07PM29/QmBeDZ]B5PkBO<K9'CDo`#Orh9Q[5P0F@0]N#M]/_L=S1E*@'d&g<r/j46Z&4/[dBpU/ohpOei9S7k13TuSQ@dK2.sZcor0_R1B3_t%Uk"OVEhCj*8lS9nNIfRD>k1oj6W&J($f[3hjlP>#2Ee4dud.apH#@(:8)3ZBDD!.?'Ua^U@<hl0>%Tm#K%T$]jmF<rjs.>p]q.c$1d4;Y!^>\]Q>cq(Ad(U]P:Oet`cD$3$:j\md1R)_?V_q_2X@YTQPAbT?!<BF)nTZ+dVCu;ZADY/JLA6%J)&VMJAR\aRn)b\cTP,oM1m,h!,FbQ[2Ft6"akD.;s[OlX082G[$.rCS]n%d+=Ab&^6m'XfMZ-1sE27O*r$B5sNC^GPrDmuRC&EN8'9KloQj>tQR)*O+#8_'g`QmUDuQ"5tB?7.4+BIg)?Lg$U!q$7ukO:L(2*8;t5,cZDV1E'V4"[#g"qFN0b`8CYZYkf8V0WAG!WFQK<[?dV`os-0eIk:=f*""6\>DSIkLhpRnH^!i"nTb@IZiBMK1ePuZq&gbqVp.ECI_\<R_n(`UYO-SDm#1u!16npu\";9sft]@(P;&(;'53A(J?VYr8Q@8`eZbk&;c^#Uq!,jfHMibR/r3p^-_Wnn-0-BUl]@#c:HsD4j8&1e1:K)5!"PFB]e&5""$RZSh7uF^j`c9k[mu.RNd\#e!8*]J\5Z@Dj;9/TfS]]980Aa@jD(E(i)D)^kWI)UVfUm5%AR.0qqc#qc$1OcK5KY^m()4+Hf1h;0>#Yc0Qa/6C#=If:iKn$C8hN1`BJ5`YW!W-2j)Yp&MEBa4b"O%&BINN:B]?A03lg9Z6cK9Yb;siG6C0;jI^L\rrGCRb<kV4-4)M3n,u?Ve1]ns%"V<n<pZ8'ZGa3(+CgL1Up?^UT`CAbU.GRHdVGY1V9!_r+BY$Ul^E"t/ObsMm[2*8KVO5l$ta$_OALmfb]h?uM:4ic@CaU]qE'oQ-JY0mmQo"_d&Duq&4UDu'cCg?0cSGbhMPc3'K_V=@TClsAHSjRs3A22E&J\%S[2g;JU@ZMeu0S/KH^r7faIUl6GRI\7:)UE4rYIOM#Y/\Jc6S=\=;rNpc%umo5)FB;Pi[?1ot@W'#&[qRd._6mf>;*Z5VCj-`)u@"@R.OHP$.'&a`]V=V_lCYhsN%X%)=38*@0I^\%$N0FG!34fFH#rhbhXN0dI28*O9_V(+FDHFG)DJA&e0gC7]41!.*1r&&okQt[c.`G&HRBVm5rLSZAu9qA6L^<&RC(e%I*%k)R$Q"n?]+gqY=eTn%(mK;VsO%TZ=3?AF>?GrroMBfRf^',WVGQ*2Jl-K?U%Lns+SeY2UKek4h][./XM5i:R\s_=pYs+5JUN=]V4H-@TN.eu0\'pZhGi?3H%je_eXq/G=mi>4dVq-pT;Y>WlE6-kGomQ^0$=%MbJ9cONrk<_lH:coVH?X`%ojD2?j;FHScg$4>-9@6tKiDD3iD>)^7;l&6+n$5t=m+_AdbMp)IR_K#IFp7DjfBlN[B2,NPl(hbIo04+dN)uj8n<X)-HnA@@(?;eh#4M/KQ@\GoS'dA/oq"+cUFIXoLcst\R=$%Ish(]:Rl]MMAq-8<-$aef0W&kR`!\kLX,L2fgBQ`iE2:_F5-#T[&*WB"C3\\#cc6sR?n6!;%!^Y'3%Zd$E1[5YKKm3Vj]:6aO<."[h:PsW=2?tX'I+s_%+GdM:h&mFN,e"E-&GZ,Hs:W"?4edHdfD>kh'-A9o[m!?Z;I,(0+?ERXVBL?DJbNOI7Ghij8P`B./iXS]B`nb!o6K[2)7LEUJnGA3,#)@I_4aMe)[$f91IOHPD8U9mo^F8D@Uc8-hh>?lD@LRUDQ,8"#D]iG-J)TZ#4`%]0n`;ci9_25rt'!7uIMflu1J&?.[.dq+_2l5@JA;WB#Rr*CUU)X3e]N8W\fkpI,A#UZD]p9qN$W5OR.[Ru"PH<sFsKd@>(A7b03)K,7cY_ucUGcGTZl%YY69g`h%%9Ep$_?QpPVC+?TO6NJ6M\j\7YQNmso,^,64PuK,DKL^E*#jA]G&g@CSBg$Ao5%UHr@Va7F1D_4JLK9D.`j`VBuJ;bj.B36!cuhinV2A/6;^;NT&d<DGd:&@20-lL:_T1V;WV;H#21RIdmUpg@2M_(ADYF&8Tp<,[f[kr\m"k@8:f6+ojqa4PBkXDQ.jE]2!:__[,![-3O20l<On35=J9=dP0^#<6q&fW)3R&Hjq_(4b^f0]BRi+Qn?Km`F9>c]3!o+>B=p=2baJpE,SM![^lG6AYrFqcjRAOo]"!fAGep%`;Q<]c6pu-6HC#G;1.<pGM(:NTlJ-Ed,&Jg'+8.;6&WUq?pu<haDIbED4>l:]2k&L0buFKqJu7f)\><Z9;1bp(B&%&#3jN5pqj-Bp)TU&j=T^FY/#25QSfDCC6d:sG5cs+I*-[d\>5/EM)SsB'MP>jfBk_%QZD>e1$@g@h76q`]F1/i8PFHDqm[BFMS6E%`4q6=Ui=Z'scF.dj=f-t4\M]6N]'<Oe[5NqSKru.r>0L,%m`Sem'/#_dCRW:%K!+E5*FI;E'!&i+hc:Le(=WEC1!,1Ls+lqK^rUn7/m:.)6Ul9R:UJsb#lh]tY8;]+Ll1u,f<!jL>-6$WqV>Uh5j]$6K@fhTX1^0W?*%c8pP7"ODO:stnq4TPQ/<Ns??F)^?f)q`0=kT@VXG%b(Yu=[`V5/4Mf./fc?4Ii9p`OXBO:%\j(H`YI5&NN=G2)N9\[3=BV+sNVAJ).1saDhkAK=TKOji(B>JS>`inSFh8A1jT?^`JEBENiJ56+U0r"1lT'A5\4kp7u,`1%57g&)cS-l7^,L4(qECZi]HhC`,ORk%~>endstream
+endobj
+88 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3885
+>>
+stream
+GauHN=`<%U(4OT5+>=>dHP+FF[A-ONHDaEi[)nuN5_+HPBq'qp?V+#NIm8_<7QHV`gWH0['8amm4T'GiO2=GCIou^=LBq0LTZK]_0L64jKMB]Z%q!`/_q@7eRcE)4j!)`*/E3)egEhScTV$_)6*JnH#[+TJHc3hCE&D)d%RD8Di,?db:Ale1pLf0o8$djcYE5FqQL3B1dYpMUBn6[+,muF-(ReB&LoKX1Bu9'FNW+s1BLFLVj=emt?.4b0/49G3faQ8AL@16"M>8%c4r(j-$i:#h4J@NpKiiJ8=L!c9d[^2p/f5eTL`^#bEemEsFW;?9L9A-r7U[lBY[r/P_dY'&/b/&Y>AJd3>E_C,3P=,ef[,GYLh>qjZQ/W,MFJ+LL/u83B#WbSMWbH0!M'E'nH`^Q-Xj&8j]S*i1aL)Zo/ZP*%F?StffW$H'MV^A^S4eq0XMVXa^XnZ&jG3Ge6fKmk#_j>/Q\uGn\Ts[oebSj\d%g`Q@qAXK6RE+DIE)@"[%)H)YqbC=_OTgm%mmeg-?T]RTE]eGBDJUY`pi/5XCD7YZN0jR6&.-F>;_!F3tiEJi+F7rs9?sIq:js3k)epjpBsTUj9E5kVi?^Fi,HS8DOBcn!DrMnGX7*:5</8f`=khbM4ncBm6\k0u&:O(:haR<nFXXq+KnE9,Nl8Fd+t+_FmBLp0/Q6S;6Yp&F^0ioF;uK-5uhnBtR2geqknn@5p$p5"3OoJFSp*>n2K9)XG0Ab]qK+-acKL'mW=.^b"CdWoq"7+r(Q/e%g\?-cX*WJW4_pC4NcN=R^.;Sn`]o:2Xd115:WL\\.`D36b$\0K'4dO!]aNSa9>)6lqlh@16*ro3(F`6Pa5ij)MH`5`,X3CnGDQ:L!0!qs!2<io/nrk2H'\Ru?Ue)_ITIYaC=R!`[$(RT/^fn#<;)T4k?GP7,qWnV[T[Bj:n:6DGDorE)OK<LdSVfO5HJ!cL&S<PGY=KGHmj,XBlNPUZ0!1lIGsS)gbVOa)mM75I\9/2S'sWaNNX0W(`gQt^X`0B`SBB9COp'R>?Ch"-=N8t9XeBf98FKP%WKY'D5(+WMgek8AS:i98EgZ6(lW3L"<ncg_pm)$^:;USRdhU<#RH.P!]bm;\Js1^0gWqh$NQ$)?f,QGDob5.Jh/lhn%YKQ@)g%X8d*L0ae9Y#s*S!Co_0ZYVLfaQtuo_?Qfp-;`bo<RcQjRkr'keSL6e7ijK?=She_Mlr]2k@nQdB3;I0.s(-_cMI)JU4S<!p.CP*Gc`p9.\/UJbO]nb=h^i'ATFq3b84`rbfQ,Nq-5g=NHq(@;OM;N:%Gi2Pkh]7.%e[PR7/Wco"!3!C+:I#o1!OW3CJNHWe]:@5IM\7<L5VpX'2L1R'KBd5/#*c+cCP]W4QIPp?]B'&4L3%`QQ:aMm)^,I9A\b.2UD4Z0CCB[:ZoqBE;*X`hK('.aO<J,J3h@a><P,+r^:*i>2*]:o"pi6>DK5MVg1!*`(BMaIobk#0;1`cc$%6SGEO3Or<iNeOG3pMS@HV!fH*6K$I$M+t8pY5AO<57)QUr=B8E&Z[a_(PQs>*^mktBAO+=0C%+hI*e:J?&r1VLdh_,c<6b0H<5cLmR3f42f@'8F.^335Bm;WSYY'0$o+_^d%15&gNFY]+/U.7lcNaKD%i":kbokVq'/X2LRUf<2*_"Q5"KSg2q0`5@gH#+MJU#2O<6Vd^&]6:Ce''DLJ9f-8HXQpV`Bd2)Qt.bmcl<GpK>B$?9j@NW7I_nh2_<o@Js8h^-;CY:M_JI-=^"]?eMbPf;BDtBLqYm1dpsbL&?K;S<:Dmi8eT$K-](qJ]G=*j5VZ(a;n8"^D-1^d.gef2'f!l\Wa_/OVM1kAZjT)I:Qap4`,dRbWUt"NP#[94cX:0W3V]$g;$`[G_]aP96"=?i^54k5A'/:%GSW5Nqde221ft`M$kuBa=)^A!GtB0b'IQH09P2eKWAVn9Bk]V_jrVa,)*01pcAmHsENtGHMB88-5nLd4#YV%0<bb?MWb]<YTMm%q.SY.+8*;:+Y>t[f<FoGjKe/uS%i;9?E`7p(j5d`O^Tjs+\cGZ#C*78[Fd`XcM'KEj6A6AAa@j<g7,k##-e42V@/lmkQ($^U;ARK1ZP0Hjna&L+BgK-qc*JPH1W]dJ.JT2Mll32Q7eUENLi2nF`j"bd=<^,Nn=K8MPIFI[DXi)M;=hEE"a!IW2-EBm7eN4B2!7pE*^Yp5Us,5;AZgnHg*816?H1g8\s1"9Yte%t8.,T&$SZC$KYipRnS:_8aV'BrL!SCp7G#iZg!69Z"Je8*7l_aaJ4NB9I_d`T*[?a.PtIglOa6BY!_Ij2bh<a,mJV0t@EOYdeb@^3`ATje^"PA_UcqGNZIUNHpgfXT2F<T2,Y8Y%Cff:;)V:5!GUfZo#k?#KS2Lhe"%\`!0U%*r/t6-o)FI4_HQ,RF>$,M+K=2(3+sOas)2&f[R&W1^M.!e?#Kn(:+a=f&^.%(!O`)#GFY>kGa&;$>,>teiq]PG9dRkE1?uJb46F*m/D*YBk%*>3=5rT(-/Xc_6G`Y8+'*OCr'X^N/BHnfUl\M8f:st76dD;orM#N%QcS69$M'a-B>('^Eo`M5I4TME&m(6$sTOO,Z_&oJ7:bP_F3L=a$-d$T=qm@Pc]T_fe@-G0,T@Ig!?G1?"\MBGQ78uXX4Bj!X`7P,HA_*eA7s3(fdhOnKHbqD<Y8`(SUMj!"KA$.3]qZ<')K`FXY)nS4[HBCF;IHZaUisuLLRVipHnr=mG0M-XnPr?,5cqGj`J=U7j4W,k7l]>GJh#[CW^FJ]]9$VEShKHAP#?6G?!Ne-kK<JURZCH]f+$8ZYS$WV99($3lZY9g]7aLnN#_3,\ht204uQY!YP#Ys;02%a0ddpK=XroV1l)r`nSq<rS8L#N<lO]NiPEl`Fn'deq\&;KRuAA7gt:.l.sHWY6JHIND=?l!&kIB+;HJYnc<00CI]](BNhET@qB4ZoQ'<&82D9[9KB3,85<7\t&<ZdH?DOIP[@Pia:6q)5l@k(B;.$5;h[EYIRj$4m<?eh3ma`:]<N<HL[q2PJ;.P%HouQhW*-F[QJs:qjkYXLA4Udh@O:aXULUou'fh3m*,44)G&?d1V\&APU'cUs'4KB]hBPN7m(r,X+U!!&akFQKSnV\P,-A-a_WEZfbXbukt=jMVri-^qTYJnU3mLuVDNARB1F;\^0qR%#=2A@X:RGe+=Xo;)$W.1%M/'eB%">9oHb-mi;9R`cKCd+L/A0oYn6E&sY7F4Y(H_"0liX.k1'7<d<Q1i\8N\/K>Gl9gp`/RRdN"49:DglauN4u*ce,3Yfb3i;.e[1C-?hS:VfUGhtTZJakbX8AHIs$Mn9=#WD%`o$`(Jo>rICe98;)edHZ?qb1X1Yn+rb+[/NDl28<Eo]N97SF)'68t\n',OUT=6\>V[o%5j8DenELCgT`qa'j,u`QH*DU6?W'bJPPV!l'Ua[km'%2Bkri!CL0BSEX_;4M!bJ2(c-cUTp%;-Tj8@ZDEZ?<IR8hC$$SCiE^h2=6]ii1gFL%FP@?\r;9gDR$`-i62B]&dpHXclN^h%u["_`\Grq"9WmQ8Qq_#Zr$qq/h,VX`.QaTdX,lJoNc6*<aC@`:aA0,4T1t5)\g]%nCoq3QNDV2mS%19U+GV#C_ClYJp*.&,>t3Y6Q&m0N/lQo4YBNE5RP!$TLT7aae`,p$dENWs;e%f`Q,E@4h4r<sb)o)7lQaX;,&KY-*)&CH+-F;PtS8gMddP@S;i.,.8[V"d<_AdWU@kckb^JX167r@!hdOeETcK2lU"+=u_PT>&&GAWdZkkCji5HW1U'36E']SWPUY4>F^>>0FA!?F%2iS4Xt$JUZ\S>S4*0L[hE4db'7.F)DAi/Jdn!i`SY6Bc:+D4rrIi+jH]~>endstream
+endobj
+89 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3195
+>>
+stream
+GauI;hfIM](<>>(=(p_[/A#u`[H-5+[%uBP-"TG7V_``u5[^MBk/o"grqe5#fZ4ARPAlu4ZjAe!^=L\%dZGhLM5br;q>W8ujMNSFq\(9?OkVmi[UGBSYN4^:m!iZ&(V$@*'>q:!(>.o]cRd*\2j\/,f@*kh*7o-3(/SK9#'2qgOdJ,nDoZMI/o=2"B3Q+sE!i"@X'o+jlamoeXK@ZQ-k2Ze7<&@ahJ&b%Cr6Zt>?r85hN.;[-iATfVBIrI".o*XjCFF1)<&\rN+Dc-VE+Hq?i5d&`Ll5bJ_^6)aQd?;)Z/#mmBT60+c)t#nZQuRMqdbQ__Oq>:i7hsAU:5bHX\[/'>(2A<B!pE6s\u@Y-i\X]GUG)S6CY?U`f9D<5HOLS^0,%?d$J@K5L2t6.$+*(kHILVQ51CVA6?39''hgjR,WuWIjgl\@13kd./2U:llYMhsgc#]r;3rj6j[b?%+7#QMYl"'6*u[lPU`94Arn1[G/2i_5'Oj9og])Se"`'D!.o-N.D\1+*>nR7"M<IeBr_^"_PNK#->EA[E>Dnq?pPZ3j<e)m&fXp^m`r!hUi%g?)T3eSeoUk?=;$Z:_/2E)QJ\<b/$lgWm7::)<Gi6pEugBI]jadebuM"HN.]=Xnq8(<0]S,HDcukSq\F)jCdrQi9-`'8lUf-C8a<fkp+Nn,*eYclEJ&`[5q[6UKD[i\8"3:lkG"ho6E0Ppl]1P>#*$m.C1QkQ);%(lPG2$2=W->*B,)F/`q!e-57PMpOtf3e;GHbe^^5N/@]#K\Q!?GWT[]he88&_e]Pb@DbA:BP0ZIdO<ID?)3NlgE76173)SOiG)sUZou[^+b[f:EQ4X!MQ!tNja2u2_'ZqZu3,?+$Bj9*X<4HF:lD]?SJ":,_Sk3gqEa_@-Vlo%(F`FGF!bepr\gOnDU]u0/D*oB84Qb^&7AXE\Y'D(bM<\k8CX(>AMg2X'2mMp<\Qj3Ta:s6uVtkca0<]:H0#:(f\P>!U#_3O\'T?QIGTr6+'FSe(dI[^+QA*lT491Po7K[ZV,;hIkUEn!&+ofX)`J\p,?&D%kP13qa[?*M2`Ej6K_i)\M'LY'M]a@1j=YPf'jJh2"AfK!*K$.kQLe&9Tg,SctNt^dQ[&tS[PH?;099cCd'D]Gc=:LJ/ZB."YMFS_O8Y1^MbTHEQ0\Z#lK?c-6nRMpe'@24upK7Kj6:=C!S!rDpCp)c)lYIR\Yo5EX7J_7R`,o815aiAg!2%QN.3'XAS3/nrnKgC616.*Q+$f*&h#aD_;%cKl/pT3plOAA&gW&M]e-+]Afm@5K[fJG5<Np^3=cq%P/D<nPGk)^Zf^@=`SuD+(04VO,/#c?LbH)SG_e94h%^/I>fP-Kr@[@gHZ<kM4&jCmgUK@O%V#^-]`-HSu5,C$s9/Qa:d9eq9OlB?;.QO%Wc)kHlWQ;@n=ca$!;NWIIAKpFW#sSkPTVUR-DQ_g`!@%%:_*i%$-P(n%=;Z$=?U`#U6eh@_`^=nh9%se/_o)0G17FAW>-Z04IU/*shPfO/9Rc^#'m2lVJLVOqkupRPVH?7dQS=V,gIHfJ!$.$EY<S#?X(asd_AG]UKJKQ#T":A^B,goLj'W$9[(?ckE*BDq\"<#+el`ijnF/fdeXDmgM\`L@;tF=&Xedt!i2G!C%F;6S5J"WM.N=UE49pUm0D"USk)N(s8MHL"jL["ED8om$5'=/F"5#H4]oTa?2U>*MRZoR_gch:;N9NQHT%,B`P=s$X>phLfid1j&MS[J26Miu"TnMF90hg1fkQ*p_:D8\c-M_P8>(MM5-t"^Jo$+k#-d'k@0q%E`a,.IlaT;)^5k`S&"""OQ&^&p)nDp7*DrN0,5%e*&M`*0h2J"Go4#ejaK\_n)O6Y3E-I!e++c:J>)\5-m\[qV;SY-S.'d_O:o&RbRm61sK<5B\lOsd!&4J-J_rW7&GYZ<]5m21c7^MaO^T6Q\F*e)0iL@^2^T%D>EV$Ub[6<^e0N]_'N%>97k(D]icJP_:m(&)FCkjg"\4jO7&kKPD78Q*+W8Q6\4r1;&<6=q7eo#:C$&)D.iFPN&:VeZT(&l0,KV'^I3Q6IgtlSt$N_r;94dD?kFn[-5"Lh+LaMSjn+DpmXkAr4sofKMYg^.+/m)22ccbK)B[11f4`k4Qu#.%4fj>W2>"*)8=f.%366G?_($gVJ3qaoL0ON$63"6Scr`&37:"N2FS9M1-N;lU]lf>a"Dd(.Jb-5KiD;rA(cjXAid[Nd+lW'p*[G?mIVOP?0N-$L/$!)fZe!!Aca2%-pb@")Qbsh2+jb-uqlHU+C]O^UT67!lhi*:u^tLnLEPfAAQ2uOs^q;\8-ZU\5BnkRgcMI6\"DF>+Wnp\`7Gq:6$l/L3M!5$_i8_SdUrS3T+u^U+2BnMKbY8'uu@Sj(UOVn:u-Uo0?OJk]?Id\\*p9cUf`);RPbJHjle3N!tS"o'*/:5W]bP0q*:P7t:Lt(dmi2nkZPl>pQVkd_kRfpUOFaF`%s9"&^**Yri-TW).Y^8*-OdDtIoE:]HlB6iJUn7=Qd6/2dW\p4gu]I)%[O./:(m$60PKM\8Fm]nT'?<A9Upg*Xrl?DX')013t7drO+I(`+XL_g;U?:8'#sG"Ou#lf!ssMDams=h$ZtcbW`/=B0PK!"MX6N#Tai4.480i4CO(g-^,iq)/WC^.E;c;82r\b94t&IC.M@X'Q6D2(@maMD).<,NrZsk;4lKG`kl9IC-[$ph];)X`u#d-Mn=qU9aPg7>(PmGU81'qHsr@*!YO:9+ZPcp>)>JU)h-^O<'SCNSsPEQ9NjJE!,*.!5F0^_fHT\_"U&?Mg%ee3/(H!ho!:>SQP".:?n0j`4Ks5<schR:3Q*oLms?G\lkkpegbN<_"Nr),rUTl.u./c\YfGPbZOIJqC:)L6'J"6=aq$tb-amhE\Z\pccW7$oN\Q,rAOL1;uQNG6aY"dajh>(1fK[dR*-;4kiOXo0iQXY;V%58=-@7:.\SRY/_/ij@k(iFTGu(-`b`)`;LGQ?eS@Q0A!PE.X_0%^$&uKC7>Ph6'5DU]*Y?S$,rFcTocLcU9PDZ34$Ib-R8BBR=*nWC.\SS`n*eWJAO9m=XeL`7NTiI(XG&EXhYab2r7,"1FL.`hXErQSDJ$K#JnGQ$FFUjIguYuXe\5`,J>PDrXhLX^Wp*,fX'`:2kdDFuXZiTEf_-Iemn\rAhsuPmr?%c(9-+~>endstream
+endobj
+90 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3792
+>>
+stream
+GauHO>BAOW)L]r8^s#!De$0bH.CN#qS@D>Re;9`>48$l/6p_N&?<!)nU\ssO!([I(-&\ocSka&5[gtIUq(B2,+t!;ojF<qhOQ.k^k.O27Rp8[EjVfb^qF'1G^&%Vk&VRk9N/9944?IZTGAK@46b]/+6EBub)=`*l&+.^fcIfB"+L"F04T+omG-ESlaQ9I+8mlm19N]Il*7#`(%PaJWP3YDg98]/$@+@&MV:_qZL9?Hk.67/Z^S)N.Am$r<,B?+$>-a$5.p5PZ(6aY#^L9u.I[c-Xr/SH;=#]4*-QuM4)_2t6T%tFaK$G3Q[2rZTa.qmDJR^[:3<kED/Mf(8HXbW0M(@/QeqUSCk\!P%h6@+t__E$3No?1ROm,XY=T$XT1JMA\[<$/3Wcgi[e6ik5o\I=TnTSe1U##@JI(c0>)"sis/_;kg[+dIPD.1R+B@`2!*rj+]G^W&Jo6kqQ%AQY>BY3AIUHf&,Mp\BToNkR6)O;P'nE.Cnap+$7=??^JpfE4c3\P<q!8XbbT@#<e3D17#4ubX7I_AaE"lb)DHV&NV.lPS/eb8+WTs=',5-[28CmX(tP&,Ie!P_@,4Q81@A\K]>p-=ik8&/fLm]CI7as`GWV*.$gL*aJC*1ZdDqiBgm9"JtK^+S4OGE]iM9I6c%U1MD3l]K]>jOi5M"Lh@WGYU&8::$tYj<H>>#M^=lS#Ont;1<8$Q;naa+4's,!H2U0[g'cb_6T6efl!f!-o5>JM!cU^0%+h^b6d+;?-<T5T#T)]ApTrLN*1UBnEjup!>.TP@2A*p4UC9JNHKB'8pKr?;t0@L7e8W#T$r9ljIDQ'Z1(hm"\j8CqlGR[]0&8AmE<*"^k$LpMH9\32k8OW`7%-B8\@qNAKl8[.[:ijHscU*U>lYnE/rJ$Mmg]Q#34_6Q=_X>/nnMY31b3^K^67_m-XS&_ka)P4I_U!pc"_ehYbhjm`E4c<Tbq[UI@"hMJne@&DQR-C^\LINpe(0hRopZk7hnp,$8]Rd%['%"e"M,ph'%O@<!6=hpSf>jK_t/cpkPl(13(ShtH0m:q2eVWV9f^:f;X]Z5'mQ7pI^RLDLAN_49G,?+.-4"sdcr[W:s+S'.juO&%P$oB!sTip45JUT:S2I0hnRAC"`GE+8]B;NpmMS93T'P!jLQ-h5(qN0PcLA`SNIYV#a\^lDu[T0sr\-uU"!OY4g;9i1FLcosJcG5AI^g`?s1ns1Y!0V]fOE!#p";3Ud,+hL>!p*QNcK8>.kLEAdr%uf>$/[ENU2cB"[L\'@WGUO^&BuPrniHH]$rSqfHEDM&>d,[ZJhs<kA3kQ!upZBT(Ak/FM2b0h2qXdPuLu[Uia_BHeCs#IP->QW7H@WTM`Y$rlZdV5[a6ZipFg5em#D$XbFb)H`'q!5hSnbYccs#,2D`el;.F;;p:48:+2ep&c!jlMjiquoZ'VB6-4>bV>AO0NP:PSOW=jU-k"(A<4IQ*NuVk^`h,u8^WaboNl!1P!J[FMWdRN5eD(+kPY#?8B*%AKg(g=Cb!?p_T`g^<i:p/YRB""3GZD9t!o8)0W51Jl7l[j[WI0K%0!^ZP9dR^;]'j:>E,jG"%GXS4!$N.*o5dl5-e6=&4/X.r`hJ1l>S"V^WRq;,m;#c-5X;EJ0rl#tFnSOD8VjOqk]>AdW+3M4PdGBpJ^]@qCiH^7@1*3q!`),c<UQ%VUq?C&qEM:>rlBB:;IkLH)m;fNXPcI'&E3.ON88dm(bLe<M*=eXk(&Z=+qUL_A^Yh[#O]GC\9.s@22IE++O@?n;Li!S'>SI&u8R*:jYAdQd#WA"AR"F<q:h6B9h^p>L<W1NMc:O'8k;1aa#!!n7&Q!g\p>%<>5TW2CL00)!\i]LD%#"fM6//VtAE>/N%BWfiM"i:p(JW&=hT5n!)J_7@>lbt"GZ=KfIG!rYL(m0Zb;+t\D])c_SZ*XXi^ei(SKA#3QE.1Z3K5L019!B1K%ttK?q(dkB+\)9f.M46CM%#m,Ct+Dd8;,=mK8J#[f4+L\]oc#_6'*Bm/2$g-Ca-uG0oV//MhFSWX47&*+Bngj%R!4s^o&/g6W''a^i.4&ac'dc.h3Lc#?H@0:RRkd.EE7_kEMi+=cnmI:sbHM8]n)+4-j#b7Vn2Ak,?Emp]CnTltk5T3!UBhkN.63_CH6L\%W/-Bl!NDZHERY=D3cH[jBuZS3_7TU0(Q.bWqDWB*r;;cns!E+X0EB;4,TRBPh_sR_XZB:gaI]0%!c>E_If1P0aLtkP\Yq(0Z3mmhieM"WcY80,Je,+<Y+_N"m:.6jUW?Z;Pu$2R6Gnn-2QI=:neQb6KU,n['Ej-fhMU%*kXDNK@?NDnM_nA[YME1<1XnZoD$si20:-k=%KG4]`okW0DKUdWZ8hOjRo3,AH<d(%GZt60]Z["#9LL>HHTl(TE$2r&ZGhVH^p%=Rum>]#a!]-)ZDL+Ms"EN^]O3%PQ><NIR9?^X(KFp_SH3iZONrE"sUO0.dK><nmc`47kBUp.r8IK7%6Fmn>@t!iut0qT>Zh"ZRatM.a<Pci)JEnuQ]%c7oc$#WFm#2f4mdh*4tD=)0q7))4Y><E?X9i3[g35j_"bS&KCLIlnP8<@q)Yn4%3a5L(*%(@h%%ZEFd*Q%p?BZZklp2)(D<%0i+;KRroH!&'kjlM@nS`*Ch5^6n!1;qjEu1k%7n26=qci0rThAhYm*0nRfT/5:ed6nmiKnN\c?5+uZ>M(W$Z9ctmedG3$Yp4X'$%3Spfp3IlmNU?-A+`Hr[+j9Vl06k.d06l:?$QcE_=+]OXB$t$QBQ[\FC_>V&S(G4:JWREZ>2:PmhTe^ZINi=uiUBWr*6W;+ht?^]II1N$:;Y@nK9asA4op!=9\mCJ-X9lZLGk_ce7&;_epi$SML=EOk@Mo[iWbO[;kTQ+46b?]dn79b\N[7VM6C8.P0Zh?oI4HR+YgJo9VT^5WqM`L_,ql@T^GnleCL[b'r!k^HYe_2>]_;JMbK'02^nEAc%`^\fB%p%Jh6!'dk;Wj$J*S]o.9>ecY)a4oaTAK8&]X2OM:*GqR49(T"k$H2cm1QBgIl*5jO4;1R`'Y5<9b&"i<f",(tP>?9Q`/<*62FUi$UPY'8R'f!?pi'R>VX\EBna_3$YrSZ3D&e#2g)=i4FP/^?#H=jq*?`SS1KHK[87[d/0)[3'+fb\4S@3`f4ka5Wf:>j9c,lL]YXM*5MZXfB$7.;bWs@k=FX:qt(AAc?mqg-^3*Q7o)L?p)q=_I%0kp%cr+"&C?6Qm]aT!o27P6#W*o8mQGCJtM1L5Ed=s1L3K#;C&a(,un1eXuI#m2pWaQDK*bH(:2'4X.1r4OMYSt<iH;lSf4HEJ,%jGaS:2$*8A='="Y!QS>!)-s71L"F?":'nd#<O5m1#X^^04/(@'-+]n2dP;;7f4G<6</idCCgm.0B3DWPOFhbuNOB?.XQ9:]HE:[.UM$W]9XVgLS(]IG=\\^88ki-PP'pUl$7j/G"(0BEe&gp+aW/s)8>OGTO`BL83gqkBSH[-#BoUWV<)ABl(odc-93T2h#Z%?\7[X$Q]).F)=]2!CW=B.2;j9Z+6>Z(q$K+5dN.2i$JG4Sch!#qKW\!QOSIL*t.gAX\\Y7"lkV0p:ZR9@TYYP0_WTXgj;B["0iqATaWgLg/9qicqrV1G*i8Q.uf790Eq8@[Z)MpSn*ET@N@7^Z1O^h+M@nD"I>ij'IeLO../=k:Y?;Y?Th<f<)3)h5YYeHF5;;WoY"%X-MR:V;E0B?OnWqhYK[CWF%3'&$BZ\oi:ChB!T'<D*E%U`#5CN]P,]AXBVW]<q>PUJrL#0~>endstream
+endobj
+91 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2359
+>>
+stream
+Gatm=>>lJ"'Ro4HS=)R*FM]59n%<`b,_QlcKXdRrg.k.EbI58ogqDX7?f**1/^&[2-.u_B=LTNGDnk`\m@cf7L[)WG#&lJPj*)1cK@(C3kBJ\lK"%M-Ih/&'%S.Ff'=g;b4oC8+laq+WEIagM#<DR1'>uH!i'n1a_N7%f55t"@/DR\1nG-I/-$4NG-=5GG>X+#G(E@X9an*o7#N\WRT^/-e/'N'*m!1QPK>Tp200JE1,#@??"R!G[Q)NZn8kacu'DPZF?URf004XYun&-^nI=]cVb,i97SiEH.gKj\$T*b"h)5#7rO1+)&Y2^--Tc99+84[^oi%R9MVp<e`%F:3t4BK/GM^Wm+No5`i:&q,@kmt;.qH8khETBO=39E;=4jJm!$l#3kn3RcGB11OBR@1RUTT99V/(]!ucHc-d:IACXCFmhWcb,hABb5ZgLT!^e4LE]A%JF6'S-;7Qm;9m1kjR9I1Br64Za5)Glh9aT)r;7QHY-BpH-BQ5$-mH2DL3-V!^[o%QfE8uM&g>?j0<Qs_s_cYA$a4PNp?jTn1C]uLoDebp];(2,N!&Boj#;,)5jd/_h'O0\UO]46D&S]FM',lh``_ZoJBgip)o7pFF5SLPYjZ$_4aKc:e]Ek.!T9e[3h/<#.DW<UVEGq.19"B?=o6J8j$hYLc?[LnIZ`miUAXq'[,cBC2JATD^P4Ahni`UN%k:8=0LSL*:?3DVim*>!NDIV'H];@'tMP$-ZBDqPLf:1FZ$@2>4P?<MphB^BH'TIcXC"A),K?W_Kq[fb>_/3MG(3&7>4Zc/W78f*a@Ch`,hmsU)nZGL.J9,AWGs8n+,n"q':+h#q=PG**>H2!^#fPp/'>C,u9F=0RE<>Bea`FVAH.sV[C#?MQn$PD\Y6^#`98B4hUu)<O/WM?M?b(luj4.>^UK>#"uE5&'mbR*!R!IqEX':)bKjKrZ,<d<41h'pkb?M^?:dDh?UdUF'c:/;$GEoOo4oE"#X4/5merT!X*XD,Ya$3g$JZ6B#qePGZha""u0X!1<>HM0#SSE9J@p_K@k,Ih[-j2+]!Z1`KrVS4b9pKMbju:!kB&U@L=P;nXl'/ZUSMu=YUM&+.TD7%)a\r3Z>4Nm_Xg*0+Bc8EFM(MU9Qp"Y:c8(If_&&aVq3Y8;]7cirY'm=,1l$j$op="!u/F^,;a<dnn9,4dDC>?![1jdIQHs-q4]C?GJTuUgZBU5.Z/=%,q<\nU_R<K@Z$\9.B:RHGl;@;Edc"g5r./#E@K%9LI/9J;EK]=?V_6mD#?h)KR<`j0/nKh]#<8]frB?0.)$i<iN<t3p!teMPi<&0g7;Rl=OsGOU<gVO](b\.#Su*LcS)pVNo8nVl@aa76TD7_]\4Vjq&G!?$R[W0gjpapVE'-R._OOHo!F!j.:aZIf]f7M#Z)4%e!oXU4!JL@J4&=HT;?<ik-RHh+Uj!NT$(X<%DD(XSI@U*r]6a?AKNW%Wr;$*TDC:f7bT4H(iIL7l9F^k\paP;D-.fc^<7@gXkr/8FJu2('ms?e'Hor%d-QSM&'k9o,HP@3KOp8V4=\F7XWujil<)?=aM4tU<(/eZVs8eBK-G1HQX"l_b'(N.HVc?>L%:e9[%?=K5k2X@Wd>b.:=?7`Ap@/PXW5QVgQa_<:Ed5.&`SZ?dEnIhhH4;Q-.A)ja6duh8_ID]>aAd>+Q`=c@BAY93p8j\A0*lbW`45I!7jS]FgFE+9lI@^K#jO17q*T]ihm8.,QtNa-7'?\W?7:I=-GH<KT0dU![QF,UjYtU1_i&*\uchDZoFejV_%mBI36[W8)>OD=$qajMag]!:)CEn>')<4ttM`fqh#/&`m8`WnN!t#;MK$N(T[C;q0#@R0s^%]Ei1U2\?PN/=RQfhXbd,F)Ebd*q(c"Tlfn#-t`5WI88o.`oYK6A[#A\lgm=%Krj\BmRl9n'k!mq:VF8)l-+B-Qata`@?%7"53M4=Z9hM7j^t?j=*h6@:1YX>qR84"rP%!#As#WK<E)nl\4W92F4I:j7919ipISJA\d:P.lNd@ddTP^RFd[/H]umc0Ksj9Ip9mDjbRE:6'A_75[V]W-c'0SW1l]Ep@BW%A]?$bL4?3dt]G?4o.+;R.GF?4[Q*3]GL'OX-"ZP2#DD9oGmQUR9hV1qsh5M>e\#uCWh7@%DXib0TVtt/>FD]7ie.&9Z(VoBTh-dg:h956;%Am>G\*S"gYj'^r/ZVs&hfS.pQ.;kKDa!dO\@su*!JoBAfpE[sLlKo-`2<i.$eV>()hb)9qt'mDUi5P1]9I)bL8shieJ.gYQpL<1057I`^F1R7(Zjob1`c<H*"M.S]r4\dO(Ybi2e+3aZK#^/.RHs$NmHS]ZS$2]TJ[_e&(0fJh#~>endstream
+endobj
+xref
+0 92
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000526 00000 n 
+0000000744 00000 n 
+0000000980 00000 n 
+0000001160 00000 n 
+0000001336 00000 n 
+0000001513 00000 n 
+0000001685 00000 n 
+0000001877 00000 n 
+0000002116 00000 n 
+0000002355 00000 n 
+0000002583 00000 n 
+0000002811 00000 n 
+0000003041 00000 n 
+0000003271 00000 n 
+0000003497 00000 n 
+0000003723 00000 n 
+0000003900 00000 n 
+0000004077 00000 n 
+0000004258 00000 n 
+0000004439 00000 n 
+0000004612 00000 n 
+0000004787 00000 n 
+0000004960 00000 n 
+0000005135 00000 n 
+0000005515 00000 n 
+0000005692 00000 n 
+0000005865 00000 n 
+0000006103 00000 n 
+0000006283 00000 n 
+0000006459 00000 n 
+0000006639 00000 n 
+0000006817 00000 n 
+0000006989 00000 n 
+0000007238 00000 n 
+0000007475 00000 n 
+0000007650 00000 n 
+0000007833 00000 n 
+0000008016 00000 n 
+0000008189 00000 n 
+0000008440 00000 n 
+0000008624 00000 n 
+0000008805 00000 n 
+0000008982 00000 n 
+0000009207 00000 n 
+0000009393 00000 n 
+0000009570 00000 n 
+0000009806 00000 n 
+0000010039 00000 n 
+0000010270 00000 n 
+0000010662 00000 n 
+0000010835 00000 n 
+0000011027 00000 n 
+0000011239 00000 n 
+0000011419 00000 n 
+0000011599 00000 n 
+0000011832 00000 n 
+0000012016 00000 n 
+0000012332 00000 n 
+0000012634 00000 n 
+0000012897 00000 n 
+0000013081 00000 n 
+0000013308 00000 n 
+0000013612 00000 n 
+0000013796 00000 n 
+0000014115 00000 n 
+0000014299 00000 n 
+0000014483 00000 n 
+0000014667 00000 n 
+0000014851 00000 n 
+0000015035 00000 n 
+0000015219 00000 n 
+0000015403 00000 n 
+0000015587 00000 n 
+0000015771 00000 n 
+0000015955 00000 n 
+0000016180 00000 n 
+0000016467 00000 n 
+0000016809 00000 n 
+0000017001 00000 n 
+0000017320 00000 n 
+0000017390 00000 n 
+0000017717 00000 n 
+0000017805 00000 n 
+0000021358 00000 n 
+0000025335 00000 n 
+0000028622 00000 n 
+0000032506 00000 n 
+trailer
+<<
+/ID 
+[<4c839fa87a373a9ed5a59d22a6a18b93><4c839fa87a373a9ed5a59d22a6a18b93>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 85 0 R
+/Root 84 0 R
+/Size 92
+>>
+startxref
+34957
+%%EOF

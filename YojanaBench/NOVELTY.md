@@ -14,14 +14,27 @@ lives in the code**. Useful for the report / viva.
 > papers will even help**, and a **public leaderboard** anyone can be scored on.
 > We therefore say "to our knowledge one of the first *open, auditable*
 > benchmarks", not "the first".
+>
+> **Closest methodological precedent (and how we differ).** The "LLM interprets
+> the rule, a solver decides" pattern is *not* new: Jurayj et al. (AAAI-26)
+> translate US tax statutes into Prolog programs and solve them symbolically
+> (arXiv:2508.21051), and Sadowski & Chudziak (2025) formalise statutes into an
+> ontology that a multi-agent pipeline queries, lifting foundation-model
+> accuracy on SARA from 18.8% → 76.4% (arXiv:2509.00710). YojanaBench adopts
+> the same separation of concerns but (i) targets **Indian welfare schemes**,
+> not tax; (ii) needs **no runtime rule-parsing step**, because the rules are
+> pre-formalised in `data/schemes/*.json`; (iii) adds a first-class
+> **`needs_info`** verdict and a Document-Gap Analyzer; and (iv) ships an
+> **open answer key + leaderboard**. See `docs/Literature_Review.md` §3.4–3.7
+> and §8.1 for the full comparison.
 
 ## 1. Dataset contribution — an open India welfare-scheme reasoning benchmark
 
 | Novel element | Where it lives |
 |---|---|
-| 10 structured scheme schemas (conditions + formulas) | `data/schemes/*.json` |
+| 36 structured scheme schemas (conditions + formulas) | `data/schemes/*.json` |
 | Guideline documents with clause IDs | `data/guidelines/*.txt`, built by `scripts/build_guidelines.py` |
-| 241 QA pairs (eligibility/entitlement/documents/appeal) | `data/qa/qa_benchmark.json` |
+| 247 QA pairs (eligibility/entitlement/documents/appeal) | `data/qa/qa_benchmark.json` |
 | Verdict ground truth `eligible / ineligible / needs_info` | `qa_benchmark.json` → `verdict` field |
 | Counterfactuals & edge cases (boundary age/income/disability, missing docs, category swaps, overlapping schemes) | `qa_benchmark.json` → `edge_case`, `counterfactual_of` |
 
@@ -69,17 +82,17 @@ government says it paid me — where is the money?"*
 
 ## 4. Measured component contribution (ablation study)
 
-Run on the 56-item benchmark via `POST /api/ablation/run`:
+Run on the 247-item benchmark via `POST /api/ablation/run`:
 
 | Variant | Verdict accuracy | Δ vs full | Entitlement error |
 |---|---|---|---|
-| Full pipeline | 100.0% | 0.0 pp | 0.0 |
-| No Verification | 93.9% | **−6.1 pp** | 0.0 |
-| LLM-only maths | 100.0% | 0.0 pp | **1799.4** |
-| No counterfactuals (base items) | 100.0% | 0.0 pp | 0.0 |
+| Full pipeline | 99.4% | 0.0 pp | 0.0 |
+| No Verification | 97.6% | **−1.8 pp** | 0.0 |
+| LLM-only maths | 99.4% | 0.0 pp | **1235.5** |
+| No counterfactuals (base items) | 100.0% | +0.6 pp | 0.0 |
 
 **Interpretation**
-- Removing **Verification** costs ~6 accuracy points — it is what catches
+- Removing **Verification** costs ~2 accuracy points — it is what catches
   missing-document and disagreement cases.
 - Replacing deterministic maths with a naive "LLM-style" estimator leaves the
   verdicts intact but blows up the **entitlement error** — proving the value of

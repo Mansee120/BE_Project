@@ -12,8 +12,6 @@
 
   const $ = (s) => document.querySelector(s);
 
-  // Candidate languages. The dropdown keeps ONLY the ones this browser has a
-  // voice installed for (see availableLangs), so each option can be spoken.
   const LANGS = [
     { code: "en-IN", label: "English (India)" },
     { code: "en-US", label: "English (US)" },
@@ -105,7 +103,6 @@
   let muteBtn = null;
   let readBtn = null;
   let inputEl = null;
-  let interviewBtn = null;
 
   let recognition = null;
   let listening = false;
@@ -165,20 +162,25 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  // Marathi is always offered, even when the browser has not reported a
+  // Marathi voice yet, so users can still select it (Edge/Chrome can fetch a
+  // suitable voice on demand).
+  const ALWAYS_LANGS = ["mr-IN"];
+
+  function availableLangs(voices) {
+    const have = LANGS.filter((l) =>
+      ALWAYS_LANGS.indexOf(l.code) !== -1 || matchingVoice(voices, l.code));
+    return have.length ? have : [{ code: "en-IN", label: "English (India)" }];
+  }
+
   function pickDefault(list) {
     if (list.some((l) => l.code === savedLang)) return savedLang;
     const hi = list.find((l) => l.code.toLowerCase().startsWith("hi"));
     return (hi || list[0]).code;
   }
 
-  // Keep ONLY the languages the browser actually has a voice installed for, so
-  // every option in the dropdown can really be spoken back. Called again when
-  // the (asynchronously loaded) voice list changes.
-  function availableLangs(voices) {
-    const have = LANGS.filter((l) => matchingVoice(voices, l.code));
-    return have.length ? have : [{ code: "en-IN", label: "English (India)" }];
-  }
-
+  // List ONLY the languages this device can actually speak, so whatever the
+  // user selects is guaranteed to be spoken in that language.
   function buildLangOptions(voices) {
     const list = availableLangs(voices || allVoices());
     const selected = pickDefault(list);
@@ -186,7 +188,7 @@
       `<option value="${l.code}"${l.code === selected ? " selected" : ""}>${esc(l.label)}</option>`
     ).join("");
     langSel.value = selected;
-    langSel.title = list.length + " language(s) with a voice installed in this browser";
+    langSel.title = list.length + " language(s) available (Marathi is always listed)";
   }
 
   // ------------------------------------------------------------------ TTS
@@ -237,20 +239,93 @@
     return !!matchingVoice(allVoices(), lang);
   }
 
+  let currentAudio = null;
+
+  function stopCloudAudio() {
+    if (currentAudio) {
+      try { currentAudio.pause(); } catch (err) { /* ignore */ }
+      currentAudio = null;
+    }
+  }
+
+  function chunkText(text, size) {
+    const words = String(text || "").replace(/\s+/g, " ").trim().split(" ");
+    const chunks = [];
+    let cur = "";
+    words.forEach((w) => {
+      if (cur && (cur + " " + w).length > size) {
+        chunks.push(cur);
+        cur = w;
+      } else {
+        cur = cur ? cur + " " + w : w;
+      }
+    });
+    if (cur) chunks.push(cur);
+    return chunks;
+  }
+
+  // Cloud TTS fallback. Some machines (especially Windows without the Marathi
+  // language pack) report no voice for a language, which used to make the
+  // assistant silent. In that case use Google's translate TTS so Marathi - and
+  // any other listed language - is still spoken from any device with internet.
+  function speakCloud(text, lang, force) {
+    if ((!force && muted) || !text) return;
+    stopCloudAudio();
+    const code = String(lang || "mr").split("-")[0];
+    const parts = chunkText(text, 180);
+    let index = 0;
+    const playNext = () => {
+      if ((!force && muted) || index >= parts.length) return;
+      // Same-origin proxy: the backend fetches the MP3, so browser-side
+      // blocking/CORS issues on the public TTS endpoint do not stop playback.
+      const url = "/api/tts?lang=" + encodeURIComponent(code) +
+        "&text=" + encodeURIComponent(parts[index++]);
+      const audio = new Audio(url);
+      currentAudio = audio;
+      audio.onended = () => {
+        if (currentAudio === audio) playNext();
+      };
+      audio.onerror = () => {
+        if (currentAudio === audio) {
+          currentAudio = null;
+          setStatus("Could not load the " + code + " voice. Check your internet connection.", "err");
+        }
+      };
+      const played = audio.play();
+      if (played && played.catch) {
+        played.catch(() => {
+          if (currentAudio === audio) {
+            currentAudio = null;
+            pendingSpeech = text;
+            setStatus("Press any key or tap once to hear the voice", "");
+          }
+        });
+      }
+    };
+    playNext();
+  }
+
   function speak(text, force) {
-    if ((!force && muted) || !text || !window.speechSynthesis) return;
+    if ((!force && muted) || !text) return;
+    if (!window.speechSynthesis) {
+      speakCloud(text, currentLang(), force);
+      return;
+    }
     ensureVoices().then((voices) => {
       if ((!force && muted) || !text) return;
       speechSynthesis.cancel();
+      stopCloudAudio();
       const utter = new SpeechSynthesisUtterance(text.replace(/\s+/g, " ").trim());
       const target = (currentLang() || "en-US");
       let voice = matchingVoice(voices, target);
       // Only fall back to a generic voice for English. For any other language
-      // an English voice would mispronounce the text, so instead we leave the
-      // engine to pick a voice from the language tag - keeping speech in the
-      // selected language only.
+      // an English voice would mispronounce the text, so instead we use the
+      // cloud voice when no matching local voice exists.
       if (!voice && target.toLowerCase().startsWith("en")) {
         voice = fallbackVoice(voices);
+      } else if (!voice) {
+        speakCloud(text, target, force);
+        return;
       }
       if (voice) {
         utter.voice = voice;
@@ -332,20 +407,11 @@
     lastReply = greet;
     addBubble("bot", greet);
     updateReadState();
-    const voices = await ensureVoices();
-    const needsNative = !currentLang().toLowerCase().startsWith("en");
-    if (needsNative && !matchingVoice(voices, currentLang())) {
-      const note =
-        "Heads up: this browser has no voice installed for the selected " +
-        "language, so you may not hear replies. Please open YojanaBench in " +
-        "Google Chrome or Microsoft Edge, or pick another language above.";
-      lastReply = note;
-      addBubble("bot", note);
-      updateReadState();
-      speak(note, force);
-    } else {
-      speak(greet, force);
-    }
+    await ensureVoices();
+    // speak() uses a local voice when one exists and falls back to the cloud
+    // voice otherwise, so the greeting is spoken in Marathi (and every other
+    // language) even on machines with no matching voice installed.
+    speak(greet, force);
   }
 
   // -------------------------------------------------------------- backend
@@ -389,6 +455,7 @@
     }
     if (listening || thinking) return;
     speechSynthesis.cancel();
+    stopCloudAudio();
     try {
       recognition = new SR();
     } catch (err) {
@@ -453,6 +520,7 @@
       }
     } else {
       speechSynthesis.cancel();
+      stopCloudAudio();
       stopListeningUI();
     }
   }
@@ -490,7 +558,6 @@
     muteBtn = $("#vb-mute");
     readBtn = $("#vb-read");
     inputEl = $("#vb-input");
-    interviewBtn = $("#vb-interview");
 
     buildLangOptions(allVoices());
 
@@ -520,15 +587,6 @@
       if (e.key === "Enter") sendMessage(inputEl.value);
     });
 
-    // Quick-start option: the assistant interviews the person, asking their
-    // details one by one, then reads the eligibility verdict aloud.
-    if (interviewBtn) {
-      interviewBtn.addEventListener("click", () => {
-        userEngaged = true;
-        sendMessage("interview me");
-      });
-    }
-
     langSel.addEventListener("change", () => {
       localStorage.setItem("vb_lang", langSel.value);
       if (listening) stopListenNow();
@@ -545,14 +603,19 @@
 
     muteBtn.addEventListener("click", () => {
       muted = !muted;
-      if (muted) speechSynthesis.cancel();
+      if (muted) {
+        speechSynthesis.cancel();
+        stopCloudAudio();
+      }
       updateMuteLabel();
     });
 
-    // Rebuild the dropdown once the browser reports its installed voices (the
-    // list loads asynchronously and can change on a "voiceschanged" event).
+    // Warm the voice list, then re-filter the language dropdown to whatever
+    // voices this browser actually reports (they load asynchronously).
     if (window.speechSynthesis) {
-      ensureVoices().then((voices) => buildLangOptions(voices));
+      ensureVoices().then((voices) => {
+        if (voices && voices.length) buildLangOptions(voices);
+      });
       try {
         speechSynthesis.addEventListener("voiceschanged",
           () => buildLangOptions(allVoices()));

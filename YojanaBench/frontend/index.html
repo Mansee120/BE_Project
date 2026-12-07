@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>YojanaBench — Welfare-Scheme Audit</title>
   <script>(function () { try { var t = localStorage.getItem("yb_theme") || "light"; document.documentElement.setAttribute("data-theme", t); } catch (e) { document.documentElement.setAttribute("data-theme", "light"); } })();</script>
-  <link rel="stylesheet" href="/static/styles.css?v=7" />
+  <link rel="stylesheet" href="/static/styles.css?v=18" />
 </head>
 <body>
   <!-- ============================ LOGIN GATE ============================ -->
@@ -26,6 +26,7 @@
     <div class="auth-card">
       <aside class="auth-hero">
         <div class="brand-mark">YB</div>
+        <p class="gov-eyebrow">India · Citizen Welfare Portal</p>
         <h1>YojanaBench</h1>
         <p class="auth-tagline">An open, auditable benchmark for government
           welfare-scheme reasoning — eligibility, entitlement and money-trace.</p>
@@ -59,13 +60,20 @@
 
   <!-- ============================ SIDEBAR ============================ -->
   <aside class="sidebar">
-    <div class="brand">
-      <div class="brand-mark">YB</div>
-      <div class="brand-text">
+    <div class="gov-ribbon"><span>भारत | India</span><span>Citizen Portal</span></div>
+    <button class="brand brand-profile-btn" id="btn-brand-profile" type="button"
+            title="Open your profile" aria-haspopup="dialog"
+            aria-label="YojanaBench — open your profile">
+      <span class="brand-mark brand-avatar" aria-hidden="true">
+        <span id="dash-avatar">YB</span>
+        <img id="dash-photo" alt="" hidden />
+      </span>
+      <span class="brand-text">
         <h1>YojanaBench</h1>
-        <span>Welfare-scheme reasoning</span>
-      </div>
-    </div>
+        <span id="dash-user">Citizen Welfare Audit Portal</span>
+        <span class="brand-hint" id="dash-role">Click YojanaBench to open profile</span>
+      </span>
+    </button>
     <nav class="nav">
       <button class="nav-item active" data-page="dashboard">
         <svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
@@ -74,6 +82,14 @@
       <button class="nav-item" data-page="audit">
         <svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
         Audit a Case
+      </button>
+      <button class="nav-item" data-page="verify">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm1 7V3.5L18.5 9H15zM8 13h8v2H8v-2zm0 4h5v2H8v-2zm0-8h3v2H8V9z"/></svg>
+        Verify Documents
+      </button>
+      <button class="nav-item" data-page="manual">
+        <svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm0 2.2 6 2.25V11c0 3.9-2.5 7.6-6 8.8-3.5-1.2-6-4.9-6-8.8V6.45l6-2.25zM10.6 14.6 8 12l-1.4 1.4 4 4 7-7-1.4-1.4-5.6 5.6z"/></svg>
+        Document Verification Accuracy
       </button>
       <button class="nav-item" data-page="benchmark">
         <svg viewBox="0 0 24 24"><path d="M3 3h18v2H3V3zm2 4h14v12H5V7zm3 3v6h2V10H8zm4 0v6h2V10h-2z"/></svg>
@@ -90,6 +106,14 @@
       <button class="nav-item" data-page="schemes">
         <svg viewBox="0 0 24 24"><path d="M4 4h16v4H4V4zm0 6h16v4H4v-4zm0 6h10v4H4v-4z"/></svg>
         Schemes
+      </button>
+      <button class="nav-item" data-page="report">
+        <svg viewBox="0 0 24 24"><path d="M4 3h16v18H4V3zm3 4h10V5H7v2zm0 4h10V9H7v2zm0 4h10v-2H7v2zm0 4h7v-2H7v2z"/></svg>
+        Report
+      </button>
+      <button class="nav-item" data-page="data">
+        <svg viewBox="0 0 24 24"><path d="M4 19h16v2H4v-2zm2-4h3v4H6v-4zm5-6h3v10h-3V9zm5-4h3v14h-3V5z"/></svg>
+        Data Analysis
       </button>
       <button class="nav-item" data-page="appeal">
         <svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zm0 7.2L4.4 5.3 12 4l7.6 1.3L12 9.2zM2 17l10 5 10-5v-3l-10 5-10-5z"/></svg>
@@ -123,13 +147,11 @@
       </div>
       <div class="topbar-actions">
         <span id="llm-pill" class="pill pill-muted">LLM: checking…</span>
-        <span id="dash-user" class="pill pill-muted">Not signed in</span>
         <button class="btn btn-ghost theme-toggle" id="btn-theme" type="button"
                 title="Toggle theme" aria-pressed="false" aria-label="Toggle dark mode">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
           <span class="theme-toggle-label">Dark</span>
         </button>
-        <button class="btn btn-ghost" id="btn-dash-logout" style="display:none">Sign out</button>
         <button class="btn btn-ghost" id="btn-refresh">Refresh</button>
       </div>
     </header>
@@ -146,6 +168,22 @@
               Entitlement → Verification → Orchestrator → Evaluation → Appeal).</p>
           </div>
           <button class="btn btn-primary" id="btn-quick-benchmark">Run full benchmark</button>
+        </div>
+
+        <div class="card verify-cta">
+          <div>
+            <div class="card-head" style="margin-bottom:4px">
+              <h4>Document Verification Agent</h4>
+              <span class="pill pill-ok">New</span>
+            </div>
+            <p class="muted">Upload Aadhaar, income, caste or bank documents.
+              Each file is scored for authenticity, checked against your
+              eligibility details, and a government notice is generated when a
+              document is fake or the applicant is not eligible.</p>
+          </div>
+          <button class="btn btn-primary" id="btn-open-verify">
+            Open document verification
+          </button>
         </div>
 
         <div class="stat-grid" id="stat-grid"></div>
@@ -239,6 +277,142 @@
               <div class="empty-icon">§</div>
               <p>Fill the application form and run an audit to see the verdict,
                 evidence citations, agent trace and appeal routing.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ----------------------- DOCUMENT VERIFICATION ----------------------- -->
+      <section id="page-verify" class="page">
+        <div class="audit-layout">
+          <div class="card audit-form">
+            <div class="card-head"><h4>Citizen details &amp; document upload</h4></div>
+            <p class="muted">The Verification Agent reads the uploaded document,
+              checks whether it looks genuine, scores how accurate it is for the
+              chosen scheme, and then runs the full eligibility audit.</p>
+
+            <div class="field-grid">
+              <label class="field"><span>Full name</span>
+                <input type="text" id="verify-name" placeholder="e.g. Ramesh Patil" /></label>
+              <label class="field"><span>Email (for government notice)</span>
+                <input type="email" id="verify-email" placeholder="citizen@example.in" /></label>
+              <label class="field"><span>Mobile (optional)</span>
+                <input type="text" id="verify-phone" placeholder="10-digit mobile" /></label>
+              <label class="field"><span>Target scheme</span>
+                <select id="verify-scheme"></select></label>
+            </div>
+
+            <div class="section-label">Eligibility details</div>
+            <div id="verify-fields" class="field-grid"></div>
+
+            <div class="verify-doc-head">
+              <div class="section-label" style="margin:0">Documents required by this scheme</div>
+            </div>
+            <div class="demo-record-grid" id="verify-demo-records">
+              <button type="button" class="demo-record active" data-variant="genuine">
+                <span class="demo-record-row"><span class="demo-record-name">Ramesh Patil</span>
+                  <span class="demo-tag genuine">Genuine</span></span>
+                <span class="demo-record-note">Valid documents · expected eligible</span>
+              </button>
+              <button type="button" class="demo-record" data-variant="fake">
+                <span class="demo-record-row"><span class="demo-record-name">Sita Devi</span>
+                  <span class="demo-tag fake">Fake data</span></span>
+                <span class="demo-record-note">Forged documents · ineligible + notice</span>
+              </button>
+              <button type="button" class="demo-record" data-variant="missing">
+                <span class="demo-record-row"><span class="demo-record-name">Raju Prasad</span>
+                  <span class="demo-tag missing">Missing</span></span>
+                <span class="demo-record-note">Incomplete details · information needed</span>
+              </button>
+            </div>
+            <div id="verify-required-docs" class="required-docs"></div>
+            <p class="muted" style="margin:10px 0 8px">PDF, DOCX, TXT, PNG or
+              JPG. Upload rows are pre-created for every mandatory document;
+              the agent checks format, readable text, document-type keywords,
+              your name, issuer markers and tampering signs.</p>
+            <div id="verify-demo" class="verify-demo hidden"></div>
+            <div id="verify-doc-rows" class="verify-doc-rows"></div>
+            <button class="btn btn-ghost" id="btn-add-verify-doc" type="button"
+                    style="margin-top:8px">+ Add another document</button>
+
+            <label class="switch" style="margin-top:14px">
+              <input type="checkbox" id="verify-send-notice" checked />
+              <span>Send a government notice by email if a document is fake or
+                the applicant is not eligible</span>
+            </label>
+
+            <button class="btn btn-primary btn-block" id="btn-verify-docs">
+              Verify documents &amp; check eligibility
+            </button>
+            <div id="verify-error" class="muted" style="margin-top:8px"></div>
+          </div>
+
+          <div class="card audit-result" id="verify-result">
+            <div class="empty-state">
+              <div class="empty-icon">§</div>
+              <p>Fill the citizen form, attach at least one document, then click
+                “Verify documents” to see authenticity scores, eligibility and
+                any generated notice.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------------- MANUAL DOCUMENT VERIFICATION ---------------- -->
+      <section id="page-manual" class="page">
+        <div class="audit-layout">
+          <div class="card audit-form">
+            <div class="card-head"><h4>Manually enter a document</h4></div>
+            <p class="muted">Type the details printed on the document. The scorer
+              checks the text, declared document type, applicant name,
+              issuing-authority markers, reference number, issue date and
+              tampering signs, then gives an authenticity score.</p>
+
+            <div class="field-grid">
+              <label class="field"><span>Applicant full name</span>
+                <input type="text" id="manual-name" placeholder="e.g. Ramesh Patil" /></label>
+              <label class="field"><span>Document type</span>
+                <select id="manual-doc-type">
+                  <option value="Aadhaar Card">Aadhaar Card</option>
+                  <option value="Birth Certificate">Birth Certificate</option>
+                  <option value="BPL / Ration Card">BPL / Ration Card</option>
+                  <option value="Income Certificate">Income Certificate</option>
+                  <option value="Caste / Community Certificate">Caste / Community Certificate</option>
+                  <option value="Disability Certificate">Disability Certificate</option>
+                  <option value="Domicile / Residence Certificate">Domicile / Residence Certificate</option>
+                  <option value="Bank Passbook">Bank Passbook</option>
+                  <option value="Land Record">Land Record</option>
+                  <option value="Death Certificate">Death Certificate</option>
+                  <option value="Marriage Certificate">Marriage Certificate</option>
+                  <option value="Student / Education Certificate">Student / Education Certificate</option>
+                  <option value="Other supporting document">Other supporting document</option>
+                </select></label>
+              <label class="field"><span>Issuing authority</span>
+                <input type="text" id="manual-issuer" placeholder="e.g. Tehsil Office Haveli" /></label>
+              <label class="field"><span>Document / reference number</span>
+                <input type="text" id="manual-doc-number" placeholder="e.g. MH-PUN-2024-004521" /></label>
+              <label class="field"><span>Issue date</span>
+                <input type="date" id="manual-issue-date" /></label>
+            </div>
+
+            <label class="field" style="margin-top:12px">
+              <span>Document text (what is printed on the document)</span>
+              <textarea id="manual-text" rows="9"
+                placeholder="e.g. Government of Maharashtra, Tehsil Office Haveli, Income Certificate. This is to certify that Ramesh Patil, resident of ..."></textarea>
+            </label>
+
+            <button class="btn btn-primary btn-block" id="btn-manual-verify">
+              Check document authenticity
+            </button>
+            <div id="manual-error" class="muted" style="margin-top:8px"></div>
+          </div>
+
+          <div class="card audit-result" id="manual-result">
+            <div class="empty-state">
+              <div class="empty-icon">§</div>
+              <p>Enter the document details and text, then click
+                “Check document authenticity” to see the authenticity score,
+                status and a check-by-check breakdown.</p>
             </div>
           </div>
         </div>
@@ -378,6 +552,118 @@
       <!-- ----------------------- SCHEMES ----------------------- -->
       <section id="page-schemes" class="page">
         <div class="scheme-grid" id="scheme-grid"></div>
+      </section>
+
+      <!-- ----------------------- DAILY REPORT ----------------------- -->
+      <section id="page-report" class="page">
+        <div class="card">
+          <div class="card-head">
+            <h4>Daily report to government</h4>
+            <span class="pill pill-muted">Counts must come from verified records</span>
+          </div>
+          <div class="field-grid">
+            <label class="field"><span>Report date</span>
+              <input type="date" id="report-date" /></label>
+            <label class="field"><span>Scheme</span>
+              <select id="report-scheme"></select></label>
+            <label class="field"><span>Total applicants</span>
+              <input type="number" min="0" id="report-total" value="0" /></label>
+            <label class="field"><span>Eligible people</span>
+              <input type="number" min="0" id="report-eligible" value="0" /></label>
+            <label class="field"><span>Not eligible people</span>
+              <input type="number" min="0" id="report-not-eligible" value="0" /></label>
+            <label class="field"><span>Received money</span>
+              <input type="number" min="0" id="report-received" value="0" /></label>
+            <label class="field"><span>Money traced</span>
+              <input type="number" min="0" id="report-traced" value="0" /></label>
+            <label class="field"><span>Money sanctioned (₹)</span>
+              <input type="number" min="0" id="report-sanctioned" value="0" /></label>
+            <label class="field"><span>Amount per beneficiary (₹)</span>
+              <input type="number" min="0" id="report-amount-per" value="0" /></label>
+            <label class="field"><span>Last year eligible (%)</span>
+              <input type="number" min="0" max="100" id="report-last-year-eligible" value="0" /></label>
+            <label class="field"><span>Last year sanctioned (₹)</span>
+              <input type="number" min="0" id="report-last-year-sanctioned" value="0" /></label>
+          </div>
+          <div class="notice-actions">
+            <button class="btn btn-primary" id="btn-report-generate" type="button">Generate daily report</button>
+            <button class="btn btn-ghost" id="btn-report-dummy" type="button">Load dummy data</button>
+            <button class="btn btn-ghost" id="btn-report-download" type="button">Download CSV</button>
+            <button class="btn btn-ghost" id="btn-report-analysis" type="button">Show data analysis</button>
+          </div>
+        </div>
+
+        <div class="card" id="report-output">
+          <div class="muted center">Enter verified counts and generate the daily report.</div>
+        </div>
+
+        <div class="card" id="report-notice-email">
+          <div class="card-head"><h4>Notice &amp; Email</h4></div>
+          <p class="muted">Create a notice and share the generated daily report by email.</p>
+          <div class="field-grid">
+            <label class="field"><span>Recipient name</span>
+              <input type="text" id="report-name" placeholder="Government officer / applicant" /></label>
+            <label class="field"><span>Email address</span>
+              <input type="email" id="report-email" placeholder="officer@example.gov.in" /></label>
+          </div>
+          <label class="field"><span>Subject</span>
+            <input type="text" id="report-subject" /></label>
+          <label class="field"><span>Message</span>
+              <textarea id="daily-report-body" rows="8"></textarea></label>
+          <div class="notice-actions">
+            <button class="btn btn-primary" id="btn-report-notice" type="button">Send notice</button>
+            <button class="btn btn-primary" id="btn-report-email" type="button">Send email</button>
+          </div>
+          <div class="muted" id="report-delivery-status" style="margin-top:8px"></div>
+        </div>
+      </section>
+
+      <!-- ----------------------- DATA ANALYSIS ----------------------- -->
+      <section id="page-data" class="page">
+        <div class="card-head">
+          <h4>Eligibility, money &amp; payment trace analysis</h4>
+          <div class="data-actions">
+            <input type="email" id="data-email" placeholder="officer@example.gov.in"
+                   aria-label="Recipient email for the DOCX report" />
+            <button class="btn btn-ghost" id="btn-data-docx" type="button">Download DOCX</button>
+            <button class="btn btn-primary" id="btn-data-email-docx" type="button">Email DOCX</button>
+            <button class="btn btn-ghost" id="btn-data-refresh" type="button">Refresh analysis</button>
+          </div>
+        </div>
+        <p class="muted" id="data-email-status" style="margin-bottom:12px">
+          Every chart is labelled — values on the bars, % on the donut slices, legends underneath —
+          and the same labelled charts are included in the DOCX.</p>
+        <div class="stat-grid" id="data-stat-grid"></div>
+        <div class="split">
+          <div class="card">
+            <h4>Figure 1 · People breakdown (donut)</h4>
+            <p class="muted">Share of applicants by verdict</p>
+            <canvas id="chart-people" class="chart-canvas" height="260" role="img"
+                    aria-label="Donut graph of eligible, not eligible and other applicants"></canvas>
+            <div id="data-people-chart" class="chart-legend"></div>
+          </div>
+          <div class="card">
+            <h4>Figure 2 · Money breakdown (bars)</h4>
+            <p class="muted">Estimated received, remaining and projected sanction (₹)</p>
+            <canvas id="chart-money" class="chart-canvas" height="260" role="img"
+                    aria-label="Bar graph of money received, remaining and projected sanction"></canvas>
+            <div id="data-money-chart" class="chart-legend"></div>
+          </div>
+        </div>
+        <div class="split">
+          <div class="card">
+            <h4>Figure 3 · Sanctioned / received / remaining (stacked bar)</h4>
+            <canvas id="chart-money-flow" class="chart-canvas chart-canvas-sm" height="110" role="img"
+                    aria-label="Graph showing sanctioned money split into received and remaining"></canvas>
+            <div id="data-money"></div>
+          </div>
+          <div class="card">
+            <h4>Figure 4 · Prediction &amp; last-year comparison (bars)</h4>
+            <canvas id="chart-predict" class="chart-canvas" height="260" role="img"
+                    aria-label="Bar graph comparing last year, current and projected sanction"></canvas>
+            <div id="data-predict"></div>
+          </div>
+        </div>
       </section>
 
       <!-- ----------------------- APPEAL ----------------------- -->
@@ -560,6 +846,10 @@
         </div>
       </section>
     </div>
+    <footer class="gov-footer">
+      <span>YojanaBench — Citizen Welfare Audit Portal (academic demo project)</span>
+      <span>Deterministic · Offline-first · Zero-cost</span>
+    </footer>
   </main>
 
   <!-- ----------------------- VOICE ASSISTANT WIDGET ----------------------- -->
@@ -602,6 +892,16 @@
       </button>
     </div>
 
+    <div class="vb-sync-row">
+      <button id="vb-synchronise" class="vb-interview" type="button"
+              aria-label="Synchronise inbox replies">
+        <span class="vb-interview-text">
+          <strong>Synchronise</strong>
+          <small>Check for new replies</small>
+        </span>
+      </button>
+    </div>
+
     <div class="vb-chips" id="vb-chips" aria-label="Suggested questions"></div>
 
     <div class="vb-footer">
@@ -620,8 +920,68 @@
     <div class="vb-status" id="vb-status" aria-live="polite"></div>
   </div>
 
-  <script src="/static/theme.js?v=1"></script>
-  <script src="/static/app.js?v=7"></script>
-  <script src="/static/voicebot.js?v=12"></script>
+  <!-- ============================ EDIT PROFILE MODAL ============================ -->
+  <div id="profile-modal" class="profile-modal-backdrop" hidden>
+    <div class="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+      <div class="profile-modal-head">
+        <span class="profile-avatar profile-avatar-lg" aria-hidden="true">
+          <span id="prof-avatar-initials">U</span>
+          <img id="prof-photo-img" alt="" hidden />
+        </span>
+        <div class="profile-modal-head-text">
+          <h3 id="profile-modal-title">My Profile</h3>
+          <p>Update your details — changes save to your account.</p>
+        </div>
+        <button class="prof-close" id="btn-close-profile" type="button"
+                aria-label="Close profile editor">✕</button>
+      </div>
+      <div class="profile-modal-body">
+        <div class="prof-photo-row">
+          <span class="muted">Profile photo</span>
+          <span class="prof-photo-actions">
+            <label class="btn btn-ghost btn-sm" for="prof-photo-input">Change photo</label>
+            <button class="btn btn-ghost btn-sm" id="btn-remove-photo" type="button">Remove</button>
+            <input type="file" id="prof-photo-input" accept="image/*" hidden />
+          </span>
+        </div>
+        <label class="field"><span>Full name</span>
+          <input type="text" id="prof-name" autocomplete="name" placeholder="e.g. Geeta Kumari" /></label>
+        <div class="field-grid">
+          <label class="field"><span>Email</span>
+            <input type="email" id="prof-email" autocomplete="email" placeholder="citizen@example.in" /></label>
+          <label class="field"><span>Mobile number</span>
+            <input type="tel" id="prof-phone" autocomplete="tel" placeholder="+91 98XXXXXX01" /></label>
+        </div>
+        <div class="prof-readonly">
+          <div class="prof-dd-row"><span>Username</span><strong id="prof-username">—</strong></div>
+          <div class="prof-dd-row"><span>Role</span><strong id="prof-role-val">—</strong></div>
+          <div class="prof-dd-row"><span>Beneficiary ID</span><strong id="prof-beneficiary">—</strong></div>
+        </div>
+        <div class="section-label">Change password <span class="muted">(leave blank to keep)</span></div>
+        <div class="field-grid">
+          <label class="field"><span>Current password</span>
+            <input type="password" id="prof-cur-pass" autocomplete="current-password" placeholder="••••••" /></label>
+          <label class="field"><span>New password</span>
+            <input type="password" id="prof-new-pass" autocomplete="new-password"
+                   placeholder="Min. 6 characters" /></label>
+        </div>
+        <p id="prof-success" class="prof-success" hidden>Profile saved ✓</p>
+        <p id="prof-error" class="form-error"></p>
+        <div class="notice-actions">
+          <button class="btn btn-ghost prof-logout-btn" id="btn-dash-logout" type="button">Sign out</button>
+          <span style="display:flex;gap:10px">
+            <button class="btn btn-ghost" id="btn-cancel-profile" type="button">Cancel</button>
+            <button class="btn btn-primary" id="btn-save-profile" type="button">Save profile</button>
+          </span>
+        </div>
+        <p class="muted" style="margin-top:8px">Username &amp; role cannot be changed.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/theme.js?v=2"></script>
+  <script src="/static/app.js?v=24"></script>
+  <script src="/static/voicebot.js?v=15"></script>
 </body>
 </html>
+

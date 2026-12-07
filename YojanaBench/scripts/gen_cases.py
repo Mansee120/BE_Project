@@ -155,6 +155,18 @@ PROFILES = [
      {"age": 35, "region": "rural", "bpl": True}, "all"),
     ("PMFME-2023", "Adult entrepreneur",
      {"age": 30}, "all"),
+    ("LADKIBAHIN-2024", "Maharashtra woman with family income Rs. 1.8 lakh",
+     {"age": 34, "gender": "female", "state": "Maharashtra",
+      "annual_income": 180000, "is_income_tax_payer": False,
+      "is_government_employee": False}, "all"),
+    ("LADKIBAHIN-2024", "Maharashtra woman with family income above the Rs. 2.5 lakh ceiling",
+     {"age": 29, "gender": "female", "state": "Maharashtra",
+      "annual_income": 300000, "is_income_tax_payer": False,
+      "is_government_employee": False}, "all"),
+    ("LADKIBAHIN-2024", "Male applicant in Maharashtra",
+     {"age": 40, "gender": "male", "state": "Maharashtra",
+      "annual_income": 150000, "is_income_tax_payer": False,
+      "is_government_employee": False}, "all"),
 ]
 
 

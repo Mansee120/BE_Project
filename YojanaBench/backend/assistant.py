@@ -101,6 +101,9 @@ _SCHEME_ALIASES = {
     "NRLM-2023": ["nrlm", "aajeevika", "self help group", "shg", "आजीविका"],
     "PMFME-2023": ["pmfme", "food processing", "micro food processing",
                    "खाद्य प्रसंस्करण"],
+    "LADKIBAHIN-2024": ["ladki bahin", "majhi ladki bahin", "ladki bahin yojana",
+                        "ladkibahin", "maharashtra women benefit",
+                        "ladki bai", "माजी लाडकी बहीण", "लाडकी बहीण"],
 }
 
 # Question order used by the verbal audit. "gender" is always asked for the
@@ -188,6 +191,15 @@ def _mytag(code):
 
 
 _TR_CACHE = {}
+
+# Built-in Marathi greeting so the assistant can always *open* in Marathi,
+# even when the online translation service is unavailable (offline-first).
+_WELCOME_MR = (
+    "नमस्कार! योजना बेंच मध्ये आपले स्वागत आहे. मी आज आपली मदत करेन. "
+    "बोलण्यासाठी खालील मायक्रोफोनचे बटण दाबून धरा आणि नंतर सोडा, "
+    "किंवा आपला प्रश्न टाइप करा. मी कोणत्याही योजनेबद्दल, आवश्यक कागदपत्रे, "
+    "मिळणारी रक्कम आणि संपूर्ण पात्रता तपासणीबद्दल सांगू शकते."
+)
 
 
 def _translate(word, source, target):
@@ -422,6 +434,8 @@ class Assistant:
         Used by the voice widget when it opens and whenever the user picks a
         different language, so the assistant always greets in that language.
         """
+        if (lang or "en").split("-")[0] == "mr":
+            return {"reply": _WELCOME_MR, "lang": lang}
         reply, _ = self._answer("greet", None)
         return {"reply": self._localise(reply, lang), "lang": lang}
 
@@ -451,6 +465,11 @@ class Assistant:
             return self._advance_audit(session, lang, en)
 
         intent, scheme_id = self._detect(en)
+
+        # Guarantee a Marathi greeting even when online translation is down.
+        if intent == "greet" and (lang or "en").split("-")[0] == "mr":
+            return {"reply": _WELCOME_MR, "lang": lang, "intent": "greet",
+                    "data": {}}
 
         if intent == "create_case":
             if scheme_id or session.get("pending_start"):

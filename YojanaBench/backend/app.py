@@ -7,10 +7,11 @@ benchmark runner and dataset statistics, and serves the single-page dashboard.
 Run with:  python run.py      (or)  uvicorn backend.app:app --reload
 """
 import os
+import re
 
 from fastapi import FastAPI, HTTPException, Header, Depends
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from typing import Optional, List
@@ -29,6 +30,8 @@ from .ablation import AblationRunner
 from .report import build_report
 from .leaderboard import ranked
 from . import assistant as assistant_mod
+from . import document_verifier
+from . import data_report_docx
 from .trace import trace_complaint
 
 app = FastAPI(
@@ -53,6 +56,31 @@ class AuditRequest(BaseModel):
     submitted_documents: Optional[List[str]] = None
     case_id: Optional[str] = None
     use_llm: bool = False
+
+
+class VerifyDocumentFile(BaseModel):
+    filename: str = Field(..., description="Original upload name")
+    doc_type: str = Field("", description="Declared document type, e.g. Aadhaar Card")
+    content_b64: str = Field("", description="Base64 file bytes (data URLs accepted)")
+
+
+class VerifyDocumentsRequest(BaseModel):
+    scheme_id: str = Field(..., description="Scheme the citizen is applying for")
+    applicant: dict = Field(default_factory=dict, description="Eligibility fields")
+    full_name: str = ""
+    email: str = ""
+    phone: str = ""
+    documents: List[VerifyDocumentFile] = Field(default_factory=list)
+    send_notice: bool = False
+
+
+class VerifyManualDocumentRequest(BaseModel):
+    full_name: str = ""
+    doc_type: str = ""
+    issuer: str = ""
+    doc_number: str = ""
+    issue_date: str = ""
+    content_text: str = ""
 
 
 class BenchmarkRequest(BaseModel):
@@ -156,6 +184,18 @@ class RegisterRequest(BaseModel):
     beneficiary_id: Optional[str] = None
 
 
+class ProfileUpdateRequest(BaseModel):
+    """Editable profile fields for the signed-in user (all optional)."""
+    name: Optional[str] = None
+    email: Optional[str] = None
+    phone: Optional[str] = None
+
+
+class PasswordChangeRequest(BaseModel):
+    current_password: str
+    new_password: str
+
+
 class ComplaintRequest(BaseModel):
     scheme_id: str = Field(..., description="Scheme the payment belongs to")
     utr: Optional[str] = Field(None, description="DBT transaction reference, if known")
@@ -230,6 +270,133 @@ def audit(req: AuditRequest):
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     return result
+
+
+@app.post("/api/verify-documents")
+def verify_documents(req: VerifyDocumentsRequest):
+    """Verify uploaded documents, screen eligibility and issue a notice.
+
+    Each document is scored by the deterministic Verification Agent (file
+    signature, readable text, document-type keywords, applicant-name match,
+    issuer markers, tamper markers, metadata). The same applicant is then run
+    through the production audit pipeline for the eligibility verdict. A
+    government-style notice is composed when a document looks fake or the
+    citizen is ineligible, and can be delivered by email (dry-run outbox when
+    SMTP is not configured).
+    """
+    scheme = pipeline.corpus.get_scheme(req.scheme_id)
+    if not scheme:
+        raise HTTPException(status_code=404,
+                            detail=f"Unknown scheme: {req.scheme_id}")
+    if not req.documents:
+        raise HTTPException(status_code=400,
+                            detail="Upload at least one document to verify.")
+
+    applicant = dict(req.applicant or {})
+    if req.full_name:
+        applicant["full_name"] = req.full_name
+    if req.email:
+        applicant["email"] = req.email
+    if req.phone:
+        applicant["phone"] = req.phone
+
+    docs = [d.model_dump() for d in req.documents]
+    report = document_verifier.verify_application(
+        scheme, applicant, docs, full_name=req.full_name)
+
+    submitted = [(d.get("doc_type") or d.get("filename") or "").strip()
+                 for d in docs]
+    try:
+        audit = pipeline.run_case(req.scheme_id, applicant,
+                                  submitted_documents=submitted,
+                                  use_llm=False)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+
+    integrity = audit["verification"].get("integrity_flags", [])
+    penalty = sum(15 if f.get("severity") == "high"
+                  else 8 if f.get("severity") == "medium" else 3
+                  for f in integrity)
+    if penalty:
+        report["integrity_penalty"] = penalty
+        report["overall_score"] = round(
+            max(0.0, report["overall_score"] - penalty), 1)
+        if report["fake_count"]:
+            report["status"] = "fake"
+            report["overall_score"] = min(report["overall_score"], 45.0)
+        elif report["suspicious_count"] or report["overall_score"] < 80:
+            report["status"] = "suspicious"
+            report["overall_score"] = min(report["overall_score"], 79.0)
+        else:
+            report["status"] = "genuine"
+
+    verdict = audit["verdict"]
+    missing = (audit["case"].get("missing_documents")
+               or verdict.get("missing_documents") or [])
+    is_fake = report["status"] == "fake" or report["fake_count"] > 0
+    is_ineligible = verdict.get("decision") == "ineligible"
+
+    notice = None
+    delivery = None
+    if is_fake or is_ineligible:
+        recipient = (req.email or applicant.get("email")
+                     or audit["notification"].get("recipient") or "")
+        notice = document_verifier.build_notice(
+            applicant, recipient, scheme, report, verdict, missing, integrity)
+        if req.send_notice:
+            if mail.valid_recipient(recipient):
+                cc = ([audit["notification"]["authority_email"]]
+                      if audit["notification"].get("authority_email") else None)
+                delivery = mail.send(recipient, notice["subject"],
+                                     notice["body_text"], cc=cc)
+                mail.record_outbound(audit["case"], recipient,
+                                     notice["subject"], notice["notice_type"])
+            else:
+                delivery = {"sent": False, "dry_run": True,
+                            "channel": "email", "to": recipient,
+                            "error": "No valid email address supplied"}
+
+    return {
+        "scheme": {"scheme_id": scheme["scheme_id"], "name": scheme["name"]},
+        "citizen": {
+            "full_name": req.full_name or applicant.get("full_name", ""),
+            "email": req.email or applicant.get("email", ""),
+            "phone": req.phone or applicant.get("phone", ""),
+        },
+        "report": report,
+        "audit": {
+            "verdict": verdict,
+            "missing_documents": missing,
+            "integrity_flags": integrity,
+            "document_gap": audit.get("document_gap"),
+            "trace": audit["trace"],
+            "notification": audit["notification"],
+        },
+        "notice": notice,
+        "delivery": delivery,
+    }
+
+
+@app.post("/api/verify-manual-document")
+def verify_manual_document(req: VerifyManualDocumentRequest):
+    """Score a document whose details were typed in manually (no file upload).
+
+    Applies the same transparent Verification-Agent checks to the entered text
+    (document-type keywords, applicant name, issuer markers, tamper markers)
+    and also scores completeness of the manual metadata (issuing authority,
+    reference number, issue date).
+    """
+    return document_verifier.verify_manual_document(req.model_dump())
+
+
+@app.get("/api/verify-documents/demo")
+def verify_documents_demo(scheme_id: str, variant: str = "genuine"):
+    """Return a ready-to-review dummy citizen profile and matching documents."""
+    scheme = pipeline.corpus.get_scheme(scheme_id)
+    if not scheme:
+        raise HTTPException(status_code=404,
+                            detail=f"Unknown scheme: {scheme_id}")
+    return document_verifier.build_demo_case(scheme, variant=variant)
 
 
 @app.get("/api/benchmark")
@@ -313,6 +480,53 @@ def assistant_status():
 def assistant_welcome(lang: str = "en"):
     """Localised greeting spoken when the assistant opens or the language changes."""
     return assistant_mod.assistant.welcome(lang)
+
+
+_TTS_CACHE = {}
+
+
+@app.get("/api/tts")
+def tts_proxy(lang: str = "mr", text: str = ""):
+    """Proxy a cloud text-to-speech clip for languages with no local voice.
+
+    Browsers often have no installed voice for Marathi (or many other Indian
+    languages). The voice widget falls back to this same-origin endpoint, which
+    fetches an MP3 from a public translate-TTS service server-side. Serving it
+    from our own origin avoids the browser-side 404/CORS blocks and lets the
+    assistant speak Marathi from any device with an internet connection.
+    """
+    text = (text or "").strip()[:300]
+    if not text:
+        raise HTTPException(400, "text is required")
+    code = (lang or "mr").split("-")[0].lower()
+    if not code.isalpha() or len(code) > 5:
+        code = "mr"
+    key = (code, text)
+    audio = _TTS_CACHE.get(key)
+    if audio is None:
+        import requests
+        params = {"ie": "UTF-8", "client": "tw-ob", "tl": code,
+                  "q": text, "textlen": len(text)}
+        headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                                 "AppleWebKit/537.36 (KHTML, like Gecko) "
+                                 "Chrome/155.0.0.0 Safari/537.36"}
+        for host in ("https://translate.google.com/translate_tts",
+                     "https://translate.googleapis.com/translate_tts"):
+            try:
+                resp = requests.get(host, params=params, headers=headers,
+                                    timeout=10)
+                ctype = (resp.headers.get("content-type") or "").lower()
+                if resp.ok and resp.content and "audio" in ctype:
+                    audio = resp.content
+                    break
+            except Exception:
+                continue
+        if audio is None:
+            raise HTTPException(503, "Voice service unavailable")
+        if len(_TTS_CACHE) < 500:
+            _TTS_CACHE[key] = audio
+    return Response(content=audio, media_type="audio/mpeg",
+                    headers={"Cache-Control": "public, max-age=86400"})
 
 
 @app.post("/api/assistant")
@@ -511,6 +725,72 @@ def email_send(req: ManualEmailRequest):
     return {"delivery": delivery}
 
 
+class DataDocxRequest(BaseModel):
+    """Data Analysis payload for DOCX generation / emailing."""
+    to: Optional[str] = None
+    subject: Optional[str] = None
+    date: Optional[str] = None
+    scheme_name: Optional[str] = None
+    scheme_id: Optional[str] = None
+    values: dict = {}
+    charts: List[dict] = []
+
+
+def _docx_payload(req: DataDocxRequest) -> dict:
+    return {
+        "date": req.date, "scheme_name": req.scheme_name,
+        "scheme_id": req.scheme_id, "values": req.values or {},
+        "charts": req.charts or [],
+    }
+
+
+def _build_data_docx(req: DataDocxRequest):
+    payload = _docx_payload(req)
+    try:
+        return data_report_docx.build_docx(payload), \
+            data_report_docx.docx_filename(payload)
+    except ImportError:
+        raise HTTPException(status_code=503,
+                            detail="python-docx is not installed on the server")
+
+
+@app.post("/api/data-analysis/docx")
+def data_analysis_docx(req: DataDocxRequest):
+    """Download the Data Analysis charts + labelled tables as a .docx file."""
+    content, filename = _build_data_docx(req)
+    return Response(content=content, media_type=data_report_docx.DOCX_MIME,
+                    headers={"Content-Disposition": f'attachment; filename="{filename}"'})
+
+
+@app.post("/api/data-analysis/email-docx")
+def data_analysis_email_docx(req: DataDocxRequest):
+    """Email the Data Analysis report as a .docx attachment (dry-run offline)."""
+    if not req.to or not mail.valid_recipient(req.to):
+        raise HTTPException(status_code=400,
+                            detail=f"Invalid or blocked recipient email: {req.to!r}")
+    payload = _docx_payload(req)
+    content, filename = _build_data_docx(req)
+    subject = (req.subject or "").strip() or \
+        f"YojanaBench Data Analysis — {payload.get('date') or 'report'}"
+    lines = [
+        "Dear recipient,",
+        "",
+        "Please find attached the YojanaBench Data Analysis report (.docx),",
+        "with labelled charts for eligibility, money received / remaining,",
+        "and sanction prediction.",
+        "",
+        f"Scheme: {payload.get('scheme_name') or payload.get('scheme_id') or '—'}",
+        f"Date: {payload.get('date') or '—'}",
+        "",
+        "Regards,",
+        "YojanaBench (academic demo project)",
+    ]
+    delivery = mail.send(
+        req.to, subject, "\n".join(lines),
+        attachments=[(filename, content, data_report_docx.DOCX_MIME)])
+    return {"delivery": delivery, "filename": filename}
+
+
 @app.get("/api/email/settings")
 def get_email_settings():
     """Current SMTP/IMAP settings (passwords masked)."""
@@ -545,6 +825,42 @@ def whoami(user: dict = Depends(current_user)):
     if not record:
         raise HTTPException(status_code=401, detail="User no longer exists")
     return record
+
+
+_EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+
+
+@app.put("/api/auth/me")
+def update_my_profile(req: ProfileUpdateRequest, user: dict = Depends(current_user)):
+    """Update the signed-in user's editable profile (name / email / phone).
+
+    Returns the updated public record plus a fresh token (the token payload
+    carries the display name).
+    """
+    if req.email is not None and req.email.strip() and not _EMAIL_RE.match(req.email.strip()):
+        raise HTTPException(status_code=400, detail="Enter a valid email address")
+    if req.phone is not None and req.phone.strip():
+        digits = re.sub(r"\D", "", req.phone)
+        if len(digits) < 10:
+            raise HTTPException(status_code=400, detail="Enter a valid mobile number (at least 10 digits)")
+    try:
+        record = auth.update_profile(user["sub"], name=req.name,
+                                     email=req.email, phone=req.phone)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+    return {"user": record, "token": auth.create_token(record)}
+
+
+@app.post("/api/auth/change-password")
+def change_my_password(req: PasswordChangeRequest, user: dict = Depends(current_user)):
+    """Change the signed-in user's password (current password required)."""
+    if len(req.new_password or "") < 6:
+        raise HTTPException(status_code=400, detail="New password must be at least 6 characters")
+    try:
+        record = auth.change_password(user["sub"], req.current_password, req.new_password)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
+    return {"user": record, "token": auth.create_token(record)}
 
 
 @app.post("/api/auth/register")

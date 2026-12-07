@@ -7,14 +7,14 @@ This folder is self-contained and can be published/shipped independently of the 
 
 ```
 data/
-+-- schemes/          35 structured SchemeSchema JSON files (conditions + formulas)
++-- schemes/          36 structured SchemeSchema JSON files (conditions + formulas)
 +-- guidelines/       Rendered guideline "documents" (stand-ins for official PDFs)
 +-- cases/            Sample case applications for the audit demo
 +-- beneficiaries.json Synthetic beneficiary registry (B-0001..B-0012)
 +-- dbt/
 +|   +-- transactions.json  Mock DBT transaction ledger (money-trace ground truth)
 +-- qa/
-+|   +-- qa_benchmark.json   241 QA pairs (eligibility / entitlement / documents / appeal)
++|   +-- qa_benchmark.json   247 QA pairs (eligibility / entitlement / documents / appeal)
 +-- meta/
     +-- leaderboard.json    Public leaderboard entries
 ```
@@ -27,7 +27,7 @@ scripts/gen_cases.py          regenerate the synthetic demo cases
 scripts/gen_qa.py             regenerate the synthetic QA pairs
 ```
 
-## Scheme corpus (35 schemes)
+## Scheme corpus (36 schemes)
 
 | Scheme ID | Name | Category | Level |
 |---|---|---|---|
@@ -66,6 +66,7 @@ scripts/gen_qa.py             regenerate the synthetic QA pairs
 | DDUGKY-2023 | Deen Dayal Upadhyaya Grameen Kaushalya Yojana | skill | central |
 | NRLM-2023 | DAY-NRLM (rural livelihoods) | livelihood | central |
 | PMFME-2023 | PM Formalisation of Micro Food Processing Enterprises | food | central |
+| LADKIBAHIN-2024 | Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra) | women | state |
 
 ## QA benchmark schema
 

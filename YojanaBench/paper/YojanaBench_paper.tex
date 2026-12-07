@@ -1,0 +1,535 @@
+% =====================================================================
+%  YojanaBench — LaTeX submission skeleton (ACL/EMNLP style)
+%  Companion to paper/YojanaBench_paper.md (readable draft) and
+%  paper/TEMPLATE_paper.md (the reusable pattern).
+%
+%  HOW TO USE
+%    1. Copy this file, rename to <paper-name>.tex
+%    2. Download acl.sty + acl_natbib.bst into the same folder
+%    3. Replace every \todo{...} and every ⟨...⟩
+%    4. Regenerate the PDF:  pdflatex main.tex && bibtex main && pdflatex x2
+%
+%  SECTION ORDER IS THE PATTERN — do not reorder:
+%    Intro -> Related Work -> Problem Formulation -> Resource -> System
+%    -> Evaluation -> Discussion -> Limitations -> Future Work -> Conclusion
+% =====================================================================
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{acl_natbib}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{verbatim}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+\newcommand{\scheme}{YojanaBench}
+\newcommand{\y}{\scheme}
+\DeclareMathOperator*{\argmax}{arg\,max}
+
+% ---------------------------------------------------------------------
+\title{\textbf{\y}: An Open Benchmark for Auditable Welfare-Scheme\\
+Decision Reasoning with Tri-State Verdicts, Clause-Cited Evidence,\\
+and Post-Disbursement Money Traces}
+% ---------------------------------------------------------------------
+\author{
+  \textbf{⟨Author One⟩} \textsuperscript{1} \quad
+  \textbf{⟨Author Two⟩} \textsuperscript{2} \quad
+  \textbf{⟨Author Three⟩} \textsuperscript{1} \\
+  \textsuperscript{1}⟨Affiliation 1⟩ \quad
+  \textsuperscript{2}⟨Affiliation 2⟩ \\
+  \texttt{⟨email⟩}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A welfare scheme decides a citizen's entitlement, but the decision is rarely
+reproducible: the rules live in PDFs, the arithmetic is implicit, and ``the
+system says no'' comes with no traceable justification. Existing work on
+government schemes mostly stops at \emph{discovery and conversation}, and the
+recent move toward verifiable, neuro-symbolic reasoning over statutory rules
+\cite{jurayj2026logic,sadowski2025solar} has been confined to tax law, where
+the ground truth is a hand-written logic program and every case is fully
+specified. We present \y, an open benchmark and reference system for
+\emph{decision} reasoning over Indian welfare-scheme documents. The corpus
+encodes 36 schemes as 79 eligibility clauses, 41 entitlement rules, 121
+required-document entries and 101 appeal levels, each with a stable clause
+identifier, and pairs it with 247 question--answer items (56 hand-authored,
+including all 29 boundary/edge cases and all 25 counterfactuals, and 191
+derived from the rule schemas), 65 runnable demo applications, and a
+20-transaction Direct Benefit Transfer ledger. The reference pipeline is a
+multi-agent architecture in which a deterministic three-valued rule engine
+--- never a language model --- produces the verdict and the benefit amount, an
+independent verification agent re-derives the decision from a separate code
+path, every verdict cites the clause identifiers that decided it, and a
+seven-agent money-trace module continues the story after the money is paid.
+Across the 247 items the system reaches \textbf{99.4\% verdict accuracy}
+(167/168 scorable items), \textbf{0.0 absolute entitlement error}, \textbf{1.0
+document F1} and \textbf{0.036 calibration error}, at zero inference cost and
+fully offline. Ablations show that removing verification costs 1.78 accuracy
+points and that replacing deterministic arithmetic with a language-model-style
+estimator raises entitlement error from 0 to 1{,}235.49. Our contribution is
+not the first rule-grounded welfare assistant --- it is the first \emph{open,
+scoreable} one: a tri-state verdict space that admits ``we need one more
+document'', clause-level provenance, counterfactual and document-gap advice
+verified by re-running the rules, and a post-disbursement money trace with a
+citizen-facing escalation notice.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+\begin{itemize}
+  \item \textbf{Problem.} A citizen asks: \emph{am I eligible, for how much,
+        on what grounds, and if you say no, who do I complain to?} Section
+        \ref{sec:related} describes two research streams that each answer part
+        of this.
+  \item \textbf{Gaps.} \textbf{G1} no benchmark scores welfare-scheme
+        \emph{decisions} with verdicts, computed amounts and cited clauses;
+        \textbf{G2} no system treats an \emph{incomplete} citizen record as a
+        first-class case; \textbf{G3} nothing joins a welfare complaint to the
+        sanction order, the ledger and the credit record.
+  \item \textbf{Contributions.} (C1) a structured scheme corpus with stable
+        clause identity; (C2) a benchmark of decision questions with verdict
+        ground truth; (C3) a deterministic, auditable multi-agent reference
+        system; (C4) advisory outputs that are \emph{verified} rather than
+        asserted; (C5) an open evaluation protocol and public leaderboard.
+  \item \textbf{Result.} 99.4\% verdict accuracy, 0.0 entitlement error,
+        ECE 0.036, zero cost; verification worth 1.78\,pp; arithmetic
+        delegation inflates entitlement error to 1{,}235.49.
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+
+Organise by \emph{closest precedent first}, and end every subsection with
+\emph{has / lacks / this paper adds}. See \texttt{paper/GAP\_ANALYSIS.md}.
+
+\subsection{Verifiable, logic-grounded reasoning over statutory rules (closest prior art)}
+Cite \cite{jurayj2026logic,sadowski2025solar} \emph{here}, and state the
+difference explicitly: Prolog/ontology formalisation vs.\ pre-encoded schemas;
+binary verdicts vs.\ tri-state; complete cases vs.\ incomplete records; no
+answer key vs.\ a shared one.
+
+\subsection{Benchmarks for questions, documents and legal reasoning}
+\cite{mialon2023gaia,mathew2021docvqa,fei2024lawbench,guha2024legalbench}
+
+\subsection{Grounding and orchestration}
+\cite{gao2023rag,guo2024multiagent}
+
+\subsection{Indian welfare-scheme access}
+\cite{vaishnav2024need,chaitra2025first,vaishnavi2024hybrid,karunamurthy2026rf,bilal2026agrigov}
+
+\subsection{DBT, leakage and fraud}
+\cite{ahmad2026mule,rbi2025mulehunter}
+
+\subsection{Positioning}
+\begin{table}[t]
+\centering
+\caption{Capability comparison. $\checkmark$ = provided, $\sim$ = partial, --- = not addressed.}
+\label{tab:positioning}
+\begin{tabular}{lccccccccccc}
+\toprule
+\textbf{Work} & \textbf{Verdict} & \textbf{Amount} & \textbf{Incomplete} &
+\textbf{Prov.} & \textbf{Advers.} & \textbf{2nd path} & \textbf{Verified advice} &
+\textbf{Key} & \textbf{Board} & \textbf{Trace} \\
+\midrule
+GAIA \cite{mialon2023gaia}          & --- & --- & --- & --- & --- & --- & --- & \checkmark & --- & --- \\
+DocVQA \cite{mathew2021docvqa}    & --- & --- & --- & --- & --- & --- & --- & \checkmark & --- & --- \\
+LawBench \cite{fei2024lawbench}     & $\sim$ & --- & --- & $\sim$ & --- & --- & --- & \checkmark & --- & --- \\
+LegalBench \cite{guha2024legalbench} & $\sim$ & $\sim$ & --- & $\sim$ & --- & --- & --- & \checkmark & --- & --- \\
+Jurayj+ \cite{jurayj2026logic}      & \checkmark & \checkmark & --- & $\sim$ & --- & $\sim$ & --- & \checkmark & --- & --- \\
+SOLAR \cite{sadowski2025solar}      & \checkmark & \checkmark & --- & \checkmark & --- & \checkmark & --- & \checkmark & --- & --- \\
+PLAT \cite{choi2026plat}            & \checkmark & --- & --- & --- & \checkmark & --- & --- & \checkmark & --- & --- \\
+ShelterCheck \cite{blairst2026tax}   & \checkmark & --- & --- & --- & \checkmark & --- & --- & \checkmark & --- & --- \\
+\midrule
+\textbf{\y (this work)}             & \textbf{3-state} & \textbf{det.} & \textbf{1st-class} &
+\textbf{clause} & \textbf{29+25} & \textbf{yes} & \textbf{yes} & \textbf{247} & \textbf{public} & \textbf{7-agent} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Problem Formulation}
+\label{sec:problem}
+
+A scheme $S = (C, R, D, A)$: eligibility clauses, entitlement rules, required
+documents, appeal hierarchy. A profile $x$ is a \emph{partial} map from fields
+to values.
+
+\textbf{Three-valued evaluation.}
+\[
+\delta(c, x) = \begin{cases}
+? & \text{if } \mathrm{field}(c) \notin x \text{ or } x(\mathrm{field}(c)) = \bot, \\
+\mathrm{op}\!\left(x(\mathrm{field}(c)), \mathrm{value}(c)\right) &
+\text{otherwise,}
+\end{cases}
+\]
+with Kleene-style $\wedge$ / $\vee$ over compounds.
+
+\textbf{Verdict space.}
+\[
+\mathrm{verdict}(S, x) = \begin{cases}
+\text{ineligible} & \exists\, c \in C^{\mathrm{mand}}:\ \delta(c,x) = \mathrm{F},\\
+\text{needs\_info} & \text{otherwise, if some } \delta(c,x) = ?,\ \text{or a mandatory document is missing,}\\
+& \text{or the two decision paths disagree,}\\
+\text{eligible} & \text{otherwise.}
+\end{cases}
+\]
+
+\textbf{Entitlement} is computed in code from the first rule whose guard holds,
+with computation types \textsc{fixed\_amount}, \textsc{per\_member},
+\textsc{wage\_days}, \textsc{coverage}, \textsc{tiered}, and is defined only for
+the \textsc{eligible} verdict.
+
+\textbf{Evidence.} Every verdict returns a set of clause identifiers that
+appear verbatim in the guideline document.
+
+\section{The \y Resource}
+\label{sec:resource}
+
+\subsection{Corpus}
+
+\begin{table}[t]
+\centering
+\caption{Corpus statistics. Every row is the row count of a released CSV.}
+\label{tab:corpus}
+\begin{tabular}{lll}
+\toprule
+\textbf{Artefact} & \textbf{Count} & \textbf{Detail} \\
+\midrule
+Schemes & 36 & 35 central, 1 state (Maharashtra) \\
+Eligibility clauses & 79 & all mandatory; operators: eq 31, gte 22, lte 13, in 7, is\_false 3, lt 1, and 1, or 1 \\
+Entitlement rules & 41 & fixed 31, coverage 7, wage-days 1, tiered 1, per-member 1; 12 carry a \texttt{when} guard \\
+Required documents & 121 & 118 mandatory, 3 optional; 41 distinct names \\
+Appeal levels & 101 & 2--3 levels per scheme; deadlines 15--120 days \\
+Guideline documents & 36 & 54{,}703 characters total \\
+Categories & 21 & largest: pension (5) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Schemes were selected to span the high-volume central welfare programmes and 21
+semantic categories. Each scheme was encoded as a schema (\S\ref{sec:problem})
+and rendered deterministically into a clause-tagged guideline document by
+\texttt{scripts/build\_guidelines.py}, so the text and the structured form
+cannot drift apart.
+
+\subsection{Question items}
+
+\begin{table}[t]
+\centering
+\caption{Item composition. Categories are eligibility (E), entitlement (A),
+documents (D) and appeal (P).}
+\label{tab:items}
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{Group} & \textbf{n} & \textbf{E} & \textbf{A} & \textbf{D} & \textbf{P} & \textbf{edge} & \textbf{c.-fact.} \\
+\midrule
+Hand-authored & 56 & 31 & 18 & 4 & 3 & 29 & 25 \\
+Rule-derived  & 191 & 83 & 36 & 36 & 36 & 0 & 0 \\
+\textbf{Total} & \textbf{247} & \textbf{114} & \textbf{54} & \textbf{40} & \textbf{39} & \textbf{29} & \textbf{25} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure2_composition.pdf}
+\caption{Benchmark composition: question categories (left) and answer-key
+provenance (right). Only the hand-authored block is an independent
+measurement; the derived block takes its reference answers from the engine
+under test.}
+\label{fig:composition}
+\end{figure}
+
+\subsection{Demo cases, DBT ledger, beneficiary registry}
+
+\subsection{Generation protocol and its disclosure}
+State $N_{\text{hand}} = 56$ and that derived items take their reference
+answers from the engine under test, so their text metrics are near-perfect by
+construction and carry no evidence about answer quality.
+
+\section{The Reference System}
+\label{sec:system}
+
+\subsection{Architecture} Eleven agent classes: eight core, two advisory, one
+notification; the corpus agent runs offline, the online path is
+intake $\rightarrow$ retrieval $\rightarrow$ entitlement $\rightarrow$
+verification $\rightarrow$ orchestration $\rightarrow$ appeal $\rightarrow$
+counterfactual $\rightarrow$ document-gap $\rightarrow$ notification, with a
+per-case timing trace.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure1_pipeline.pdf}
+\caption{YojanaBench reference pipeline. Solid arrows are the deterministic
+decision path; dashed arrows are the corpus lookup, the independent
+verification path, the ledger input, and the re-run checks performed by the
+advisory agents. No language model participates in any decision.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Deterministic decision path and the independent verification path}
+The verification agent re-derives the decision by a separate code path
+(it evaluates the raw clause list itself, rather than consuming the
+entitlement agent's per-clause results). Disagreement demotes the verdict to
+\texttt{needs\_info}, removes the confidence bonus, and flags for human
+approval.
+
+\subsection{Retrieval with preserved clause identity}
+BM25 ($k_1{=}1.5$, $b{=}0.75$) and TF-IDF cosine, min--max normalised and
+combined $0.5/0.5$; the retriever never renumbers clauses.
+
+\subsection{Confidence and the human-approval gate}
+$conf = 0.5 + 0.2\,\mathbb{1}[\text{evidence}] + 0.15\,\mathbb{1}[\text{agree}]
++ 0.15\,\mathbb{1}[\text{failed mandatory}] + 0.1\,\mathbb{1}[\text{eligible w/ amount}]
++ 0.05\,\mathbb{1}[\text{docs complete}] - 0.2\,\mathbb{1}[\text{disagree}]$, clamped to
+$[0.05, 0.98]$; human approval below $0.60$, on disagreement, or on a
+high-severity integrity flag.
+
+\subsection{Verified advice}
+Counterfactual advisor: minimal satisfying values per operator, immutable
+fields refused, and every suggestion \emph{re-run} through the rules before
+being reported; document-gap analyzer: missing documents in priority order,
+the underlying verdict if documents were complete, and whether the document
+gate is blocking.
+
+\subsection{Post-disbursement money trace}
+Seven agents; eight-valued verdict vocabulary
+$\{$received, not\_credited, partial, diverted, failed, multiple, not\_found,
+needs\_info$\}$; mule-ring rule: an account that is not the expected one but
+is credited for $\geq 3$ distinct beneficiaries; escalation table mapping
+each verdict to an authority and a deadline.
+
+\subsection{Deployment and reproducibility}
+42 HTTP routes; stdlib PBKDF2-SHA256 (200{,}000 iterations) with HMAC-signed
+12-hour tokens; role-scoped complaints; 145 tests in 9 files; no network, no
+model, no vector store.
+
+\section{Evaluation}
+\label{sec:evaluation}
+
+\subsection{Protocol and metrics}
+Verdict accuracy (over the 168 scorable items), answer accuracy
+(token-F1 $\geq 0.5$), token-F1, exact match, absolute/relative entitlement
+error, document F1, and 5-bucket ECE
+$\mathrm{ECE} = \sum_b \frac{n_b}{N}\left|\overline{c}_b - \overline{a}_b\right|$.
+State the denominator next to every rate.
+
+\subsection{Research questions}
+RQ1 decision accuracy and exact amounts; RQ2 behaviour on boundaries and
+incomplete records; RQ3 component contribution; RQ4 per-citizen
+post-disbursement accountability.
+
+\subsection{RQ1 --- overall performance}
+\begin{table}[t]
+\centering
+\caption{Overall metrics over 247 items (168 verdict-scorable).}
+\label{tab:overall}
+\begin{tabular}{lrl}
+\toprule
+\textbf{Metric} & \textbf{Value} & \textbf{Denominator / note} \\
+\midrule
+Verdict accuracy      & 0.994 & 167/168 scorable items \\
+Answer accuracy (F1 $\ge$ 0.5) & 0.794 & 247 items \\
+Token-F1              & 0.757 & 247 items \\
+Exact Match           & 0.628 & 247 items \\
+Entitlement error (abs) & \textbf{0.0} & items with a reference value \\
+Document F1           & \textbf{1.0} & 40 document items \\
+Calibration ECE       & 0.036 & 5 buckets, verdict items \\
+Edge-case accuracy    & 0.966 & 28/29 edge items \\
+Base-case accuracy    & 1.000 & 139/139 scorable base items \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ1/RQ2 --- the honest split}
+\begin{table}[t]
+\centering
+\caption{Hand-authored vs.\ rule-derived blocks. Only the hand-authored block is an independent measure of answer quality.}
+\label{tab:split}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Block} & \textbf{n} & \textbf{Scorable} & \textbf{Verdict acc.} & \textbf{Token-F1} & \textbf{Answer acc.} \\
+\midrule
+Hand-authored & 56 & 49 & 0.980 & 0.256 & 0.196 \\
+Rule-derived  & 191 & 119 & 1.000 & 0.903 & 0.969 \\
+All          & 247 & 168 & 0.994 & 0.757 & 0.794 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ3 --- ablation}
+\begin{table}[t]
+\centering
+\caption{Ablation over the 247-item benchmark.}
+\label{tab:ablation}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Variant} & \textbf{Verdict acc.} & $\boldsymbol{\Delta}$ (pp) & \textbf{Entitlement err.} & \textbf{Token-F1} \\
+\midrule
+Full pipeline          & 0.994 & ---    & 0.0        & 0.757 \\
+No Verification        & 0.976 & $-1.78$ & 0.0      & 0.749 \\
+LLM-style arithmetic   & 0.994 & $0.00$  & 1{,}235.49 & 0.616 \\
+No counterfactuals     & 1.000 & $+0.60$ & 0.0      & 0.827 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Interpret each row in prose: verification earns its place; arithmetic must not
+be delegated; edge cases are the hard cases.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure3_ablation.pdf}
+\caption{Ablation. Verdict accuracy (left) is almost unchanged by replacing
+deterministic arithmetic, while absolute entitlement error (right) explodes
+from $0$ to $1{,}235.49$.}
+\label{fig:ablation}
+\end{figure}
+
+\subsection{RQ4 --- post-disbursement trace}
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What the closest prior art does that this paper does not}
+\subsection{What this paper adds that nobody has}
+\subsection{Threats to validity}
+\textbf{Construct validity} (schemas are our encoding; guidelines are
+rendered, not official), \textbf{internal validity} (the derived key is
+circular), \textbf{external validity} (35/36 central schemes, one state scheme,
+English-only, synthetic ledger), \textbf{baseline validity} (only constant
+baselines scored so far).
+
+\section{Limitations}
+Numbered, each with consequence and mitigation.
+
+\section{Future Work}
+\begin{itemize}
+  \item Open the leaderboard to 6--10 real language models on the same items.
+  \item A dedicated \emph{incompleteness} benchmark whose correct answer is a
+        named missing field.
+  \item Adversarial items modelled on Shelter Check.
+  \item Replace rendered guidelines with official PDFs + OCR/structure stage.
+  \item More state schemes; Hindi/Marathi items.
+  \item A human validation study of the clause-cited audit.
+  \item A published per-scheme error taxonomy.
+\end{itemize}
+
+\section{Conclusion}
+Restate the narrow claim and the falsifiable next step.
+
+\appendix
+\section{Worked example: scheme schema}
+The complete schema of one scheme (Ladki Bahin, Maharashtra) as stored in
+\texttt{data/schemes/LADKIBAHIN-2024.json}:
+\verbatiminput{data/schemes/LADKIBAHIN-2024.json}
+
+\section{Worked example: evaluation item}
+The benchmark lives in \texttt{data/qa/qa\_benchmark.json} as a JSON list.
+The single failing item of the full pipeline is reproduced below
+(extracted with \texttt{python -c "import json;d=json.load(open('data/qa/qa\_benchmark.json'));print(json.dumps([i for i in d if i['id']=='YB-IGNDPS-0004'],indent=2))"}):
+\begin{verbatim}
+{
+  "id": "YB-IGNDPS-0004",
+  "category": "eligibility",
+  "question": "...",
+  "reference_answer": "...",
+  "ground_verdict": "eligible",
+  "predicted_verdict": "ineligible",
+  "edge_case": "boundary_age",
+  "confidence": 0.98
+}
+\end{verbatim}
+The system reads the applicant's age as failing the 40--59 window because the
+stored age is the lower bound of the band it is compared against; the item
+tests the boundary of the age clause, and it is the only verdict error in the
+247-item benchmark. It is reported rather than removed, per the release
+policy in \S\ref{sec:resource}.
+\section{Reproduction}
+\begin{verbatim}
+python scripts/build_guidelines.py
+python scripts/gen_qa.py
+python scripts/gen_cases.py
+python scripts/export_csv.py
+python report.py
+python benchmark.py --name "YojanaBench (built-in)"
+python -m pytest -q
+\end{verbatim}
+\section{Artifact-to-claim map}
+Claim $\rightarrow$ file path table (see \texttt{paper/YojanaBench\_paper.md}).
+
+\bibliographystyle{acl_natbib}
+\begin{thebibliography}{99}
+
+\bibitem{mialon2023gaia} Mialon, G., Fourrier, C., Swift, C., Wolf, T., LeCun, Y., and Scialom, T.
+  \newblock GAIA: A benchmark for general AI assistants. 2023.
+
+\bibitem{mathew2021docvqa} Mathew, M., Karatzas, D., and Jawahar, C. V.
+  \newblock DocVQA: A dataset for VQA on document images. In \emph{WACV}, 2021.
+
+\bibitem{fei2024lawbench} Fei, Z., Shen, X., Zhu, D., et al.
+  \newblock LawBench: Benchmarking legal knowledge of large language models. 2024.
+
+\bibitem{guha2024legalbench} Guha, N., Nyarko, J., Ho, D. E., et al.
+  \newblock LegalBench: A collaboratively built benchmark for measuring legal reasoning in LLMs. 2024.
+
+\bibitem{gao2023rag} Gao, Y., Xiong, Y., Gao, X., et al.
+  \newblock Retrieval-augmented generation for large language models: A survey. 2023.
+
+\bibitem{guo2024multiagent} Guo, T., Chen, X., Wang, Y., et al.
+  \newblock Large language model based multi-agents: A survey of progress and challenges. 2024.
+
+\bibitem{jurayj2026logic} Jurayj, W., Holzenberger, N., and Van Durme, B.
+  \newblock Language models and logic programs for trustworthy tax reasoning.
+  In \emph{AAAI}, 2026. arXiv:2508.21051.
+
+\bibitem{sadowski2025solar} Sadowski, A. and Chudziak, J. A.
+  \newblock On verifiable legal reasoning: A multi-agent framework with formalized knowledge representations.
+  arXiv:2509.00710, 2025.
+
+\bibitem{choi2026plat} Choi, E., Suh, Y., Lee, S., Oh, H., et al.
+  \newblock Taxation perspectives from large language models: A case study on additional tax penalties.
+  arXiv:2503.03444, 2026.
+
+\bibitem{blairst2026tax} Blair-Stanek, A., Holzenberger, N., and Van Durme, B.
+  \newblock Can LLMs identify tax abuse? In \emph{AAAI}, 2026. arXiv:2508.20097.
+
+\bibitem{vaishnav2024need} Vaishnav, V. and Nathan, G. O.
+  \newblock Need of retrieval augmented generation for conversational assistants for government social welfare scheme popularization.
+  \emph{International Journal of Science and Research Archive}, 13(01):1299--1312, 2024.
+
+\bibitem{chaitra2025first} Chaitra, C. R., Voora, P., Bikkina, B. R., et al.
+  \newblock First impressions from comparing form-based and conversational interfaces for public service access in India.
+  In \emph{HCI+NLP}, pages 60--71, 2025.
+
+\bibitem{vaishnavi2024hybrid} Vaishnavi, P. C. and Paramarthalingam, A.
+  \newblock AI-driven chatbot for government scheme accessibility in India using hybrid RAG with LLMs. 2024.
+
+\bibitem{karunamurthy2026rf} Karunamurthy, A. and Barath, S.
+  \newblock AI-driven welfare scheme recommendation using random forest and RAG. \emph{IJLTEMAS}, 2026.
+
+\bibitem{bilal2026agrigov} Bilal, M. and Gopakumar, G.
+  \newblock AgriGov: A structured multilingual dataset curation for Indian government schemes for farmers.
+  arXiv:2606.08272, 2026.
+
+\bibitem{ahmad2026mule} Ahmad, O. and Deodhar, A.
+  \newblock Money-mule detection as a relational learning problem: A study on the RBIH NFPC dataset.
+  arXiv:2610.21314, 2026.
+
+\bibitem{rbi2025mulehunter} Reserve Bank of India.
+  \newblock MuleHunter.AI --- AI/ML solution for mule account detection. Press Information Bureau, 2025.
+
+\end{thebibliography}
+
+\end{document}

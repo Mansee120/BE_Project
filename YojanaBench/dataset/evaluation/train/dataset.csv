@@ -1,0 +1,1001 @@
+id,category,reference_answer,verdict_reference,entitlement_reference,scorable_verdict
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-SVA-D001,documents,"Required documents: Aadhaar Card, Letter of Recommendation from Urban Local Body, Bank Account Passbook",informational,,False
+YB-MDM-D001,documents,"Required documents: Aadhaar Card, School Enrolment Certificate",informational,,False
+YB-SBMG-D001,documents,"Required documents: Aadhaar Card, BPL Card, Bank Account Passbook",informational,,False
+YB-PMJDY-D001,documents,"Required documents: Aadhaar Card, Address Proof, Passport Size Photograph",informational,,False
+YB-PMJJBY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Consent cum Declaration Form",informational,,False
+YB-PMS-D001,documents,"Required documents: Caste Certificate (SC), Income Certificate, Class 10 Marksheet, Fee Receipt / Admission Proof",informational,,False
+YB-IGNDPS-0005,documents,"Disability Certificate (80%+), BPL Card, Aadhaar Card and Bank Account Passbook.",informational,,False
+YB-PDS-0006,eligibility,"Needs information - the mandatory Ration Card is missing, so eligibility cannot be confirmed yet.",needs_info,,True
+YB-PDS-S048,eligibility,Eligible. Entitlement: 35 kg/month. 35 kg/month (fixed entitlement),eligible,,True
+YB-PMKISAN-0003,eligibility,Ineligible. Income-tax payers are excluded from the scheme.,ineligible,,True
+YB-NSP-S045,eligibility,Eligible. Entitlement: 3500 INR/year. 3500 INR/year (fixed entitlement),eligible,,True
+YB-PMKUSUM-S086,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-ESRAM-S008,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMJAY-0003,eligibility,Ineligible. The family is not identified as an eligible household under SECC criteria.,ineligible,,True
+YB-PMAYU-S056,eligibility,Eligible. Entitlement: 267000 INR. 267000 INR (fixed entitlement),eligible,,True
+YB-PMEGP-S060,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKISAN-0004,eligibility,Ineligible. The applicant is not a landholding farmer family.,ineligible,,True
+YB-PDS-0004,eligibility,Ineligible. Income-tax payers are excluded from Priority Household coverage under the Act.,ineligible,,True
+YB-PMS-0004,eligibility,"Ineligible. Parental income exceeds the Rs. 2,50,000 ceiling.",ineligible,,True
+YB-IGNDPS-S013,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-MDM-S032,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0004,eligibility,Ineligible. The household is not SECC-listed (or Gram Sabha verified).,ineligible,,True
+YB-IGNOAPS-S019,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-0001,eligibility,"Eligible. The household is houseless/kutcha, does not own a pucca house and is SECC-listed.",eligible,,True
+YB-IGNOAPS-S017,eligibility,Eligible. Entitlement: 200 INR/month. 200 INR/month (fixed entitlement),eligible,,True
+YB-IGNOAPS-0006,eligibility,Needs information - the mandatory bank passbook is missing.,needs_info,,True
+YB-PMJAY-S068,eligibility,Eligible. Entitlement: 500000 INR/family/year. 500000 INR/family/year (insurance coverage),eligible,,True
+YB-MGNREGA-S036,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMFME-S065,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (fixed entitlement),eligible,,True
+YB-PMAYG-S052,eligibility,Eligible. Entitlement: 120000 INR/unit. 120000 INR/unit (fixed entitlement),eligible,,True
+YB-EDGE-0003,eligibility,Both schemes are applicable - the applicant qualifies for IGNOAPS and IGNWPS; overlapping entitlements must be flagged for the officer.,eligible,,True
+YB-NSP-0001,eligibility,"Eligible. The student is ST, in Class 9 and parental income is within the Rs. 2,50,000 ceiling.",eligible,,True
+YB-IGNDPS-0001,eligibility,"Eligible. Disability is 80% or more, age is 18+ and the household is BPL.",eligible,,True
+YB-SUI-S110,eligibility,Eligible. Entitlement: 1000000 INR. 1000000 INR (insurance coverage),eligible,,True
+YB-ICDS-S010,eligibility,Eligible. Entitlement: 0 INR (in-kind nutrition and pre-school). 0 INR (in-kind nutrition and pre-school) (fixed entitlement),eligible,,True
+YB-IGNOAPS-0001,eligibility,Eligible. The applicant is 60+ years and belongs to a BPL household.,eligible,,True
+YB-JJM-S026,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMKMY-S083,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-S050,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-APY-S002,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-NRLM-S042,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S107,eligibility,Eligible. Entitlement: 250 INR. 250 INR (fixed entitlement),eligible,,True
+YB-MDM-S031,eligibility,Eligible. Entitlement: 0 INR (in-kind cooked meal). 0 INR (in-kind cooked meal) (fixed entitlement),eligible,,True
+YB-NSP-S044,eligibility,Eligible. Entitlement: 7000 INR/year. 7000 INR/year (fixed entitlement),eligible,,True
+YB-PMKISAN-S079,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SBMG-S104,eligibility,Eligible. Entitlement: 12000 INR. 12000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S021,eligibility,Eligible. Entitlement: 300 INR/month. 300 INR/month (fixed entitlement),eligible,,True
+YB-PMJAY-0001,eligibility,Eligible. The family is an eligible BPL household and there is no cap on family size.,eligible,,True
+YB-PMSBY-S096,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMAYG-S054,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMMVY-S088,eligibility,Eligible. Entitlement: 5000 INR. 5000 INR (fixed entitlement),eligible,,True
+YB-IGNWPS-S023,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMSBY-S095,eligibility,Eligible. Entitlement: 200000 INR. 200000 INR (insurance coverage),eligible,,True
+YB-PMFME-S066,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-SSY-S108,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PDS-0001,eligibility,Eligible. An AAY household resident in the state and not an income-tax payer qualifies under the National Food Security Act.,eligible,,True
+YB-ESRAM-S007,eligibility,Eligible. Entitlement: 0 INR (in-kind registration and benefits access). 0 INR (in-kind registration and benefits access) (fixed entitlement),eligible,,True
+YB-PMS-0005,eligibility,Ineligible. The scheme is restricted to Scheduled Caste students.,ineligible,,True
+YB-PMFBY-S063,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-PMS-S093,eligibility,Ineligible. One or more mandatory eligibility criteria are not satisfied.,ineligible,,True
+YB-MUDRA-S038,eligibility,Eligible. Entitlement: 50000 INR. 50000 INR (tiered entitlement),eligible,,True
+YB-MGNREGA-S035,eligibility,Eligible. Entitlement: 22100 INR/day. 221 INR/day x 100 days = 22100 INR/year,eligible,,True
+YB-PMAYG-0003,eligibility,"Ineligible. The household owns a pucca house, which is a mandatory exclusion.",ineligible,,True
+YB-NSP-0002,entitlement,"Rs. 7,000 per year including ad-hoc grant (day scholar).",eligible,7000,True
+YB-PMFBY-E064,entitlement,Entitlement: 100000 INR.,eligible,100000,True
+YB-PMJJBY-E077,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMKISAN-0002,entitlement,"Rs. 2,000 per instalment, three times a year - Rs. 6,000 per year.",eligible,2000,True
+YB-IGNWPS-0005,entitlement,Rs. 500 per month (enhanced rate for 80+ years).,eligible,500,True
+YB-KCC-E030,entitlement,Entitlement: 300000 INR.,eligible,300000,True
+YB-PMS-0003,entitlement,"Rs. 7,500 per year (day-scholar maintenance allowance including book grant).",eligible,7500,True
+YB-PMSBY-E097,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-SUI-E112,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-PMS-E094,entitlement,Entitlement: 13500 INR/year.,eligible,13500,True
+YB-PMUY-E100,entitlement,Entitlement: 1600 INR.,eligible,1600,True
+YB-PMKISAN-E081,entitlement,Entitlement: 2000 INR/instalment.,eligible,2000,True
+YB-IGNWPS-0002,entitlement,Rs. 300 per month.,eligible,300,True
+YB-PMMVY-E090,entitlement,Entitlement: 5000 INR.,eligible,5000,True
+YB-PMAYG-0002,entitlement,"Rs. 1,20,000 per unit in plain areas.",eligible,120000,True
+YB-ICDS-E012,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-ESRAM-E009,entitlement,No monetary entitlement applies to this scheme.,eligible,,True
+YB-PDS-0003,entitlement,25 kg per month (5 kg per person x 5 members).,eligible,25,True
+YB-PMJDY-E074,entitlement,Entitlement: 200000 INR.,eligible,200000,True
+YB-PMFME-E067,entitlement,Entitlement: 1000000 INR.,eligible,1000000,True
+YB-IGNDPS-E016,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-IGNWPS-E024,entitlement,Entitlement: 300 INR/month.,eligible,300,True
+YB-NSP-E047,entitlement,Entitlement: 7000 INR/year.,eligible,7000,True
+YB-EDGE-0001,entitlement,Rs. 500 per month - the enhanced rate applies from age 80 (boundary inclusive).,eligible,500,True
+YB-APY-E003,entitlement,Entitlement: 1000 INR/month.,eligible,1000,True
+YB-PDS-0002,entitlement,35 kg of foodgrains per household per month.,eligible,35,True
+YB-KCC-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMVK-A001,appeal,"Appeal procedure: Level 1: Gram Panchayat or MSME-DI Office within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-JJM-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Water and Sanitation Mission within 60 days,informational,,False
+YB-PMUY-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Supply Officer within 60 days; Level 3: State Food Commission within 90 days,informational,,False
+YB-SBMG-A001,appeal,Appeal procedure: Level 1: Gram Panchayat within 15 days; Level 2: Block Development Officer (BDO) within 30 days; Level 3: District Panchayat within 60 days,informational,,False
+YB-PMMVY-A001,appeal,Appeal procedure: Level 1: Child Development Project Officer (CDPO) within 30 days; Level 2: District Programme Officer within 60 days; Level 3: State Health and Family Welfare Authority within 90 days,informational,,False
+YB-MDM-A001,appeal,Appeal procedure: Level 1: School Headmaster within 15 days; Level 2: Block Education Officer within 30 days; Level 3: District Education Officer within 60 days,informational,,False
+YB-ESRAM-A001,appeal,Appeal procedure: Level 1: eShram Helpdesk within 30 days; Level 2: State Labour Commissioner within 60 days; Level 3: Ministry of Labour and Employment within 90 days,informational,,False
+YB-PMJJBY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Insurance Ombudsman within 90 days; Level 3: Department of Financial Services within 120 days,informational,,False
+YB-PMS-A001,appeal,Appeal procedure: Level 1: Institute Scholarship Nodal Officer within 15 days; Level 2: State Scheduled Caste Development Department within 45 days,informational,,False
+YB-PMKMY-A001,appeal,Appeal procedure: Level 1: Common Service Centre Nodal Officer within 30 days; Level 2: State Nodal Officer within 60 days; Level 3: Ministry of Agriculture and Farmers Welfare within 90 days,informational,,False
+YB-DDUGKY-A001,appeal,Appeal procedure: Level 1: Block Programme Manager within 30 days; Level 2: District Programme Manager within 60 days; Level 3: State Programme Director within 90 days,informational,,False
+YB-IGNWPS-A001,appeal,Appeal procedure: Level 1: Block Development Officer (BDO) within 30 days; Level 2: District Social Welfare Officer within 60 days; Level 3: State Social Welfare Commission within 90 days,informational,,False
+YB-PMAYU-A001,appeal,Appeal procedure: Level 1: Municipal Commissioner within 30 days; Level 2: State Housing Board within 60 days; Level 3: Ministry of Housing and Urban Affairs within 90 days,informational,,False
+YB-APY-A001,appeal,Appeal procedure: Level 1: Bank Nodal Officer within 30 days; Level 2: PFRDA Grievance Redressal Cell within 60 days; Level 3: Pension Ombudsman within 90 days,informational,,False
+YB-PMJDY-A001,appeal,Appeal procedure: Level 1: Bank Branch Manager within 15 days; Level 2: Lead District Manager within 45 days; Level 3: Banking Ombudsman within 90 days,informational,,False
+YB-PMEGP-A001,appeal,"Appeal procedure: Level 1: KVIC or KVIB District Officer within 30 days; Level 2: State Director (KVIC/KVIB) within 60 days; Level 3: Ministry of Micro, Small and Medium Enterprises within 90 days",informational,,False
+YB-PMFME-A001,appeal,Appeal procedure: Level 1: District Food Processing Officer within 30 days; Level 2: State Nodal Agency within 60 days; Level 3: Ministry of Food Processing Industries within 90 days,informational,,False
+YB-NSP-A001,appeal,Appeal procedure: Level 1: School Scholarship Nodal Officer within 15 days; Level 2: State Education Department (SC/ST Welfare) within 45 days,informational,,False
+YB-IGNWPS-D001,documents,"Required documents: Death Certificate of Husband, BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMJAY-0004,documents,Ayushman Card / SECC eligibility proof and Aadhaar Card are required; a Ration Card is optional.,informational,,False
+YB-PMFME-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False
+YB-PDS-0005,documents,"Ration Card, Aadhaar Card and Residence/Address Proof.",informational,,False
+YB-PMMVY-D001,documents,"Required documents: Aadhaar Card, Mother and Child Protection (MCP) Card, Bank Account Passbook",informational,,False
+YB-MGNREGA-D001,documents,"Required documents: Job Card, Aadhaar Card, Bank/Post Office Account Passbook",informational,,False
+YB-IGNDPS-D001,documents,"Required documents: Disability Certificate (80% or more), Age Proof (Birth Certificate/School Certificate), BPL Card, Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMKISAN-D001,documents,"Required documents: Land Ownership Records (Khatauni/7-12 Extract), Aadhaar Card, Bank Account Passbook",informational,,False
+YB-PMVK-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Proof of Trade or Profession",informational,,False
+YB-DDUGKY-D001,documents,"Required documents: Aadhaar Card, Age Proof, Bank Account Passbook",informational,,False
+YB-MUDRA-D001,documents,"Required documents: Aadhaar Card, Business Plan, Bank Account Passbook",informational,,False
+YB-APY-D001,documents,"Required documents: Aadhaar Card, Bank Account Passbook, Mobile Number",informational,,False
+YB-PMEGP-D001,documents,"Required documents: Aadhaar Card, Project Report, Bank Account Passbook",informational,,False

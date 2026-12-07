@@ -1,0 +1,1001 @@
+scheme_id,clause_id,type,text
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.
+JJM-2023,JJM-C1,,The applicant must live in a rural area.
+KCC-2023,KCC-C1,,The applicant must be 18 years of age or older.
+MDM-2023,MDM-C2,,The child must be 14 years of age or younger.
+MGNREGA-2023,MGNREGA-C2,,The applicant must be an adult (18 years or older) willing to do unskilled manual work.
+MUDRA-2023,MUDRA-C1,,The applicant must be 18 years of age or older.
+NRLM-2023,NRLM-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+NSP-PREMATRIC-2023,NSP-C2,,The applicant must be studying in Class 9 or Class 10.
+NSP-PREMATRIC-2023,NSP-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PDS-NFSA-2023,PDS-C2,,The applicant must be a resident of the State/UT where the ration card is issued.
+PDS-NFSA-2023,PDS-C1,,The household must hold a valid ration card classified as either Antyodaya Anna Yojana (AAY) or Priority Household (PHH).
+PMAYG-2023,PMAYG-C2,,The household must not own a pucca house in any part of the country.
+PMAYG-2023,PMAYG-C1,,The household must be a rural household without a pucca house (houseless or kutcha house).
+PMAYU-2023,PMAYU-C1,,The applicant's annual family income must not exceed Rs. 3 lakh.
+PMEGP-2023,PMEGP-C1,,The applicant must be 18 years of age or older.
+PMFBY-2023,PMFBY-C1,,The applicant must be a farmer with an insurable crop.
+PMFME-2023,PMFME-C1,,The applicant must be 18 years of age or older.
+PMJAY-2023,PMJAY-C3,,There is no cap on family size or age of members under the scheme.
+PMJAY-2023,PMJAY-C2,,The applicant must be a resident household of the concerned State/UT.
+PMJDY-2023,PMJDY-C1,,The applicant must be 10 years of age or older.
+PMJJBY-2023,PMJJBY-C1,,The applicant must be 18 years of age or older.
+PMKISAN-2023,PMKISAN-C2,,Institutional landholders and persons holding constitutional posts are excluded.
+PMKISAN-2023,PMKISAN-C3,,Income-tax payers are excluded from the scheme.
+PMKMY-2023,PMKMY-C1,,The applicant must be a farmer.
+PMKUSUM-2023,PMKUSUM-C1,,The applicant must be a farmer.
+PMMVY-2023,PMMVY-C1,,The applicant must be 19 years of age or older.
+PMS-SC-2023,PMS-C3,,"Parental/guardian annual income must not exceed Rs. 2,50,000."
+PMS-SC-2023,PMS-C1,,The applicant must belong to a Scheduled Caste (SC) category.
+PMSBY-2023,PMSBY-C2,,The applicant must be 70 years of age or younger.
+PMUY-2023,PMUY-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+PMUY-2023,PMUY-C1,,The applicant must be 18 years of age or older.
+PMVK-2023,PMVK-C1,,The applicant must be 18 years of age or older.
+SBMG-2023,SBMG-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+SSY-2023,SSY-C1,,The account must be opened for a girl child.
+SUI-2023,SUI-C2,,The applicant must be a woman or belong to a Scheduled Caste or Scheduled Tribe.
+SVA-2023,SVA-C1,,The applicant must be 18 years of age or older.
+APY-2023,APY-C2,,The applicant must be 40 years of age or younger.
+APY-2023,APY-C1,,The applicant must be 18 years of age or older.
+DDUGKY-2023,DDUGKY-C2,,The applicant must be 35 years of age or younger.
+ESRAM-2023,ESRAM-C1,,The applicant must be 16 years of age or older.
+ICDS-2023,ICDS-C1,,The child must be 6 years of age or younger.
+IGNDPS-2023,IGNDPS-C4,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNDPS-2023,IGNDPS-C3,,The applicant must have a disability of 80% or more.
+IGNOAPS-2023,IGNOAPS-C2,,The applicant must belong to a Below Poverty Line (BPL) household.
+IGNWPS-2023,IGNWPS-C2,,The applicant must be 40 years of age or older.
+IGNWPS-2023,IGNWPS-C1,,The applicant must be a widow.

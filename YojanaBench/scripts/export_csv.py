@@ -11,7 +11,7 @@ into pandas without any JSON parsing:
     entitlement_rules.csv     scheme entitlement rules (long form)
     required_documents.csv    required documents (long form)
     appeal_hierarchy.csv      appeal levels (long form)
-    qa_benchmark.csv          the 100 human-verified QA pairs (+ applicant cols)
+    qa_benchmark.csv          the 247 QA pairs (56 hand-authored + 191 derived) (+ applicant cols)
     cases.csv                 the sample demo applications (+ applicant cols)
     beneficiaries.csv         the DBT beneficiary registry
     dbt_transactions.csv      the mock DBT transaction ledger

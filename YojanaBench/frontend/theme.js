@@ -21,6 +21,11 @@
     var dark = theme === "dark";
     document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
     try { localStorage.setItem(KEY, dark ? "dark" : "light"); } catch (e) { /* ignore */ }
+    try {
+      window.dispatchEvent(new CustomEvent("yb-theme-changed", {
+        detail: { theme: dark ? "dark" : "light" },
+      }));
+    } catch (e) { /* older browsers: charts redraw on next render */ }
 
     var btns = document.querySelectorAll(".theme-toggle");
     for (var i = 0; i < btns.length; i++) {

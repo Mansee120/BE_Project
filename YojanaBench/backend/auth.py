@@ -198,3 +198,45 @@ def create_user(username: str, password: str, role: str, name: str = "",
     data.setdefault("users", []).append(user)
     _save_raw(data)
     return _public(user)
+
+
+def update_profile(username: str, name: str = None, email: str = None,
+                   phone: str = None) -> dict:
+    """Update the editable profile fields (name / email / phone) of a user.
+
+    Only fields that are not ``None`` are changed. Username, role and
+    beneficiary link are identity fields and stay read-only. Raises
+    ``ValueError`` when the user does not exist or a value is invalid.
+    """
+    _seed_if_empty()
+    data = _load_raw()
+    for user in data.get("users", []):
+        if user["username"] != username:
+            continue
+        if name is not None:
+            name = name.strip()
+            if not name:
+                raise ValueError("Full name cannot be empty")
+            user["name"] = name[:80]
+        if email is not None:
+            user["email"] = email.strip()
+        if phone is not None:
+            user["phone"] = phone.strip()
+        _save_raw(data)
+        return _public(user)
+    raise ValueError("User not found")
+
+
+def change_password(username: str, current_password: str, new_password: str) -> dict:
+    """Change a user's password after verifying the current one."""
+    _seed_if_empty()
+    data = _load_raw()
+    for user in data.get("users", []):
+        if user["username"] != username:
+            continue
+        if not verify_password(current_password or "", user.get("password", "")):
+            raise ValueError("Current password is incorrect")
+        user["password"] = hash_password(new_password)
+        _save_raw(data)
+        return _public(user)
+    raise ValueError("User not found")

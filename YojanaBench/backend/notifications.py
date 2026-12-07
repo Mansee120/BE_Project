@@ -21,6 +21,7 @@ import os
 import re
 import smtplib
 import ssl
+from email.mime.application import MIMEApplication
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import formataddr, formatdate
@@ -168,30 +169,43 @@ class MailClient:
 
     # -- compose --------------------------------------------------------------
     @staticmethod
-    def _build_message(to, subject, body_text, body_html=None, cc=None, from_name=None):
+    def _build_message(to, subject, body_text, body_html=None, cc=None, from_name=None,
+                       attachments=None):
         sender = config.SMTP_USER or "no-reply@yojanabench.local"
-        msg = MIMEMultipart("alternative")
+        alt = MIMEMultipart("alternative")
+        alt.attach(MIMEText(body_text or "", "plain", "utf-8"))
+        alt.attach(MIMEText(body_html or _text_to_html(body_text), "html", "utf-8"))
+        if attachments:
+            msg = MIMEMultipart("mixed")
+            msg.attach(alt)
+            for filename, data, mime_type in attachments:
+                part = MIMEApplication(data, _subtype=(mime_type or "").split("/", 1)[-1] or "octet-stream")
+                part.add_header("Content-Disposition", "attachment", filename=filename)
+                msg.attach(part)
+        else:
+            msg = alt
         msg["Subject"] = subject
         msg["From"] = formataddr((from_name or config.SMTP_FROM_NAME, sender))
         msg["To"] = to
         if cc:
             msg["Cc"] = ", ".join(cc) if isinstance(cc, (list, tuple)) else str(cc)
         msg["Date"] = formatdate(localtime=True)
-        msg.attach(MIMEText(body_text or "", "plain", "utf-8"))
-        msg.attach(MIMEText(body_html or _text_to_html(body_text), "html", "utf-8"))
         return msg
 
     # -- send -----------------------------------------------------------------
-    def send(self, to, subject, body_text, body_html=None, cc=None, from_name=None) -> dict:
+    def send(self, to, subject, body_text, body_html=None, cc=None, from_name=None,
+             attachments=None) -> dict:
         """Send (or dry-run to the outbox). Never raises; returns a status dict."""
         result = {
             "sent": False, "dry_run": True, "to": to, "cc": list(cc or []),
             "subject": subject, "error": None,
+            "attachments": [a[0] for a in (attachments or [])],
         }
         if not self.valid_recipient(to):
             result["error"] = f"invalid recipient: {to!r}"
             return result
-        msg = self._build_message(to, subject, body_text, body_html, cc, from_name)
+        msg = self._build_message(to, subject, body_text, body_html, cc, from_name,
+                                  attachments=attachments)
         if not self.smtp_available():
             result["outbox_path"] = self._write_outbox(msg)
             return result

@@ -1,0 +1,1001 @@
+scheme_id,level,authority,deadline_days
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30
+PMJAY-2023,1,Ayushman Mitra / Hospital Grievance Desk,15
+PMJDY-2023,2,Lead District Manager,45
+PMJJBY-2023,3,Department of Financial Services,120
+PMKISAN-2023,1,District Agriculture Officer,30
+PMKMY-2023,3,Ministry of Agriculture and Farmers Welfare,90
+PMKUSUM-2023,3,Ministry of New and Renewable Energy,90
+PMMVY-2023,2,District Programme Officer,60
+PMS-SC-2023,2,State Scheduled Caste Development Department,45
+PMSBY-2023,3,Insurance Ombudsman,90
+PMUY-2023,3,State Food Commission,90
+PMVK-2023,3,"Ministry of Micro, Small and Medium Enterprises",90
+SBMG-2023,1,Gram Panchayat,15
+SSY-2023,2,District Savings Officer,60
+SUI-2023,1,Bank Branch Manager,15
+SVA-2023,2,Municipal Commissioner,60
+APY-2023,3,Pension Ombudsman,90
+DDUGKY-2023,1,Block Programme Manager,30
+ESRAM-2023,1,eShram Helpdesk,30
+ICDS-2023,1,Anganwadi Worker,15
+IGNDPS-2023,3,State Social Welfare Commission,90
+IGNOAPS-2023,3,State Social Welfare Commission,90
+IGNWPS-2023,1,Block Development Officer (BDO),30
+JJM-2023,1,Gram Panchayat,15
+KCC-2023,1,Bank Branch Manager,15
+MDM-2023,3,District Education Officer,60
+MGNREGA-2023,2,District Programme Coordinator,30
+MUDRA-2023,1,Bank Branch Manager,15
+NRLM-2023,3,State Rural Livelihoods Mission,90
+NSP-PREMATRIC-2023,1,School Scholarship Nodal Officer,15
+PDS-NFSA-2023,1,District Supply Officer (DSO),30
+PMAYG-2023,2,District Rural Development Agency (DRDA),60
+PMAYU-2023,2,State Housing Board,60
+PMEGP-2023,1,KVIC or KVIB District Officer,30
+PMFBY-2023,2,District Agriculture Officer,60
+PMFME-2023,1,District Food Processing Officer,30

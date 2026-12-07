@@ -139,3 +139,7 @@ if __name__ == "__main__":
           os.path.join(HERE, "Project_Explained.pdf"))
     build(os.path.join(HERE, "Setup_Guide.md"),
           os.path.join(HERE, "Setup_Guide.pdf"))
+    build(os.path.join(HERE, "Overall_Project_Report.md"),
+          os.path.join(HERE, "Overall_Project_Report.pdf"))
+    build(os.path.join(HERE, "Literature_Review.md"),
+          os.path.join(HERE, "Literature_Review.pdf"))

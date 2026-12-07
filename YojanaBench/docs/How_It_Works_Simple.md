@@ -67,7 +67,7 @@ it never decides the answer and never does the maths.
 ```
 YojanaBench
 │
-├── 1) THE DATASET ──────────── 35 schemes, questions & answers, edge cases
+├── 1) THE DATASET ──────────── 36 schemes, questions & answers, edge cases
 │
 ├── 2) THE AUDIT PIPELINE ───── 11 agents: "Does this person qualify,
 │                               and how much do they get?"
@@ -85,7 +85,7 @@ compare scores.
 
 ### 4.1 The Dataset — "The question bank"
 
-* **35 real Indian schemes** (MGNREGA, PM-KISAN style schemes, PDS ration
+* **36 real Indian schemes** (MGNREGA, PM-KISAN style schemes, PDS ration
   card, scholarships, pensions, crop insurance, …).
 * For each scheme we wrote **questions** like:
   * *"Is a 70-year-old BPL man eligible?"* → eligibility
@@ -128,7 +128,7 @@ Here is the whole team. Read them like characters in a story.
 #### 📚 Agent 1 — **Corpus Agent** (the Librarian)
 **Job:** Works **before** anything else, only once when the project starts.
 
-* Reads all 35 scheme files and the guideline documents.
+* Reads all 36 scheme files and the guideline documents.
 * Cuts them into small pieces called **clauses** (one rule = one piece).
 * Builds a **search index** (a card catalogue) so others can find any rule
   fast.
@@ -620,7 +620,7 @@ numbers move — *before* anything is deployed.
 Pick a scheme and one rule field (say `age` for the old-age pension). Type a new
 number. The sandbox:
 
-1. copies the scheme in memory (the real 35 schemes are never touched),
+1. copies the scheme in memory (the real 36 schemes are never touched),
 2. replaces that one threshold everywhere the rule engine reads it,
 3. re-runs the **exact production eligibility check and entitlement maths** on
    every applicant in the benchmark cohort of that scheme,
@@ -718,7 +718,7 @@ THE GUARANTEES: deterministic maths, tri-state verdicts, cited evidence,
 | Ablation study | `backend/ablation.py` |
 | Leaderboard | `backend/leaderboard.py` |
 | Money detectives | `backend/trace/*.py` |
-| Scheme data (35 schemes) | `data/schemes/*.json` |
+| Scheme data (36 schemes) | `data/schemes/*.json` |
 | Questions & answers | `data/qa/qa_benchmark.json` |
 | Mathematical formulas | `docs/Mathematical_Calculations.md` |
 

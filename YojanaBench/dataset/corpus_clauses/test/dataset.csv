@@ -1,0 +1,1001 @@
+scheme_id,clause_id,type,text
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.
+DDUGKY-2023,DDUGKY-C1,,The applicant must live in a rural area.
+ESRAM-2023,ESRAM-C2,,The applicant must be 59 years of age or younger.
+IGNDPS-2023,IGNDPS-C1,,The applicant must be 18 years of age or older.
+IGNDPS-2023,IGNDPS-C2,,The applicant must be below 80 years of age.
+IGNOAPS-2023,IGNOAPS-C1,,The applicant must be 60 years of age or older.
+IGNWPS-2023,IGNWPS-C3,,The applicant must belong to a Below Poverty Line (BPL) household.
+KCC-2023,KCC-C2,,The applicant must be a farmer.
+MDM-2023,MDM-C1,,The child must be 6 years of age or older.
+MGNREGA-2023,MGNREGA-C1,,The applicant must be a member of a rural household.
+NRLM-2023,NRLM-C1,,The applicant must live in a rural area.
+NSP-PREMATRIC-2023,NSP-C1,,The applicant must belong to the Scheduled Caste (SC) or Scheduled Tribe (ST) category.
+PDS-NFSA-2023,PDS-C3,,A household that pays income tax or is covered under a statutory income-tax category is excluded from Priority Household coverage.
+PMAYG-2023,PMAYG-C3,,The household must be included in the SECC 2011 housing deprivation list (or verified by the Gram Sabha).
+PMAYU-2023,PMAYU-C2,,The applicant must not already own a pucca house.
+PMJAY-2023,PMJAY-C1,,The family must be identified as an eligible household under the SECC deprivation criteria or an eligible occupational category.
+PMJJBY-2023,PMJJBY-C2,,The applicant must be 50 years of age or younger at the time of enrolment.
+PMKISAN-2023,PMKISAN-C1,,The applicant must be a landholding farmer family with cultivable land.
+PMKMY-2023,PMKMY-C2,,The applicant must be between 18 and 40 years of age.
+PMMVY-2023,PMMVY-C2,,The applicant must be a woman.
+PMS-SC-2023,PMS-C2,,The applicant must have passed matriculation (Class 10) and be pursuing post-matriculation studies.
+PMSBY-2023,PMSBY-C1,,The applicant must be 18 years of age or older.
+PMUY-2023,PMUY-C2,,The applicant must be a woman.
+SBMG-2023,SBMG-C1,,The applicant must live in a rural area.
+SSY-2023,SSY-C2,,The girl child must be below 10 years of age at the time of opening the account.
+SUI-2023,SUI-C1,,The applicant must be 18 years of age or older.
+SVA-2023,SVA-C2,,The applicant must be an urban street vendor.
+APY-2023,APY-C3,,The applicant must not be an income tax payer.

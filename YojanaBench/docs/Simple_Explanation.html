@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>YojanaBench — Simple Explanation (Dashboard, Agents, How It Works)</title>
+<style>
+  :root { --navy:#0f3460; --blue:#1a6fb5; --bg:#f7f9fc; --card:#ffffff; --ink:#1a1a2e; --mut:#555; --line:#d7dee8; --green:#1b7f4d; --amber:#b06a00; --red:#b3261e; }
+  * { box-sizing:border-box; }
+  body { font-family:"Segoe UI",Arial,sans-serif; color:var(--ink); background:var(--bg); margin:0; line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:28px 22px 60px; }
+  h1 { color:var(--navy); font-size:26px; margin:0 0 4px; }
+  .sub { color:var(--mut); margin:0 0 24px; font-size:14px; }
+  h2 { color:var(--navy); font-size:19px; border-bottom:2px solid var(--navy); padding-bottom:5px; margin:34px 0 12px; }
+  h3 { color:var(--blue); font-size:15px; margin:20px 0 6px; }
+  p { margin:8px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px 18px; margin:12px 0; }
+  .card h3 { margin-top:0; }
+  table { border-collapse:collapse; width:100%; margin:10px 0; font-size:13.5px; }
+  th { background:var(--navy); color:#fff; text-align:left; padding:7px 9px; font-weight:600; }
+  td { border:1px solid var(--line); padding:6px 9px; vertical-align:top; }
+  tr:nth-child(even) td { background:#f2f6fb; }
+  code, .mono { font-family:Consolas,monospace; background:#eef2f8; padding:1px 5px; border-radius:3px; font-size:12.5px; }
+  .btn { display:inline-block; background:var(--blue); color:#fff; padding:3px 10px; border-radius:5px; font-size:12.5px; font-weight:600; }
+  .num { display:inline-block; background:var(--navy); color:#fff; width:22px; height:22px; border-radius:50%; text-align:center; line-height:22px; font-size:12px; font-weight:700; margin-right:6px; }
+  .flow { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:10px 0; }
+  .flow .step { background:var(--navy); color:#fff; padding:5px 11px; border-radius:6px; font-size:12.5px; font-weight:600; }
+  .flow .arr { color:var(--mut); font-weight:700; }
+  .formula { background:#eef6ff; border:1px solid #b9d6f2; border-radius:8px; padding:14px 16px; margin:12px 0; font-family:Consolas,monospace; font-size:13.5px; line-height:1.9; }
+  .note { background:#fff8e6; border-left:4px solid var(--amber); padding:10px 14px; margin:12px 0; font-size:13.5px; border-radius:0 6px 6px 0; }
+  .say { background:#eaf7ef; border-left:4px solid var(--green); padding:10px 14px; margin:10px 0; font-size:13.5px; border-radius:0 6px 6px 0; }
+  .say::before { content:"Say this: "; font-weight:700; color:var(--green); }
+  ul { margin:6px 0 6px 20px; padding:0; }
+  li { margin:3px 0; }
+  .two { display:flex; gap:14px; flex-wrap:wrap; }
+  .two > div { flex:1; min-width:280px; }
+  .pagebreak { page-break-before:always; }
+  .tag { display:inline-block; background:#e3ecf7; color:var(--navy); font-size:11.5px; font-weight:700; padding:1px 8px; border-radius:10px; margin-left:6px; }
+  @media print { body{background:#fff} .card,.formula,.note,.say{break-inside:avoid} .pagebreak{break-before:page} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>YojanaBench — Simple Explanation</h1>
+<p class="sub">Dashboard walkthrough · AI agents in plain language · How frontend, backend and the pipeline connect</p>
+
+<!-- ============================================================ -->
+<h2>1. What is this project, in one breath?</h2>
+<div class="card">
+<p>India has <b>36 government welfare schemes</b> — PM-KISAN, ration card, old-age pension, scholarships and so on. Each scheme has a thick guideline document that decides <i>who gets money, how much, and which papers they must show</i>.</p>
+<p>YojanaBench is a website where an officer types an applicant's details, presses one button, and the system reads the official guideline and answers three questions:</p>
+<ul>
+  <li><b>Is this person eligible?</b> (Yes / No / Need more info)</li>
+  <li><b>If yes — exactly how much money?</b> (e.g. ₹6,000 per year)</li>
+  <li><b>Which papers are missing, and what can they do next?</b> (appeal letter, notice, "how to qualify" advice)</li>
+</ul>
+<p>It does this with <b>11 small programs called AI agents</b>, each with one job, running one after another like an assembly line. The money amount is calculated by plain arithmetic — never guessed by a language model.</p>
+</div>
+
+<!-- ============================================================ -->
+<h2>2. How do you start it?</h2>
+<div class="card">
+<p>Open a terminal in the project folder and type:</p>
+<div class="formula">python run.py</div>
+<p>That's it. The screen prints two addresses:</p>
+<table>
+<tr><th>Address</th><th>What it is</th></tr>
+<tr><td><code>http://127.0.0.1:8000</code></td><td><b>The dashboard</b> — your browser opens automatically</td></tr>
+<tr><td><code>http://127.0.0.1:8000/docs</code></td><td><b>API page</b> — every backend route, try them by clicking</td></tr>
+</table>
+<p class="say">No internet, no API key, no installation needed. Everything runs on your laptop.</p>
+</div>
+
+<!-- ============================================================ -->
+<h2>3. Login — the first screen you see</h2>
+<div class="card">
+<p>Before the dashboard, a <b>login box</b> appears. Type a demo account:</p>
+<table>
+<tr><th>Username</th><th>Password</th><th>Role</th><th>What they can do</th></tr>
+<tr><td><code>officer</code></td><td><code>officer123</code></td><td>Officer</td><td>Run audits, see complaints, update status</td></tr>
+<tr><td><code>admin</code></td><td><code>admin123</code></td><td>Admin</td><td>Everything + create accounts</td></tr>
+<tr><td><code>geeta</code></td><td><code>geeta123</code></td><td>Citizen</td><td>File complaint, see own cases only</td></tr>
+<tr><td><code>ravi</code></td><td><code>ravi123</code></td><td>Citizen</td><td>Same as geeta (different person)</td></tr>
+</table>
+<p>Press <span class="btn">Sign in</span>. The system remembers you, so next time you won't need to log in again.</p>
+<p>There is also a link at the bottom: <b>"Grievance &amp; Money-Trace"</b> — that opens a separate page for the "my money never arrived" complaint (explained in section 8).</p>
+</div>
+
+<!-- ============================================================ -->
+<h2 class="pagebreak">4. The Dashboard — what is on each page?</h2>
+<p>After login you see the main dashboard. On the left is a <b>sidebar</b> with 9 pages. Here is what each one shows and what happens when you click things.</p>
+
+<div class="card">
+<h3><span class="num">1</span>Dashboard <span class="tag">home page</span></h3>
+<p>This is the landing page — a summary of everything. It has five boxes:</p>
+<table>
+<tr><th>Box on screen</th><th>What it shows</th><th>What button does what</th></tr>
+<tr><td><b>Top statistics</b> (cards with big numbers)</td><td>36 schemes · 79 clauses · 247 questions · 65 test cases · 11 agents · 20 DBT transactions</td><td>Nothing to click — just numbers</td></tr>
+<tr><td><b>Benchmark metrics</b></td><td>Verdict accuracy, answer accuracy, token-F1, entitlement error — how well the system scored on its own 247 questions</td><td><span class="btn">Run full benchmark</span> — re-runs all 247 questions through the pipeline and updates the numbers live (takes ~10 seconds)</td></tr>
+<tr><td><b>Accuracy by category</b> (bar chart)</td><td>Four bars: eligibility, entitlement, documents, appeal — which area is strongest</td><td>Updates after you run the benchmark</td></tr>
+<tr><td><b>Agent pipeline</b> (flow diagram)</td><td>Shows the 8 main agents as boxes connected by arrows: Corpus → Intake → RAG → Entitlement → Verification → Orchestrator → Evaluation → Appeal</td><td>Just a picture — it shows the order agents run in</td></tr>
+<tr><td><b>Accuracy report</b> + <b>Leaderboard</b></td><td>Detailed tables: overall, per-scheme, edge-cases vs normal, ablation comparison. Leaderboard compares against two dummy models ("always eligible", "always ineligible")</td><td><span class="btn">Generate report</span> loads the full tables · <span class="btn">Load leaderboard</span> loads the comparison</td></tr>
+</table>
+<p class="say">On the home page, just press <b>"Run full benchmark"</b> and the numbers go live. That's the 10-second demo.</p>
+</div>
+
+<div class="card">
+<h3><span class="num">2</span>Audit a Case <span class="tag">the main page</span></h3>
+<p><b>This is where the real work happens.</b> It looks like a form on the left and a result panel on the right.</p>
+<p><b>Left side — "Application intake":</b></p>
+<ul>
+  <li><b>Sample case dropdown</b> — pick a ready-made person (e.g. "AAY household, no income-tax payer") and the form fills itself in</li>
+  <li><b>Scheme dropdown</b> — pick which scheme to test against (e.g. PDS-NFSA-2023)</li>
+  <li><b>Applicant fields</b> — age, category, income, family size, region, etc. (fields change based on the scheme)</li>
+  <li><b>Document checklist</b> — tick which papers the person has (Ration Card, Aadhaar, Residence Proof…)</li>
+  <li>Optional checkbox: <i>"Polish explanation with local LLM"</i> — leaves the wording nicer, but the decision stays the same</li>
+  <li>One button: <span class="btn">Run audit</span></li>
+</ul>
+<p><b>Right side — what appears after you press "Run audit":</b></p>
+<table>
+<tr><th>Section in the result</th><th>What it tells you</th></tr>
+<tr><td><b>Verdict</b></td><td>Green = Eligible · Red = Ineligible · Amber = Needs more info</td></tr>
+<tr><td><b>Entitlement amount</b></td><td>The exact rupees (e.g. ₹6,000/year, or 35 kg foodgrains/month)</td></tr>
+<tr><td><b>Confidence</b> (0–100%)</td><td>How sure the system is — calculated by a formula (see section 6)</td></tr>
+<tr><td><b>Evidence clauses</b></td><td>Which lines from the official guideline were used — with clause IDs like PDS-C1, PDS-C3</td></tr>
+<tr><td><b>Agent trace</b></td><td>Each agent's name, how many milliseconds it took, and its one-line summary — so you can see who did what</td></tr>
+<tr><td><b>Verification cross-check</b></td><td>The second agent's independent opinion — did both agree?</td></tr>
+<tr><td><b>Missing documents</b></td><td>Which papers are missing, and whether they would change the verdict</td></tr>
+<tr><td><b>How to qualify</b> (counterfactual)</td><td>If ineligible: "increase annual income below ₹X" or "your age must be ≥ 60" — with a check that the advice actually works</td></tr>
+<tr><td><b>Appeal letter</b></td><td>A ready draft letter for the correct authority with the deadline (if ineligible)</td></tr>
+<tr><td><b>Citizen notice</b></td><td>A plain-language notice that can be emailed or SMS'd</td></tr>
+<tr><td><b>Send notice button</b></td><td>Press it → the notice is composed and (if email is set up) actually sent, or saved to an outbox</td></tr>
+</table>
+<p class="say">Pick a sample case, press <b>Run audit</b>, and walk through the result top to bottom. That's your 60-second demo.</p>
+</div>
+
+<div class="card">
+<h3><span class="num">3</span>Benchmark</h3>
+<p>Runs the whole pipeline on <b>247 test questions</b> and shows scores.</p>
+<ul>
+  <li>Two filters: <b>Scheme</b> and <b>Category</b> (eligibility / entitlement / documents / appeal)</li>
+  <li><span class="btn">Run benchmark</span> — runs it (or just the filtered subset)</li>
+  <li>Shows: verdict accuracy, answer accuracy, token-F1, exact match, entitlement error, document F1, calibration</li>
+  <li>Below: a <b>results table</b> — every question with its ground-truth answer, the system's answer, and scores</li>
+</ul>
+</div>
+
+<div class="card">
+<h3><span class="num">4</span>Ablations</h3>
+<p>"Ablation" means: <i>what happens if we break one part?</i> Four versions are compared:</p>
+<table>
+<tr><th>Variant</th><th>What is changed</th><th>Expected effect</th></tr>
+<tr><td><b>full</b></td><td>Everything on (the real system)</td><td>Best score</td></tr>
+<tr><td><b>no_verification</b></td><td>Turn off the second-check agent</td><td>Accuracy drops — proves the cross-check matters</td></tr>
+<tr><td><b>llm_math</b></td><td>Let a language model guess the amount instead of exact arithmetic</td><td>Money errors jump — proves deterministic maths is better</td></tr>
+<tr><td><b>no_counterfactuals</b></td><td>Remove edge-case questions</td><td>Score goes up — shows edge cases are hard</td></tr>
+</table>
+<p><span class="btn">Run ablation study</span> → a table appears with all four rows side by side, plus a bar chart.</p>
+<p class="say">This page answers the examiner's question: <b>"Why is each agent needed?"</b> — the numbers show it.</p>
+</div>
+
+<div class="card">
+<h3><span class="num">5</span>Policy Sandbox <span class="tag">what-if simulator</span></h3>
+<p>Officers can ask: <i>"What if we changed the rule?"</i> without touching the real system.</p>
+<ul>
+  <li>Two modes:
+    <ul>
+      <li><b>Change a rule threshold</b> — e.g. "What if PM-KISAN income limit became ₹3,00,000 instead of ₹2,00,000?"</li>
+      <li><b>Tamper with a document</b> — e.g. "What if someone submitted a forged Aadhaar?" or "omitted the ration card"</li>
+    </ul>
+  </li>
+  <li><span class="btn">Simulate</span> (or <span class="btn">Simulate fraud</span>) → shows:
+    <ul>
+      <li>How many of the 65 test applicants are <b>affected</b> by this change</li>
+      <li>A table of those applicants with old verdict vs new verdict</li>
+    </ul>
+  </li>
+</ul>
+</div>
+
+<div class="card">
+<h3><span class="num">6</span>Schemes</h3>
+<p>A card grid showing all <b>36 schemes</b>. Each card has the scheme name, category (farmer / student / senior citizen…), state, and a one-line summary. Click a card to see its full schema: eligibility clauses, entitlement rules, required documents, appeal hierarchy.</p>
+</div>
+
+<div class="card">
+<h3><span class="num">7</span>Appeal Routing</h3>
+<p>Pick a scheme → shows the <b>appeal ladder</b>: Level 1 (Block Nodal Officer, 30 days) → Level 2 (District Collector, 60 days) → Level 3 (State Department, 90 days) — whatever that scheme's hierarchy actually is. So if a citizen asks "where do I appeal?", the answer is right here.</p>
+</div>
+
+<div class="card">
+<h3><span class="num">8</span>Notices</h3>
+<p>Three cards:</p>
+<ul>
+  <li><b>Sync inbox replies</b> — checks email for citizen replies, matches attachments to required documents, re-audits automatically</li>
+  <li><b>Send a notice</b> — pick scheme, type the person's name, choose channel (email or SMS), press send. If no email server is configured, it saves to an "outbox" folder instead (dry-run) — nothing is lost</li>
+  <li><b>Appeal register</b> — a table of every appeal filed, with dates and status. Repeat appeals get flagged</li>
+</ul>
+</div>
+
+<div class="card">
+<h3><span class="num">9</span>Email</h3>
+<p>Email settings (SMTP server, port, password) + a compose box. There is also an <b>"Generate with AI"</b> button — type "write a polite rejection letter in Hindi for PM-KISAN" and it drafts the subject and body. You can edit before sending. Again, if no server is set up, it saves to the outbox folder.</p>
+</div>
+
+<div class="card">
+<h3>Voice Assistant <span class="tag">bottom-right corner</span></h3>
+<p>A small floating button. Click it → a chat panel opens. You can:</p>
+<ul>
+  <li>Type or <b>speak</b> a question ("Am I eligible for PM-KISAN?")</li>
+  <li>Change language (Hindi / English / Marathi)</li>
+  <li>Press <b>"Interview me"</b> — it asks questions one by one and fills the form for you</li>
+  <li>It answers in a spoken voice (text-to-speech) and the answer is grounded in the scheme document — it cannot invent things</li>
+</ul>
+</div>
+
+<!-- ============================================================ -->
+<h2 class="pagebreak">5. The 11 AI Agents — what each one does</h2>
+<p>Think of them as <b>11 specialists in a hospital</b>, each doing one test, and a <b>senior doctor</b> (Orchestrator) reading all the reports and giving the final opinion.</p>
+
+<div class="card">
+<table>
+<tr><th>#</th><th>Agent</th><th>Job (one line)</th><th>Simple analogy</th></tr>
+<tr><td>1</td><td><b>Corpus</b></td><td>Reads all 36 scheme documents once at startup and builds a searchable index (79 clauses, 41 rules, 121 document requirements, 101 appeal levels)</td><td>The librarian who arranges all the files before the shop opens</td></tr>
+<tr><td>2</td><td><b>Intake</b></td><td>Cleans up the applicant's form: fixes "2 lakh" → 200000, converts "gen" → "General", confirms which scheme, checks which papers are ticked</td><td>The receptionist who fills the form neatly</td></tr>
+<tr><td>3</td><td><b>Retrieval (RAG)</b></td><td>Takes the cleaned form and finds the <b>10 most relevant lines</b> from the 36 scheme documents (using BM25 + TF-IDF search — like a mini Google inside the documents)</td><td>The assistant who flips through the rulebook and highlights the important lines</td></tr>
+<tr><td>4</td><td><b>Entitlement</b></td><td>Reads the highlighted lines and <b>decides</b>: eligible or not. If eligible, <b>calculates the exact amount</b> using plain arithmetic (never a language model)</td><td>The doctor who reads the test reports and prescribes the medicine + dose</td></tr>
+<tr><td>5</td><td><b>Verification</b></td><td><b>Independently</b> re-checks the same decision by a separate code path — like a second doctor who doesn't see the first one's opinion. Also checks if any document looks fake</td><td>The second opinion doctor</td></tr>
+<tr><td>6</td><td><b>Orchestrator</b></td><td>Reads ALL the above reports, merges them into <b>one final verdict + confidence score + explanation</b>. If the two doctors disagree or confidence is low, it flags: <b>"send to human officer"</b></td><td>The senior doctor who signs the final report</td></tr>
+<tr><td>7</td><td><b>Evaluation</b></td><td>During a benchmark run, this agent <b>grades</b> the system's answers against the 247 correct answers and produces the scores (accuracy, F1, error, etc.)</td><td>The examiner who checks the answer sheet</td></tr>
+<tr><td>8</td><td><b>Appeal</b></td><td>If the verdict is "ineligible", this agent looks up <b>where to appeal</b> (which office, what deadline) and <b>drafts the appeal letter</b></td><td>The clerk who prepares the appeal paperwork</td></tr>
+<tr><td>9</td><td><b>Counterfactual</b></td><td>"How do I qualify?" — finds the <b>minimum change</b> that would flip the verdict (e.g. "your income must be below ₹2,00,000"), then <b>re-runs the rules to prove the advice works</b></td><td>The coach who says "run 2 km faster and you'll pass"</td></tr>
+<tr><td>10</td><td><b>Document-gap</b></td><td>Says exactly <b>which papers are missing</b>, and whether submitting them would actually change the verdict (a missing paper that wouldn't help is reported as such)</td><td>The checklist person at the counter</td></tr>
+<tr><td>11</td><td><b>Notification</b></td><td>Writes the <b>final notice</b> (email or SMS) in plain language, using only facts from the audit — no invented content. Can be sent immediately or saved to an outbox</td><td>The person who drafts the official letter</td></tr>
+</table>
+</div>
+
+<div class="note"><b>Key point:</b> The amount of money (entitlement) is <b>never</b> calculated by a language model. It is exact Python arithmetic — e.g. <code>₹6,000/year for PM-KISAN</code> or <code>35 kg/month for AAY ration card</code>. A language model may optionally polish the <i>wording</i> of the explanation, but the <i>decision and the number</i> come from the rule engine. This is why the system is trustworthy.</div>
+
+<!-- ============================================================ -->
+<h2>6. The One Formula — how confidence is calculated</h2>
+<div class="card">
+<p>The Orchestrator doesn't just say "eligible" — it says <b>"eligible, 85% confident"</b>. That percentage is <b>not</b> from a neural network. It is simple addition:</p>
+
+<div class="formula">
+confidence = 0.50<br>
+&nbsp;&nbsp;+ 0.20 &nbsp;if evidence clauses were found<br>
+&nbsp;&nbsp;+ 0.15 &nbsp;if Verification agent AGREES with Entitlement<br>
+&nbsp;&nbsp;+ 0.15 &nbsp;if verdict is "ineligible" because a mandatory rule failed<br>
+&nbsp;&nbsp;+ 0.10 &nbsp;if verdict is "eligible" AND an amount was computed<br>
+&nbsp;&nbsp;+ 0.05 &nbsp;if all required documents were submitted<br>
+&nbsp;&nbsp;− 0.20 &nbsp;if the two agents DISAGREE<br>
+<br>
+then clamp to the range [0.05, 0.98]
+</div>
+
+<p><b>How to explain it simply:</b></p>
+<div class="say">"We start at 50-50. Every piece of supporting evidence adds points. If our two checking agents agree, we add more. If they disagree, we take away 20 points and the case goes to a human officer. The final number is clamped so it never says 0% or 100% — the system is never absolutely sure."</div>
+
+<p><b>What happens at each confidence level:</b></p>
+<table>
+<tr><th>Confidence</th><th>What happens</th></tr>
+<tr><td>≥ 0.60 and agents agree</td><td>Auto-decision — no human needed</td></tr>
+<tr><td>&lt; 0.60</td><td>Routed to a <b>human officer</b> for review</td></tr>
+<tr><td>Agents disagree (any confidence)</td><td>Always goes to <b>human officer</b></td></tr>
+<tr><td>Fake/tampered document detected</td><td>Always goes to <b>human officer</b></td></tr>
+</table>
+<p class="say">"The system knows when it doesn't know — and hands the case to a human. That's the safety gate."</p>
+</div>
+
+<!-- ============================================================ -->
+<h2 class="pagebreak">7. How everything connects — frontend, backend, agents</h2>
+
+<h3>The three layers</h3>
+<div class="card">
+<div class="flow">
+  <span class="step">🖥️ Frontend<br><small>HTML + JavaScript<br>(what you see)</small></span>
+  <span class="arr">→ HTTP request →</span>
+  <span class="step">⚙️ Backend<br><small>Python + FastAPI<br>(the traffic controller)</small></span>
+  <span class="arr">→ function call →</span>
+  <span class="step">🤖 Agents<br><small>11 + 7 small programs<br>(the workers)</small></span>
+  <span class="arr">→ read →</span>
+  <span class="step">📁 Data<br><small>JSON files on disk<br>(the files cabinet)</small></div>
+</div>
+
+<table>
+<tr><th>Layer</th><th>What it is</th><th>Files</th><th>Runs where</th></tr>
+<tr><td><b>Frontend</b></td><td>The web page you see — buttons, forms, tables, charts</td><td><code>frontend/index.html</code>, <code>app.js</code>, <code>grievance.html</code>, <code>voicebot.js</code></td><td>Your browser (Chrome/Edge)</td></tr>
+<tr><td><b>Backend</b></td><td>A Python server that receives requests, runs the agents, sends back answers as JSON</td><td><code>backend/app.py</code> (routes), <code>pipeline.py</code>, <code>agents/*.py</code>, <code>trace/*.py</code></td><td>Your laptop (port 8000)</td></tr>
+<tr><td><b>Data</b></td><td>All the files: 36 scheme schemas, 247 QA questions, 65 cases, 20 DBT transactions, 12 beneficiaries</td><td><code>data/</code> folder (JSON + CSV + TXT)</td><td>Your hard disk</td></tr>
+</table>
+</div>
+
+<h3>What happens when you press "Run audit" — step by step</h3>
+<div class="card">
+<div class="flow">
+  <span class="step">1. You fill the form</span><span class="arr">→</span>
+  <span class="step">2. Browser sends POST /api/audit</span><span class="arr">→</span>
+  <span class="step">3. FastAPI receives it</span><span class="arr">→</span>
+  <span class="step">4. pipeline.run_case() starts</span><span class="arr">→</span>
+  <span class="step">5. 11 agents run in order</span><span class="arr">→</span>
+  <span class="step">6. JSON answer comes back</span><span class="arr">→</span>
+  <span class="step">7. Browser draws the result</span>
+</div>
+<p>In plain words:</p>
+<ol>
+  <li><b>You fill the form</b> and click "Run audit".</li>
+  <li><b>The browser</b> packages your form into a small JSON message and sends it to the backend over HTTP: <code>POST /api/audit</code>.</li>
+  <li><b>The backend</b> (FastAPI) receives it at route <code>/api/audit</code>. It validates the input.</li>
+  <li><b>The pipeline</b> (<code>pipeline.py</code>) calls each agent <b>one after another</b>, passing each one's output to the next:</li>
+</ol>
+<div class="flow">
+  <span class="step">Corpus<br><small>(already loaded)</small></span><span class="arr">→</span>
+  <span class="step">Intake</span><span class="arr">→</span>
+  <span class="step">RAG</span><span class="arr">→</span>
+  <span class="step">Entitlement</span><span class="arr">→</span>
+  <span class="step">Verification</span><span class="arr">→</span>
+  <span class="step">Orchestrator</span><span class="arr">→</span>
+  <span class="step">Appeal</span><span class="arr">→</span>
+  <span class="step">Counterfactual</span><span class="arr">→</span>
+  <span class="step">Doc-gap</span><span class="arr">→</span>
+  <span class="step">Notification</span>
+</div>
+<ol start="5">
+  <li>Each agent returns its result. The pipeline collects them all into one big JSON: <code>{case, evidence, entitlement, verification, verdict, appeal, counterfactual, document_gap, notification, trace}</code>.</li>
+  <li><b>The backend sends that JSON back</b> to the browser as the HTTP response.</li>
+  <li><b>The browser</b> (<code>app.js</code>) receives it and draws the verdict box, the amount, the evidence table, the agent trace, the appeal letter, etc.</li>
+</ol>
+<p class="say">"Frontend is the face, backend is the brain, agents are the 11 specialists, and data is the library. When you click a button, the frontend sends a question, the backend wakes up the right agents, they read the files and answer, and the frontend draws the answer."</p>
+</div>
+
+<h3>The second pipeline — Money Trace (behind "Grievance &amp; Money-Trace")</h3>
+<div class="card">
+<p>Sometimes the government says it paid, but the citizen says <b>"my money never arrived"</b>. That's a different problem, with a different set of <b>7 agents</b>:</p>
+<div class="flow">
+  <span class="step">Trace Intake</span><span class="arr">→</span>
+  <span class="step">DBT Lookup</span><span class="arr">→</span>
+  <span class="step">Credit Check</span><span class="arr">→</span>
+  <span class="step">Reconciliation</span><span class="arr">→</span>
+  <span class="step">Fraud</span><span class="arr">→</span>
+  <span class="step">Orchestrator</span><span class="arr">→</span>
+  <span class="step">Notice</span>
+</div>
+<table>
+<tr><th>Agent</th><th>Question it answers</th></tr>
+<tr><td><b>Trace Intake</b></td><td>"Who is complaining? Which scheme? Find their beneficiary record."</td></tr>
+<tr><td><b>DBT Lookup</b></td><td>"Find the government payment record (by UTR number or by name + scheme)."</td></tr>
+<tr><td><b>Credit Check</b></td><td>"Did the money go to the beneficiary's <b>own</b> bank account, or to someone else's?"</td></tr>
+<tr><td><b>Reconciliation</b></td><td>"They were supposed to get ₹2,000 but only ₹1,500 was sent. What's the shortfall?"</td></tr>
+<tr><td><b>Fraud</b></td><td>"Was this money <b>diverted</b>? Is the same suspicious account receiving money for 3+ different people (a <b>mule ring</b>)? Are there duplicate UTR numbers?"</td></tr>
+<tr><td><b>Orchestrator</b></td><td>Finds all the above into one verdict: <i>received / not_credited / partial / diverted / failed / multiple / not_found / needs_info</i></td></tr>
+<tr><td><b>Notice</b></td><td>Drafts the escalation letter to the right authority — a diversion goes to the District Grievance Cell + Bank Fraud Desk within 15 days; a simple "not credited" goes to the Branch Manager within 30 days.</td></tr>
+</table>
+<p class="say">"The first pipeline answers <b>'does this person deserve the benefit?'</b> The second answers <b>'the government says it paid — where is the money?'</b> Together they cover the full citizen journey."</p>
+</div>
+
+<!-- ============================================================ -->
+<h2 class="pagebreak">8. Quick revision — the 5 things to remember</h2>
+<div class="card">
+<table>
+<tr><th>#</th><th>Point</th><th>One-liner</th></tr>
+<tr><td>1</td><td><b>What it does</b></td><td>Reads official scheme documents and decides eligibility + exact amount + missing papers, using 11 AI agents</td></tr>
+<tr><td>2</td><td><b>Why it's trustworthy</b></td><td>Money is exact arithmetic (never LLM), evidence is cited with clause IDs, and a second agent independently re-checks</td></tr>
+<tr><td>3</td><td><b>The formula</b></td><td>Confidence = 0.5 + evidence + agreement + verdict bonuses − disagreement, clamped to [0.05, 0.98]. Below 0.60 → human officer</td></tr>
+<tr><td>4</td><td><b>How it connects</b></td><td>Browser (frontend) → HTTP → FastAPI (backend) → 11 agents in order → JSON back → browser draws it</td></tr>
+<tr><td>5</td><td><b>Second pipeline</b></td><td>7 more agents for "money never arrived" complaints — they trace the DBT payment, detect fraud/mule rings, and draft escalation letters</td></tr>
+</table>
+</div>
+
+<div class="note"><b>Bonus:</b> The whole system works <b>offline</b> — no internet, no API key, no cloud. It starts with one command (<code>python run.py</code>), runs on port 8000, and all data lives in JSON files on disk. The optional LLM (Ollama) only polishes wording and is not required for any decision.</div>
+
+</div>
+</body>
+</html>

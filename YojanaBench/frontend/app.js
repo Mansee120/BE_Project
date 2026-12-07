@@ -13,6 +13,10 @@
     cases: [],
     lastBenchmark: null,
     lastAuditPayload: null,
+    verifyDemoDocs: [],
+    verifyDemoLabel: "",
+    verifyDemoPerson: "",
+    verifyDemoVariant: "genuine",
   };
 
   const AGENTS = [
@@ -273,6 +277,10 @@
     { key: "email", label: "Email (for notices)", type: "email" },
   ];
 
+  // Verification page reuses the applicant fields but has its own name/email
+  // inputs, so the generic email field is left out there.
+  const VERIFY_FIELDS = FIELDS.filter((f) => f.key !== "email");
+
   // ------------------------------ tiny helpers -----------------------------
   const $ = (sel) => document.querySelector(sel);
 
@@ -305,16 +313,21 @@
     const titles = {
       dashboard: ["Dashboard", "India welfare-scheme reasoning benchmark & multi-agent audit pipeline"],
       audit: ["Audit a Case", "Run the full multi-agent pipeline on one application"],
+      verify: ["Document Verification", "Score uploaded documents, screen eligibility and issue a grounded government notice"],
+      manual: ["Document Verification Accuracy", "Manually enter a document and get an authenticity score with a check-by-check breakdown"],
       benchmark: ["Benchmark", "Score the pipeline against human-verified ground truth"],
       ablations: ["Ablation Study", "Measure what each pipeline component contributes"],
       sandbox: ["Policy Sandbox", "What-if simulator: change a rule threshold, see the cohort-wide impact"],
       schemes: ["Scheme Corpus", "35 high-volume welfare schemes with structured rules"],
+      report: ["Report", "Daily scheme report, notice and email to government"],
+      data: ["Data Analysis", "Eligibility, payment trace, visualisation and sanction prediction"],
       appeal: ["Appeal Routing", "Grievance hierarchy and draft appeal generation"],
       notices: ["Notices", "Grounded citizen notices, inbox sync and the appeal register"],
       email: ["Email", "Compose and send emails, and configure the mailbox"],
     };
     $("#page-title").textContent = titles[name][0];
     $("#page-subtitle").textContent = titles[name][1];
+    if (name === "data") drawDataCharts(reportValues());
   }
 
   // ============================== DASHBOARD ================================
@@ -528,14 +541,13 @@
   }
 
   // ============================== AUDIT ====================================
-  function renderApplicantFields() {
-    // De-duplicate field definitions by key
+  function renderFieldSet(target, fields, prefix) {
     const seen = new Set();
-    const html = FIELDS.filter((f) => {
+    const html = fields.filter((f) => {
       if (seen.has(f.key)) return false;
       seen.add(f.key); return true;
     }).map((f) => {
-      const id = "f-" + f.key;
+      const id = prefix + f.key;
       if (f.type === "select") {
         return `<label class="field"><span>${esc(f.label)}</span>
           <select id="${id}"><option value=""></option>
@@ -549,7 +561,24 @@
       return `<label class="field"><span>${esc(f.label)}</span>
         <input type="${f.type}" id="${id}" /></label>`;
     }).join("");
-    $("#applicant-fields").innerHTML = html;
+    target.innerHTML = html;
+  }
+
+  function collectFieldSet(prefix, fields) {
+    const applicant = {};
+    const seen = new Set();
+    fields.forEach((f) => {
+      if (seen.has(f.key)) return; seen.add(f.key);
+      const el = $("#" + prefix + f.key);
+      if (!el) return;
+      if (el.type === "checkbox") applicant[f.key] = el.checked;
+      else if (el.value !== "") applicant[f.key] = el.value;
+    });
+    return applicant;
+  }
+
+  function renderApplicantFields() {
+    renderFieldSet($("#applicant-fields"), FIELDS, "f-");
   }
 
   function setField(key, value) {
@@ -570,16 +599,7 @@
   }
 
   function collectApplicant() {
-    const applicant = {};
-    const seen = new Set();
-    FIELDS.forEach((f) => {
-      if (seen.has(f.key)) return; seen.add(f.key);
-      const el = $("#f-" + f.key);
-      if (!el) return;
-      if (el.type === "checkbox") applicant[f.key] = el.checked;
-      else if (el.value !== "") applicant[f.key] = el.value;
-    });
-    return applicant;
+    return collectFieldSet("f-", FIELDS);
   }
 
   function renderDocChecklist(scheme) {
@@ -1359,13 +1379,35 @@
   }
 
   // ============================== SCHEMES ==================================
+  function openDocumentVerify(schemeId, docName) {
+    showPage("verify");
+    const schemeSel = $("#verify-scheme");
+    if (schemeSel && schemeId) schemeSel.value = schemeId;
+    onVerifySchemeChange();
+    const rows = Array.from(document.querySelectorAll(".verify-doc-row"));
+    let target = rows.find((row) =>
+      row.querySelector(".verify-doc-type").value === docName) || rows[0];
+    if (target) {
+      const typeSel = target.querySelector(".verify-doc-type");
+      const hasDoc = Array.from(typeSel.options).some((o) => o.value === docName);
+      if (hasDoc) typeSel.value = docName;
+      target.querySelector(".verify-doc-file").focus();
+    }
+    const status = $("#verify-error");
+    if (status) status.textContent = "Verify this document: " + docName;
+  }
+
   function renderSchemeGrid() {
     const grid = $("#scheme-grid");
     grid.innerHTML = state.schemes.map((s) => {
       const full = state.fullSchemes[s.scheme_id] || {};
       const elig = (full.eligibility_clauses || []).map((c) => `<li><b>${esc(c.clause_id)}</b> — ${esc(c.text)}</li>`).join("");
       const ent = (full.entitlement_rules || []).map((c) => `<li><b>${esc(c.rule_id)}</b> — ${esc(c.text)}</li>`).join("");
-      const docs = (full.required_documents || []).map((d) => `<li>${esc(d.name)}${d.mandatory ? "" : " (optional)"}</li>`).join("");
+      const docs = (full.required_documents || []).map((d) =>
+        `<li class="doc-verify-row">
+          <span>${esc(d.name)}${d.mandatory ? "" : " (optional)"}</span>
+          <button type="button" class="doc-eligible-verify" data-scheme="${esc(s.scheme_id)}" data-doc="${esc(d.name)}">Eligibility verify</button>
+        </li>`).join("");
       const apl = (full.appeal_hierarchy || []).map((a) => `<li>L${a.level}: ${esc(a.authority)} — ${esc(a.deadline_days)} days</li>`).join("");
       return `<div class="scheme-card">
         <div class="scheme-top">
@@ -1388,6 +1430,697 @@
         </div>
       </div>`;
     }).join("");
+    grid.onclick = (e) => {
+      const btn = e.target.closest(".doc-eligible-verify");
+      if (!btn) return;
+      openDocumentVerify(btn.dataset.scheme, btn.dataset.doc);
+    };
+  }
+
+  // ============================== REPORT / DATA ANALYSIS ====================
+  function reportNum(sel) {
+    const el = $(sel);
+    const v = el ? Number(el.value || 0) : 0;
+    return Number.isFinite(v) && v > 0 ? v : 0;
+  }
+
+  function pctValue(part, total) {
+    return total > 0 ? (part / total) * 100 : 0;
+  }
+
+  function fmtPct(value) {
+    return (Number(value) || 0).toFixed(1) + "%";
+  }
+
+  function fmtMoney(value) {
+    return new Intl.NumberFormat("en-IN", {
+      style: "currency", currency: "INR", maximumFractionDigits: 0,
+    }).format(Number(value) || 0);
+  }
+
+  function reportSchemeName(schemeId) {
+    const s = state.schemes.find((x) => x.scheme_id === schemeId);
+    return s ? s.name : schemeId;
+  }
+
+  function reportValues() {
+    const total = reportNum("#report-total");
+    const eligible = reportNum("#report-eligible");
+    const notEligible = reportNum("#report-not-eligible");
+    const received = reportNum("#report-received");
+    const traced = reportNum("#report-traced");
+    const sanctioned = reportNum("#report-sanctioned");
+    const amountPer = reportNum("#report-amount-per");
+    const lastYearEligible = reportNum("#report-last-year-eligible");
+    const lastYearSanctioned = reportNum("#report-last-year-sanctioned");
+    const schemeEl = $("#report-scheme");
+    const schemeId = schemeEl ? schemeEl.value : "";
+    const dateEl = $("#report-date");
+    const date = dateEl && dateEl.value ? dateEl.value : new Date().toISOString().slice(0, 10);
+    return {
+      total, eligible, notEligible, received, traced, sanctioned, amountPer,
+      lastYearEligible, lastYearSanctioned, schemeId, date,
+      otherCount: Math.max(0, total - eligible - notEligible),
+      eligiblePct: pctValue(eligible, total),
+      notEligiblePct: pctValue(notEligible, total),
+      receivedPct: pctValue(received, total),
+      receivedPctOfEligible: pctValue(received, eligible),
+      tracedPctOfReceived: pctValue(traced, received),
+      tracedPctOfTotal: pctValue(traced, total),
+      moneyReceivedEstimate: sanctioned * pctValue(received, total) / 100,
+      moneyRemaining: Math.max(0, sanctioned * (1 - pctValue(received, total) / 100)),
+      remainingPct: Math.max(0, 100 - pctValue(received, total)),
+      projectedSanction: eligible * amountPer,
+      lastYearScaledSanction: lastYearSanctioned * pctValue(eligible, total) / lastYearEligible,
+    };
+  }
+
+  function dataBar(label, value, color, suffix) {
+    const v = Math.max(0, Math.min(100, Number(value) || 0));
+    return `<div class="bar-row">
+      <div class="bar-label">${esc(label)}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${v}%;background:${color || "var(--accent)"}"></div></div>
+      <div class="bar-val">${(Number(value) || 0).toFixed(1)}${esc(suffix || "%")}</div>
+    </div>`;
+  }
+
+  function moneyBar(label, value, total, color) {
+    return `<div class="bar-row">
+      <div class="bar-label">${esc(label)}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${Math.max(0, Math.min(100, pctValue(value, total)))}%;background:${color || "var(--accent)"}"></div></div>
+      <div class="bar-val">${esc(fmtMoney(value))}</div>
+    </div>`;
+  }
+
+  function fmtMoneyShort(value) {
+    const n = Number(value) || 0;
+    const v = Math.abs(n);
+    const strip = (s) => s.replace(/\.0$/, "");
+    if (v >= 1e7) return "₹" + strip((n / 1e7).toFixed(1)) + " Cr";
+    if (v >= 1e5) return "₹" + strip((n / 1e5).toFixed(1)) + " L";
+    if (v >= 1e3) return "₹" + strip((n / 1e3).toFixed(1)) + "K";
+    return "₹" + Math.round(n);
+  }
+
+  function chartCtx(canvas) {
+    if (!canvas) return null;
+    const w = canvas.clientWidth || (canvas.parentElement && canvas.parentElement.clientWidth) || 520;
+    if (!w || w < 40) return null;
+    const h = Number(canvas.getAttribute("height")) || 260;
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    canvas.style.height = h + "px";
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return null;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    const dark = document.documentElement.getAttribute("data-theme") === "dark";
+    const ink = dark
+      ? { grid: "#2b4266", gridStrong: "#5b7fae", label: "#9db1d0", value: "#e8effc", title: "#f5c542" }
+      : { grid: "#d9e2ee", gridStrong: "#9fb3c8", label: "#66788f", value: "#33475f", title: "#0a2a4d" };
+    return { ctx: ctx, w: w, h: h, ink: ink };
+  }
+
+  function niceMax(v) {
+    if (!(v > 0)) return 1;
+    const pow = Math.pow(10, Math.floor(Math.log10(v)));
+    const n = v / pow;
+    const nice = n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10;
+    return nice * pow;
+  }
+
+  function wrapChartLabel(label) {
+    const words = String(label).split(/\s+/).filter(Boolean);
+    const lines = [];
+    let cur = "";
+    words.forEach((w) => {
+      if ((cur + " " + w).trim().length > 12 && cur) {
+        lines.push(cur);
+        cur = w;
+      } else {
+        cur = (cur + " " + w).trim();
+      }
+    });
+    if (cur) lines.push(cur);
+    if (lines.length > 2) {
+      lines.length = 2;
+      lines[1] = lines[1].replace(/…?$/, "…");
+    }
+    return lines.length ? lines : [String(label)];
+  }
+
+  function drawBarChart(canvas, bars, formatValue) {
+    const c = chartCtx(canvas);
+    if (!c) return false;
+    const ctx = c.ctx;
+    const data = bars.filter(Boolean);
+    const maxVal = niceMax(Math.max.apply(null, data.map((b) => Number(b.value) || 0).concat([0])));
+    const padL = 58, padR = 14, padT = 30, padB = 50;
+    const iw = c.w - padL - padR, ih = c.h - padT - padB;
+    const font = "'Segoe UI', Arial, sans-serif";
+    ctx.font = "bold 11px " + font;
+    ctx.fillStyle = c.ink.title;
+    ctx.textAlign = "left";
+    ctx.textBaseline = "alphabetic";
+    ctx.fillText("Amount (₹)", padL, 16);
+    ctx.font = "11px " + font;
+    for (let i = 0; i <= 4; i++) {
+      const y = padT + ih - (ih * i) / 4;
+      ctx.strokeStyle = i === 0 ? c.ink.gridStrong : c.ink.grid;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(padL, y);
+      ctx.lineTo(padL + iw, y);
+      ctx.stroke();
+      ctx.fillStyle = c.ink.label;
+      ctx.textAlign = "right";
+      ctx.textBaseline = "middle";
+      ctx.fillText(fmtMoneyShort((maxVal * i) / 4), padL - 8, y);
+    }
+    const slot = iw / Math.max(1, data.length);
+    data.forEach((b, i) => {
+      const v = Math.max(0, Number(b.value) || 0);
+      const bh = maxVal > 0 ? (v / maxVal) * ih : 0;
+      const bw = Math.min(64, slot * 0.55);
+      const x = padL + slot * i + (slot - bw) / 2;
+      const y = padT + ih - bh;
+      ctx.fillStyle = b.color;
+      if (ctx.roundRect) {
+        ctx.beginPath();
+        ctx.roundRect(x, y, bw, bh, [5, 5, 0, 0]);
+        ctx.fill();
+      } else {
+        ctx.fillRect(x, y, bw, bh);
+      }
+      ctx.fillStyle = c.ink.value;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "bottom";
+      ctx.font = "bold 11px " + font;
+      ctx.fillText(b.display || formatValue(v), x + bw / 2, y - 4);
+      ctx.fillStyle = c.ink.label;
+      ctx.font = "11px " + font;
+      ctx.textBaseline = "top";
+      wrapChartLabel(b.label).forEach((ln, li) => {
+        ctx.fillText(ln, x + bw / 2, padT + ih + 7 + li * 13);
+      });
+    });
+    return true;
+  }
+
+  function drawDonut(canvas, slices, centerTop, centerBottom) {
+    const c = chartCtx(canvas);
+    if (!c) return false;
+    const ctx = c.ctx;
+    const total = slices.reduce((s, x) => s + Math.max(0, Number(x.value) || 0), 0);
+    const cx = c.w / 2, cy = c.h / 2;
+    const radius = Math.min(c.w, c.h) / 2 - 14;
+    const thick = 46;
+    ctx.lineWidth = thick;
+    if (!(total > 0)) {
+      ctx.strokeStyle = c.ink.grid;
+      ctx.beginPath();
+      ctx.arc(cx, cy, radius - thick / 2, 0, Math.PI * 2);
+      ctx.stroke();
+    } else {
+      let a = -Math.PI / 2;
+      slices.forEach((s) => {
+        const v = Math.max(0, Number(s.value) || 0);
+        if (!(v > 0)) return;
+        const sweep = (v / total) * Math.PI * 2;
+        ctx.strokeStyle = s.color;
+        ctx.beginPath();
+        ctx.arc(cx, cy, radius - thick / 2, a, a + sweep);
+        ctx.stroke();
+        if (sweep > 0.22) {
+          const mid = a + sweep / 2;
+          const lx = cx + Math.cos(mid) * (radius - thick / 2);
+          const ly = cy + Math.sin(mid) * (radius - thick / 2);
+          ctx.fillStyle = "#fff";
+          ctx.font = "bold 12px 'Segoe UI', Arial, sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(Math.round((v / total) * 100) + "%", lx, ly);
+        }
+        a += sweep;
+      });
+    }
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = c.ink.title;
+    ctx.font = "bold 22px Georgia, serif";
+    ctx.fillText(centerTop || "", cx, cy - 9);
+    ctx.fillStyle = c.ink.label;
+    ctx.font = "11px 'Segoe UI', Arial, sans-serif";
+    ctx.fillText(centerBottom || "", cx, cy + 14);
+    return true;
+  }
+
+  function drawStackedBar(canvas, segments, total) {
+    const c = chartCtx(canvas);
+    if (!c) return false;
+    const ctx = c.ctx;
+    const padL = 8, padR = 8, barY = 30, barH = 34;
+    const bw = c.w - padL - padR;
+    const tot = Math.max(0, Number(total) || 0);
+    ctx.fillStyle = c.ink.grid;
+    ctx.fillRect(padL, barY, bw, barH);
+    if (tot > 0) {
+      let x = padL;
+      segments.forEach((s) => {
+        const v = Math.max(0, Number(s.value) || 0);
+        const wSeg = (v / tot) * bw;
+        if (wSeg > 0) {
+          ctx.fillStyle = s.color;
+          ctx.fillRect(x, barY, Math.max(0, wSeg - 2), barH);
+          if (wSeg > 46) {
+            ctx.fillStyle = "#fff";
+            ctx.font = "bold 11px 'Segoe UI', Arial, sans-serif";
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(s.display || "", x + wSeg / 2, barY + barH / 2);
+          }
+        }
+        x += wSeg;
+      });
+    }
+    ctx.font = "11px 'Segoe UI', Arial, sans-serif";
+    ctx.fillStyle = c.ink.label;
+    ctx.textAlign = "left";
+    ctx.textBaseline = "top";
+    ctx.fillText("Sanctioned: " + fmtMoneyShort(tot), padL, barY + barH + 10);
+    return true;
+  }
+
+  function chartLegend(items) {
+    return items.map((it) =>
+      `<span class="chart-legend-item"><span class="chart-swatch" style="background:${it.color}"></span>${esc(it.label)}: <b>${esc(it.display)}</b></span>`
+    ).join("");
+  }
+
+  function analysisChartData(r) {
+    const people = [
+      { label: "Eligible", value: r.eligible, color: "#15803d", display: r.eligible + " (" + fmtPct(r.eligiblePct) + ")" },
+      { label: "Not eligible", value: r.notEligible, color: "#b91c1c", display: r.notEligible + " (" + fmtPct(r.notEligiblePct) + ")" },
+      { label: "Other / needs info", value: r.otherCount, color: "#d97706", display: r.otherCount + " (" + fmtPct(pctValue(r.otherCount, r.total)) + ")" },
+    ];
+    const money = [
+      { label: "Received (est.)", value: r.moneyReceivedEstimate, color: "#15803d", display: fmtMoney(r.moneyReceivedEstimate) },
+      { label: "Remaining", value: r.moneyRemaining, color: "#d97706", display: fmtMoney(r.moneyRemaining) },
+      { label: "Projected sanction", value: r.projectedSanction, color: "#0a2a4d", display: fmtMoney(r.projectedSanction) },
+    ];
+    const predict = [];
+    if (r.lastYearSanctioned > 0) {
+      predict.push({ label: "Last year", value: r.lastYearSanctioned, color: "#2f6db3", display: fmtMoney(r.lastYearSanctioned) });
+    }
+    predict.push({ label: "Sanctioned (now)", value: r.sanctioned, color: "#0a2a4d", display: fmtMoney(r.sanctioned) });
+    predict.push({ label: "Projected", value: r.projectedSanction, color: "#15803d", display: fmtMoney(r.projectedSanction) });
+    if (r.lastYearSanctioned > 0 && r.lastYearEligible > 0) {
+      predict.push({ label: "Last-year scaled", value: r.lastYearScaledSanction, color: "#d97706", display: fmtMoney(r.lastYearScaledSanction) });
+    }
+    return { people: people, money: money, predict: predict };
+  }
+
+  function drawDataCharts(r) {
+    const data = analysisChartData(r);
+    const okPeople = drawDonut($("#chart-people"), data.people, String(r.total || 0), "applicants");
+    const okMoney = drawBarChart($("#chart-money"), data.money, fmtMoneyShort);
+    const okFlow = drawStackedBar($("#chart-money-flow"), [
+      { value: r.moneyReceivedEstimate, color: "#15803d", display: fmtPct(pctValue(r.moneyReceivedEstimate, r.sanctioned)) },
+      { value: r.moneyRemaining, color: "#d97706", display: fmtPct(pctValue(r.moneyRemaining, r.sanctioned)) },
+    ], r.sanctioned);
+    const okPredict = drawBarChart($("#chart-predict"), data.predict, fmtMoneyShort);
+    return okPeople && okMoney && okFlow && okPredict;
+  }
+
+  function analysisDocxPayload() {
+    const r = reportValues();
+    drawDataCharts(r);
+    const data = analysisChartData(r);
+    const flowLegend = [
+      { label: "Estimated received", display: fmtMoney(r.moneyReceivedEstimate) + " (" + fmtPct(pctValue(r.moneyReceivedEstimate, r.sanctioned)) + ")" },
+      { label: "Remaining", display: fmtMoney(r.moneyRemaining) + " (" + fmtPct(pctValue(r.moneyRemaining, r.sanctioned)) + ")" },
+      { label: "Money sanctioned (total)", display: fmtMoney(r.sanctioned) },
+    ];
+    const meta = [
+      ["chart-people", "Figure 1 — People breakdown (donut chart)",
+        "Share of applicants by verdict; total applicants in the centre, % on each slice.",
+        data.people],
+      ["chart-money", "Figure 2 — Money breakdown (bar chart)",
+        "Estimated received, remaining and projected sanction. Y-axis: amount (₹).",
+        data.money],
+      ["chart-money-flow", "Figure 3 — Sanction split (stacked bar)",
+        "Sanctioned money split into estimated received and remaining.",
+        flowLegend],
+      ["chart-predict", "Figure 4 — Prediction & last-year comparison (bar chart)",
+        "Last-year sanctioned, current sanctioned, projected and last-year scaled prediction. Y-axis: amount (₹).",
+        data.predict],
+    ];
+    const charts = meta.map((m) => {
+      const cv = document.getElementById(m[0]);
+      return {
+        title: m[1],
+        caption: m[2],
+        image_data_url: cv && cv.width ? cv.toDataURL("image/png") : "",
+        legend: m[3].map((it) => ({ label: it.label, display: it.display })),
+      };
+    });
+    return {
+      date: r.date,
+      scheme_id: r.schemeId || null,
+      scheme_name: reportSchemeName(r.schemeId),
+      values: {
+        total: r.total, eligible: r.eligible, not_eligible: r.notEligible,
+        other: r.otherCount, received: r.received, traced: r.traced,
+        eligible_pct: r.eligiblePct, not_eligible_pct: r.notEligiblePct,
+        other_pct: pctValue(r.otherCount, r.total),
+        received_pct: r.receivedPct,
+        traced_pct_of_received: r.tracedPctOfReceived,
+        sanctioned: r.sanctioned,
+        money_received_estimate: r.moneyReceivedEstimate,
+        money_remaining: r.moneyRemaining,
+        remaining_pct: r.remainingPct,
+        projected_sanction: r.projectedSanction,
+        amount_per: r.amountPer,
+        last_year_eligible: r.lastYearEligible,
+        last_year_sanctioned: r.lastYearSanctioned,
+        last_year_scaled_sanction: r.lastYearEligible > 0 && r.lastYearSanctioned > 0
+          ? r.lastYearScaledSanction : null,
+      },
+      charts: charts,
+    };
+  }
+
+  async function downloadDataDocx() {
+    const status = $("#data-email-status");
+    const btn = $("#btn-data-docx");
+    if (btn) { btn.disabled = true; btn.textContent = "Preparing…"; }
+    try {
+      const resp = await fetch("/api/data-analysis/docx", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(analysisDocxPayload()),
+      });
+      if (!resp.ok) {
+        let msg = "DOCX failed (" + resp.status + ")";
+        try {
+          const d = await resp.json();
+          if (typeof d.detail === "string") msg = d.detail;
+        } catch (e) { void e; }
+        throw new Error(msg);
+      }
+      const blob = await resp.blob();
+      let name = "data-analysis.docx";
+      const cd = resp.headers.get("Content-Disposition") || "";
+      const match = cd.match(/filename="([^"]+)"/);
+      if (match) name = match[1];
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = name;
+      a.click();
+      URL.revokeObjectURL(url);
+      if (status) status.textContent = "DOCX downloaded: " + name;
+    } catch (err) {
+      if (status) status.textContent = "DOCX failed: " + err.message;
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = "Download DOCX"; }
+    }
+  }
+
+  async function emailDataDocx() {
+    const status = $("#data-email-status");
+    const toEl = $("#data-email");
+    const to = toEl ? toEl.value.trim() : "";
+    if (!to) {
+      if (status) status.textContent = "Enter a recipient email above, then click Email DOCX.";
+      if (toEl) toEl.focus();
+      return;
+    }
+    const btn = $("#btn-data-email-docx");
+    if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+    try {
+      const payload = analysisDocxPayload();
+      payload.to = to;
+      payload.subject = "YojanaBench Data Analysis — " + (payload.date || "report");
+      const data = await api("/api/data-analysis/email-docx", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const d = data.delivery || {};
+      const file = data.filename || "DOCX";
+      if (d.sent) status.textContent = "Email sent to " + (d.to || to) + " with " + file + " attached.";
+      else if (d.outbox_path) status.textContent = "Outbox (dry-run): " + d.outbox_path + " — " + file + " is attached inside the .eml.";
+      else status.textContent = "Not sent: " + (d.error || "unknown error");
+    } catch (err) {
+      if (status) status.textContent = "Email failed: " + err.message;
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = "Email DOCX"; }
+    }
+  }
+
+  function reportText(r) {
+    const lines = [
+      "Daily Scheme Report",
+      "Date: " + r.date,
+      "Scheme: " + reportSchemeName(r.schemeId),
+      "Total applicants: " + r.total,
+      "Eligible: " + r.eligible + " (" + fmtPct(r.eligiblePct) + ")",
+      "Not eligible: " + r.notEligible + " (" + fmtPct(r.notEligiblePct) + ")",
+      "Other / needs info: " + r.otherCount + " (" + fmtPct(pctValue(r.otherCount, r.total)) + ")",
+      "Received money: " + r.received + " (" + fmtPct(r.receivedPct) + " of total; " + fmtPct(r.receivedPctOfEligible) + " of eligible)",
+      "Money traced: " + r.traced + " (" + fmtPct(r.tracedPctOfReceived) + " of received; " + fmtPct(r.tracedPctOfTotal) + " of total)",
+      "Money sanctioned: " + fmtMoney(r.sanctioned),
+      "Estimated money received: " + fmtMoney(r.moneyReceivedEstimate),
+      "Money remaining / undistributed: " + fmtMoney(r.moneyRemaining) + " (" + fmtPct(r.remainingPct) + ")",
+      "Projected sanction (eligible x amount per beneficiary): " + fmtMoney(r.projectedSanction),
+    ];
+    return lines.join("\n");
+  }
+
+  function analysisText(r) {
+    const otherPct = pctValue(r.otherCount, r.total);
+    const lines = [
+      "DATA ANALYSIS",
+      "Eligible percentage: " + fmtPct(r.eligiblePct),
+      "Not eligible percentage: " + fmtPct(r.notEligiblePct),
+      "Other / needs info percentage: " + fmtPct(otherPct),
+      "Eligible count: " + r.eligible,
+      "Not eligible count: " + r.notEligible,
+      "Other / needs info count: " + r.otherCount,
+      "Received money percentage (of total): " + fmtPct(r.receivedPct),
+      "Received money percentage (of eligible): " + fmtPct(r.receivedPctOfEligible),
+      "Money traced percentage (of received): " + fmtPct(r.tracedPctOfReceived),
+      "Money traced percentage (of total): " + fmtPct(r.tracedPctOfTotal),
+      "Money sanctioned: " + fmtMoney(r.sanctioned),
+      "Estimated money received: " + fmtMoney(r.moneyReceivedEstimate),
+      "Money remaining / undistributed: " + fmtMoney(r.moneyRemaining),
+      "Remaining percentage: " + fmtPct(r.remainingPct),
+      "Projected sanction: " + fmtMoney(r.projectedSanction),
+      "Projected sanction formula: eligible × amount per beneficiary",
+      "Amount per beneficiary: " + fmtMoney(r.amountPer),
+      "Last year eligible percentage: " + fmtPct(r.lastYearEligible),
+      "Last year sanctioned: " + fmtMoney(r.lastYearSanctioned),
+    ];
+    if (r.lastYearEligible > 0 && r.lastYearSanctioned > 0) {
+      lines.push("Last-year scaled prediction: " + fmtMoney(r.lastYearScaledSanction));
+      lines.push("Last-year scaled formula: last-year sanctioned × current eligible% ÷ last-year eligible%");
+    }
+    return lines.join("\n");
+  }
+
+  function loadDummyReport() {
+    const setVal = (id, value) => {
+      const el = document.getElementById(id);
+      if (el) el.value = value;
+    };
+    const dateEl = $("#report-date");
+    if (dateEl && !dateEl.value) dateEl.value = new Date().toISOString().slice(0, 10);
+    const schemeEl = $("#report-scheme");
+    if (schemeEl && !schemeEl.value && schemeEl.options.length) schemeEl.value = schemeEl.options[0].value;
+    setVal("report-total", "100");
+    setVal("report-eligible", "23");
+    setVal("report-not-eligible", "77");
+    setVal("report-received", "23");
+    setVal("report-traced", "18");
+    setVal("report-sanctioned", "5000000");
+    setVal("report-amount-per", "50000");
+    setVal("report-last-year-eligible", "20");
+    setVal("report-last-year-sanctioned", "4500000");
+    const subject = $("#report-subject");
+    const body = $("#daily-report-body");
+    if (subject) subject.value = "";
+    if (body) body.value = "";
+    renderDailyReport();
+    renderDataAnalysis();
+  }
+
+  function renderDailyReport() {
+    const r = reportValues();
+    $("#report-output").innerHTML = `
+      <div class="card-head"><h4>Daily report</h4><span class="muted">${esc(r.date)}</span></div>
+      <p><b>${esc(reportSchemeName(r.schemeId))}</b></p>
+      <div class="stat-grid">
+        <div class="stat"><div class="num">${r.total}</div><div class="lbl">Total</div></div>
+        <div class="stat"><div class="num">${r.eligible} · ${fmtPct(r.eligiblePct)}</div><div class="lbl">Eligible</div></div>
+        <div class="stat"><div class="num">${r.notEligible} · ${fmtPct(r.notEligiblePct)}</div><div class="lbl">Not eligible</div></div>
+        <div class="stat"><div class="num">${r.received} · ${fmtPct(r.receivedPct)}</div><div class="lbl">Received money</div></div>
+        <div class="stat"><div class="num">${r.traced} · ${fmtPct(r.tracedPctOfReceived)}</div><div class="lbl">Traced (of received)</div></div>
+        <div class="stat"><div class="num">${esc(fmtMoney(r.sanctioned))}</div><div class="lbl">Sanctioned</div></div>
+      </div>
+      <pre class="letter">${esc(reportText(r))}</pre>`;
+    const subject = $("#report-subject");
+    const body = $("#daily-report-body");
+    if (subject && !subject.value) subject.value = "Daily scheme report + data analysis - " + r.date + " - " + reportSchemeName(r.schemeId);
+    if (body) body.value = reportText(r) + "\n\n" + analysisText(r);
+    renderDataAnalysis();
+  }
+
+  function renderDataAnalysis() {
+    const r = reportValues();
+    const peopleTotal = r.total || 1;
+    const moneyTotal = r.sanctioned || 1;
+    const stats = [
+      [fmtPct(r.eligiblePct), "Eligible"],
+      [fmtPct(r.notEligiblePct), "Not eligible"],
+      [fmtPct(pctValue(r.otherCount, r.total)), "Other / needs info"],
+      [fmtPct(r.receivedPct), "Received money"],
+      [fmtPct(r.tracedPctOfReceived), "Traced (of received)"],
+      [fmtPct(100 - r.remainingPct), "Estimated paid out"],
+    ];
+    $("#data-stat-grid").innerHTML = stats.map(([num, lbl]) =>
+      `<div class="stat"><div class="num">${esc(num)}</div><div class="lbl">${esc(lbl)}</div></div>`).join("");
+
+    $("#data-people-chart").innerHTML = chartLegend([
+      { label: "Eligible", color: "#15803d", display: r.eligible + " · " + fmtPct(r.eligiblePct) },
+      { label: "Not eligible", color: "#b91c1c", display: r.notEligible + " · " + fmtPct(r.notEligiblePct) },
+      { label: "Other / needs info", color: "#d97706", display: r.otherCount + " · " + fmtPct(pctValue(r.otherCount, r.total)) },
+      { label: "Received money", color: "#b95e04", display: fmtPct(r.receivedPct) },
+      { label: "Money traced", color: "#2f6db3", display: fmtPct(r.tracedPctOfTotal) },
+    ]);
+
+    $("#data-money-chart").innerHTML = chartLegend([
+      { label: "Estimated received", color: "#15803d", display: fmtMoney(r.moneyReceivedEstimate) },
+      { label: "Remaining", color: "#d97706", display: fmtMoney(r.moneyRemaining) },
+      { label: "Projected sanction", color: "#0a2a4d", display: fmtMoney(r.projectedSanction) },
+    ]);
+
+    $("#data-money").innerHTML = `
+      <div class="metric"><div class="m-val">${esc(fmtMoney(r.sanctioned))}</div><div class="m-lbl">Money sanctioned</div></div>
+      <div class="metric"><div class="m-val">${esc(fmtMoney(r.moneyReceivedEstimate))}</div><div class="m-lbl">Estimated money received</div></div>
+      <div class="metric"><div class="m-val">${esc(fmtMoney(r.moneyRemaining))}</div><div class="m-lbl">Other money remaining / undistributed</div></div>
+      <div class="metric"><div class="m-val">${fmtPct(r.remainingPct)}</div><div class="m-lbl">Remaining percentage</div></div>
+      <p class="muted">Received percentage ${fmtPct(r.receivedPct)}; remaining percentage ${fmtPct(r.remainingPct)}. Remaining amount = sanctioned − sanctioned × received%.</p>`;
+
+    const predictions = [
+      `<p><b>Projected sanction:</b> ${esc(fmtMoney(r.projectedSanction))}</p>
+       <p class="muted">Formula: eligible people (${r.eligible}) × amount per beneficiary (${esc(fmtMoney(r.amountPer))}).</p>`,
+      r.lastYearEligible > 0 && r.lastYearSanctioned > 0
+        ? `<p><b>Last-year scaled prediction:</b> ${esc(fmtMoney(r.lastYearScaledSanction))}</p>
+           <p class="muted">Formula: last year sanctioned × current eligible% ÷ last year eligible%.</p>
+           <p><b>Last year eligible:</b> ${fmtPct(r.lastYearEligible)}</p>
+           <p><b>Last year sanctioned:</b> ${esc(fmtMoney(r.lastYearSanctioned))}</p>
+           <p><b>Current eligible:</b> ${fmtPct(r.eligiblePct)}</p>`
+        : `<p class="muted">Enter last-year eligible % and last-year sanctioned amount for last-year comparison.</p>
+           <p><b>Last year eligible:</b> ${fmtPct(r.lastYearEligible)}</p>
+           <p><b>Last year sanctioned:</b> ${esc(fmtMoney(r.lastYearSanctioned))}</p>`,
+    ];
+    $("#data-predict").innerHTML = predictions.join("");
+    drawDataCharts(r);
+  }
+
+  function downloadReportCsv() {
+    const r = reportValues();
+    const rows = [
+      ["field", "value"],
+      ["date", r.date],
+      ["scheme", reportSchemeName(r.schemeId)],
+      ["total", r.total],
+      ["eligible", r.eligible],
+      ["not_eligible", r.notEligible],
+      ["other", r.otherCount],
+      ["received", r.received],
+      ["traced", r.traced],
+      ["eligible_pct", r.eligiblePct.toFixed(2)],
+      ["not_eligible_pct", r.notEligiblePct.toFixed(2)],
+      ["received_pct", r.receivedPct.toFixed(2)],
+      ["traced_pct_of_received", r.tracedPctOfReceived.toFixed(2)],
+      ["sanctioned", r.sanctioned],
+      ["money_received_estimate", r.moneyReceivedEstimate.toFixed(2)],
+      ["money_remaining", r.moneyRemaining.toFixed(2)],
+      ["remaining_pct", r.remainingPct.toFixed(2)],
+      ["projected_sanction", r.projectedSanction.toFixed(2)],
+      ["last_year_eligible_pct", r.lastYearEligible],
+      ["last_year_sanctioned", r.lastYearSanctioned],
+    ];
+    const csv = rows.map((row) => row.map((x) => `"${String(x).replace(/"/g, '""')}"`).join(",")).join("\n");
+    const blob = new Blob([csv], { type: "text/csv" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "daily-scheme-report-" + r.date + ".csv";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  async function sendReportEmail() {
+    const status = $("#report-delivery-status");
+    const to = $("#report-email").value.trim();
+    if (!to) { status.textContent = "Enter a recipient email first."; return; }
+    if (!$("#daily-report-body").value.trim()) renderDailyReport();
+    let bodyText = $("#daily-report-body").value;
+    if (!bodyText.includes("DATA ANALYSIS")) bodyText += "\n\n" + analysisText(reportValues());
+    const btn = $("#btn-report-email");
+    btn.disabled = true; btn.textContent = "Sending…";
+    try {
+      const data = await api("/api/email/send", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          to: to,
+          subject: $("#report-subject").value || "Daily scheme report + data analysis",
+          body_text: bodyText,
+          scheme_id: reportValues().schemeId || null,
+          notify_authority: false,
+        }),
+      });
+      const d = data.delivery || {};
+      if (d.sent) status.textContent = "Email sent to " + (d.to || to) + ".";
+      else if (d.outbox_path) status.textContent = "Outbox (dry-run): " + d.outbox_path;
+      else status.textContent = "Not sent: " + (d.error || "unknown error");
+    } catch (err) {
+      status.textContent = "Send failed: " + err.message;
+    } finally {
+      btn.disabled = false; btn.textContent = "Send email";
+    }
+  }
+
+  async function sendReportNotice() {
+    const status = $("#report-delivery-status");
+    const schemeId = reportValues().schemeId;
+    const email = $("#report-email").value.trim();
+    const name = $("#report-name").value.trim();
+    if (!schemeId) { status.textContent = "Pick a scheme first."; return; }
+    if (!email) { status.textContent = "Enter a recipient email first."; return; }
+    const btn = $("#btn-report-notice");
+    btn.disabled = true; btn.textContent = "Sending…";
+    try {
+      const data = await api("/api/notify", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          scheme_id: schemeId,
+          applicant: { email: email, full_name: name || "Government" },
+          submitted_documents: [], send: true, channel: "email", to: email,
+          case_id: null, notify_authority: false,
+        }),
+      });
+      const d = data.delivery || {};
+      if (d.sent) status.textContent = "Notice sent to " + email + ".";
+      else if (d.outbox_path) status.textContent = "Notice outbox (dry-run): " + d.outbox_path;
+      else status.textContent = "Notice not sent: " + (d.error || "unknown error");
+    } catch (err) {
+      status.textContent = "Notice failed: " + err.message;
+    } finally {
+      btn.disabled = false; btn.textContent = "Send notice";
+    }
   }
 
   // ============================== APPEAL ===================================
@@ -1405,6 +2138,546 @@
       </div>`).join("");
   }
 
+  // ========================= DOCUMENT VERIFICATION ========================
+  const VERIFY_STATUS_COLOR = {
+    genuine: "var(--green)",
+    suspicious: "var(--amber)",
+    fake: "var(--red)",
+  };
+
+  function verifyDocTypeOptions(scheme) {
+    const names = ((scheme && scheme.required_documents) || []).map((d) => d.name);
+    const opts = names.map((n) =>
+      `<option value="${esc(n)}">${esc(n)}</option>`).join("");
+    return opts + `<option value="Other supporting document">Other supporting document</option>`;
+  }
+
+  function requiredVerifyDocs() {
+    const scheme = state.fullSchemes[$("#verify-scheme").value];
+    return (scheme && scheme.required_documents) || [];
+  }
+
+  function isMandatoryDocType(docType) {
+    const match = requiredVerifyDocs().find((d) => d.name === docType);
+    return !!(match && match.mandatory);
+  }
+
+  function attachedVerifyTypes() {
+    const types = new Set(state.verifyDemoDocs.map((d) => d.doc_type));
+    document.querySelectorAll(".verify-doc-row").forEach((row) => {
+      const file = row.querySelector(".verify-doc-file").files[0];
+      if (file) types.add(row.querySelector(".verify-doc-type").value);
+    });
+    return types;
+  }
+
+  function renderRequiredVerifyDocs() {
+    const docs = requiredVerifyDocs();
+    const box = $("#verify-required-docs");
+    if (!docs.length) {
+      box.innerHTML = `<span class="muted">This scheme lists no specific documents.</span>`;
+      return;
+    }
+    const attached = attachedVerifyTypes();
+    const mandatory = docs.filter((d) => d.mandatory);
+    const pending = mandatory.filter((d) => !attached.has(d.name));
+    const list = docs.map((d) => {
+      const isAttached = attached.has(d.name);
+      return `<div class="req-doc ${d.mandatory ? "mandatory" : "optional"} ${isAttached ? "attached" : ""}">
+        <span class="req-name">${esc(d.name)}</span>
+        <span class="req-tag">${d.mandatory ? "Mandatory" : "Optional"}</span>
+        <span class="req-state">${isAttached ? "Attached" : "Pending"}</span>
+      </div>`;
+    }).join("");
+    const summary = pending.length
+      ? `<div class="req-summary">${mandatory.length} mandatory document(s) required
+          — ${pending.length} still pending: ${pending.map((d) => esc(d.name)).join(", ")}.</div>`
+      : `<div class="req-summary pass">All mandatory documents are attached.</div>`;
+    box.innerHTML = list + summary;
+  }
+
+  function rebuildVerifyRows() {
+    $("#verify-doc-rows").innerHTML = "";
+    requiredVerifyDocs().forEach((d) => addVerifyDocRow(d.name));
+    addVerifyDocRow("Other supporting document");
+    renderRequiredVerifyDocs();
+  }
+
+  function onVerifySchemeChange() {
+    state.verifyDemoDocs = [];
+    state.verifyDemoLabel = "";
+    state.verifyDemoPerson = "";
+    $("#verify-error").textContent = "";
+    rebuildVerifyRows();
+    renderVerifyDemo();
+  }
+
+  function addVerifyDocRow(presetType) {
+    const scheme = state.fullSchemes[$("#verify-scheme").value];
+    const mandatory = isMandatoryDocType(presetType);
+    const row = document.createElement("div");
+    row.className = "verify-doc-row" + (mandatory ? " required" : "");
+    row.innerHTML = `
+      <div class="verify-doc-meta">
+        <select class="verify-doc-type">${verifyDocTypeOptions(scheme)}</select>
+        <span class="req-tag inline">${mandatory ? "Required" : "Optional"}</span>
+      </div>
+      <input type="file" class="verify-doc-file"
+             accept=".pdf,.docx,.txt,.csv,.png,.jpg,.jpeg,.webp" />
+      <button type="button" class="verify-doc-remove" title="Remove">×</button>`;
+    if (presetType) row.querySelector(".verify-doc-type").value = presetType;
+    row.querySelector(".verify-doc-type").addEventListener("change", () => {
+      updateDocRowLabels();
+      renderRequiredVerifyDocs();
+    });
+    row.querySelector(".verify-doc-file").addEventListener("change",
+      renderRequiredVerifyDocs);
+    row.querySelector(".verify-doc-remove").addEventListener("click", () => {
+      row.remove();
+      renderRequiredVerifyDocs();
+    });
+    $("#verify-doc-rows").appendChild(row);
+    updateDocRowLabels();
+  }
+
+  function updateDocRowLabels() {
+    document.querySelectorAll(".verify-doc-row").forEach((row) => {
+      const type = row.querySelector(".verify-doc-type").value;
+      const mandatory = isMandatoryDocType(type);
+      row.classList.toggle("required", mandatory);
+      const tag = row.querySelector(".req-tag.inline");
+      if (tag) {
+        tag.textContent = mandatory ? "Required" : "Optional";
+        tag.classList.toggle("mandatory", mandatory);
+      }
+    });
+  }
+
+  function renderVerifyDemo() {
+    const box = $("#verify-demo");
+    const docs = state.verifyDemoDocs;
+    if (!docs.length) {
+      box.classList.add("hidden");
+      box.innerHTML = "";
+      return;
+    }
+    const name = state.verifyDemoPerson || $("#verify-name").value || "Demo citizen";
+    box.classList.remove("hidden");
+    box.innerHTML = `
+      <div class="demo-head">
+        <div>
+          <b>Demo record: ${esc(name)}</b>
+          <span class="demo-tag ${esc(state.verifyDemoVariant)}">${esc(state.verifyDemoVariant)}</span>
+          <div class="muted">${esc(state.verifyDemoLabel || "Dummy test record")}.
+            ${docs.length} generated document(s). This is test data, not a real
+            person or certificate.</div>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="btn-verify-demo-clear" type="button">
+          Clear demo data
+        </button>
+      </div>
+      <div class="demo-docs">
+        ${docs.map((d, i) => `
+          <details class="demo-doc"${state.verifyDemoVariant === "fake" && i === 0 ? " open" : ""}>
+            <summary>
+              <span><b>${esc(d.filename)}</b>
+                <span class="muted">· ${esc(d.doc_type)}${d.mandatory ? " · mandatory" : ""}</span></span>
+              <span class="demo-view">View dummy document</span>
+            </summary>
+            <pre>${esc(d.preview)}</pre>
+          </details>`).join("")}
+      </div>`;
+    $("#btn-verify-demo-clear").addEventListener("click", clearVerifyDemo);
+  }
+
+  function clearVerifyDemo() {
+    state.verifyDemoDocs = [];
+    state.verifyDemoLabel = "";
+    state.verifyDemoPerson = "";
+    state.verifyDemoVariant = "genuine";
+    document.querySelectorAll(".demo-record").forEach((b) => {
+      b.classList.toggle("active", b.dataset.variant === "genuine");
+    });
+    $("#verify-name").value = "";
+    $("#verify-email").value = "";
+    $("#verify-phone").value = "";
+    VERIFY_FIELDS.forEach((f) => {
+      const el = $("#v-" + f.key);
+      if (!el) return;
+      if (el.type === "checkbox") el.checked = false; else el.value = "";
+    });
+    renderVerifyDemo();
+    renderRequiredVerifyDocs();
+  }
+
+  async function loadVerifyDemo() {
+    const schemeId = $("#verify-scheme").value;
+    const variant = state.verifyDemoVariant || "genuine";
+    const err = $("#verify-error");
+    if (!schemeId) { err.textContent = "Choose a scheme first."; return; }
+    const cards = Array.from(document.querySelectorAll(".demo-record"));
+    cards.forEach((b) => { b.disabled = true; });
+    try {
+      const data = await api("/api/verify-documents/demo?scheme_id=" +
+        encodeURIComponent(schemeId) + "&variant=" + encodeURIComponent(variant));
+      state.verifyDemoLabel = data.label || "";
+      state.verifyDemoPerson = data.full_name || "";
+      $("#verify-name").value = data.full_name || "";
+      $("#verify-email").value = data.email || "";
+      $("#verify-phone").value = data.phone || "";
+      VERIFY_FIELDS.forEach((f) => {
+        const el = $("#v-" + f.key);
+        if (!el) return;
+        if (el.type === "checkbox") el.checked = false; else el.value = "";
+      });
+      Object.entries(data.applicant || {}).forEach(([key, value]) => {
+        const el = $("#v-" + key);
+        if (!el) return;
+        if (el.type === "checkbox") el.checked = value === true;
+        else if (value != null && typeof value !== "object") el.value = value;
+      });
+      state.verifyDemoDocs = (data.documents || []).map((d) => ({
+        filename: d.filename,
+        doc_type: d.doc_type,
+        content_b64: d.content_b64,
+        preview: d.preview,
+        mandatory: d.mandatory,
+      }));
+      err.textContent = "";
+      renderVerifyDemo();
+      renderRequiredVerifyDocs();
+    } catch (ex) {
+      let message = String(ex.message || ex);
+      try { message = JSON.parse(message).detail || message; } catch (_) {}
+      err.textContent = message;
+    } finally {
+      cards.forEach((b) => { b.disabled = false; });
+    }
+  }
+
+  function initVerifyPage() {
+    renderFieldSet($("#verify-fields"), VERIFY_FIELDS, "v-");
+    $("#verify-scheme").addEventListener("change", onVerifySchemeChange);
+    $("#btn-add-verify-doc").addEventListener("click", () => addVerifyDocRow());
+    $("#btn-verify-docs").addEventListener("click", runVerifyDocuments);
+    document.querySelectorAll(".demo-record").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.verifyDemoVariant = btn.dataset.variant || "genuine";
+        document.querySelectorAll(".demo-record").forEach((b) => {
+          b.classList.toggle("active", b === btn);
+        });
+        loadVerifyDemo();
+      });
+    });
+    rebuildVerifyRows();
+    renderVerifyDemo();
+  }
+
+  function fileToBase64(file) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const result = String(reader.result || "");
+        resolve(result.includes(",") ? result.split(",", 2)[1] : result);
+      };
+      reader.onerror = () => reject(reader.error || new Error("File read failed"));
+      reader.readAsDataURL(file);
+    });
+  }
+
+  async function runVerifyDocuments() {
+    const schemeId = $("#verify-scheme").value;
+    const fullName = $("#verify-name").value.trim();
+    const email = $("#verify-email").value.trim();
+    const err = $("#verify-error");
+    err.textContent = "";
+    if (!schemeId) { err.textContent = "Choose a scheme first."; return; }
+    if (!fullName) { err.textContent = "Enter the citizen's full name."; return; }
+
+    const rows = Array.from(document.querySelectorAll(".verify-doc-row"));
+    const picked = rows.map((row) => ({
+      row,
+      file: row.querySelector(".verify-doc-file").files[0],
+      docType: row.querySelector(".verify-doc-type").value,
+    })).filter((x) => x.file);
+    const pickedTypes = new Set(picked.map((x) => x.docType));
+    const demoDocs = state.verifyDemoDocs
+      .filter((d) => !pickedTypes.has(d.doc_type))
+      .map((d) => ({
+        filename: d.filename,
+        doc_type: d.doc_type,
+        content_b64: d.content_b64,
+      }));
+    if (!picked.length && !demoDocs.length) {
+      err.textContent = "Attach at least one document to verify, or click “Load demo case”.";
+      return;
+    }
+    const oversize = picked.find((x) => x.file.size > 6 * 1024 * 1024);
+    if (oversize) {
+      err.textContent = `"${oversize.file.name}" is larger than 6 MB.`;
+      return;
+    }
+
+    const btn = $("#btn-verify-docs");
+    btn.disabled = true;
+    const oldLabel = btn.textContent;
+    btn.textContent = "Verifying documents…";
+    try {
+      const uploaded = await Promise.all(picked.map(async (x) => ({
+        filename: x.file.name,
+        doc_type: x.docType,
+        content_b64: await fileToBase64(x.file),
+      })));
+      const documents = demoDocs.concat(uploaded);
+      const payload = {
+        scheme_id: schemeId,
+        full_name: fullName,
+        email,
+        phone: $("#verify-phone").value.trim(),
+        applicant: collectFieldSet("v-", VERIFY_FIELDS),
+        documents,
+        send_notice: $("#verify-send-notice").checked,
+      };
+      const result = await api("/api/verify-documents", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      renderVerifyResult(result);
+      const resultCard = $("#verify-result");
+      if (resultCard) resultCard.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (ex) {
+      let message = String(ex.message || ex);
+      try {
+        const parsed = JSON.parse(message);
+        message = parsed.detail || message;
+      } catch (_) { /* not JSON */ }
+      err.textContent = message;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = oldLabel;
+    }
+  }
+
+  function decisionClass(decision) {
+    if (decision === "eligible") return "eligible";
+    if (decision === "ineligible") return "ineligible";
+    return "needs-info";
+  }
+
+  function renderVerifyResult(data) {
+    const r = data.report;
+    const audit = data.audit || {};
+    const v = audit.verdict || {};
+    const color = VERIFY_STATUS_COLOR[r.status] || "var(--navy)";
+    const degree = Math.max(0, Math.min(100, r.overall_score)) * 3.6;
+    const statusText = {
+      genuine: "Documents look genuine",
+      suspicious: "Manual review required",
+      fake: "Fake / could not be authenticated",
+    }[r.status] || r.status;
+
+    const docCards = r.documents.map((d) => {
+      const dcolor = VERIFY_STATUS_COLOR[d.status] || "var(--navy)";
+      const checks = d.checks.map((c) => {
+        const icon = c.status === "pass" ? "✓"
+          : c.status === "fail" ? "✕" : "•";
+        return `<li class="check ${esc(c.status)}"><span class="check-icon">${icon}</span>
+          <span><b>${esc(c.label)}</b><br><span class="muted">${esc(c.detail)}</span></span></li>`;
+      }).join("");
+      const excerpt = d.text_excerpt
+        ? `<details class="doc-det"><summary>Extracted text preview</summary>
+             <pre>${esc(d.text_excerpt)}</pre></details>` : "";
+      const note = d.note
+        ? `<div class="flag red">${esc(d.note)}</div>` : "";
+      return `<div class="doc-report">
+        <div class="doc-report-head">
+          <div><div class="doc-name">${esc(d.filename)}</div>
+            <div class="muted">${esc(d.doc_type || "Document")} · ${esc(d.kind)}
+              · ${(d.size_bytes / 1024).toFixed(1)} KB</div></div>
+          <div class="doc-score ${esc(d.status)}">${d.score}%</div>
+        </div>
+        <div class="score-bar"><span style="width:${Math.max(2, d.score)}%;
+          background:${dcolor}"></span></div>
+        <div class="doc-status ${esc(d.status)}">${esc(d.status_label)}</div>
+        ${note}
+        <ul class="check-list">${checks}</ul>
+        ${excerpt}
+      </div>`;
+    }).join("");
+
+    const missing = (audit.missing_documents || []).map((m) =>
+      `<li>${esc(m)}</li>`).join("");
+    const flags = (audit.integrity_flags || []).map((f) =>
+      `<div class="flag ${f.severity === "high" ? "red" : ""}">
+        [${esc(f.severity)}] ${esc(f.detail)}</div>`).join("");
+
+    let noticeHtml = `<div class="verify-ok">No government notice was issued —
+      no fake document was detected and the applicant is eligible.</div>`;
+    if (data.notice) {
+      const del = data.delivery;
+      let deliveryText = "Notice generated (email delivery was not requested).";
+      let deliveryClass = "";
+      if (del) {
+        if (del.sent) {
+          deliveryText = `Notice emailed to ${del.to}.`;
+          deliveryClass = "pass";
+        } else if (del.error) {
+          deliveryText = `Notice generated but not delivered: ${del.error}`;
+          deliveryClass = "fail";
+        } else if (del.dry_run && del.outbox_path) {
+          deliveryText = `SMTP is not configured; notice saved to the dry-run outbox (${del.outbox_path}).`;
+          deliveryClass = "neutral";
+        }
+      }
+      noticeHtml = `<div class="notice-box verify-notice">
+        <div class="notice-head">
+          <div><b>${esc(data.notice.subject)}</b>
+            <div class="muted">To: ${esc(data.notice.recipient || "—")}
+              · Authority: ${esc(data.notice.authority)}</div></div>
+          <span class="pill ${data.notice.fake ? "pill-off" : "pill-warn"}">
+            ${data.notice.fake ? "Fake document" : "Not eligible"}</span>
+        </div>
+        <div class="delivery-line ${deliveryClass}">${esc(deliveryText)}</div>
+        <pre class="letter">${esc(data.notice.body_text)}</pre>
+      </div>`;
+    }
+
+    $("#verify-result").innerHTML = `
+      <div class="verify-hero">
+        <div class="score-ring" style="background:conic-gradient(${color} ${degree}deg, var(--line) 0)">
+          <div class="score-inner"><span>${r.overall_score}</span><small>%</small></div>
+        </div>
+        <div class="verify-hero-text">
+          <div class="muted">Citizen: ${esc((data.citizen && data.citizen.full_name) || $("#verify-name").value || "—")}
+            ${state.verifyDemoLabel ? `· ${esc(state.verifyDemoLabel)}` : ""}</div>
+          <h3>${esc(data.scheme.name)}</h3>
+          <div class="verify-status ${esc(r.status)}">${esc(statusText)}</div>
+          <div class="muted">${r.document_count} document(s) checked ·
+            ${r.fake_count} fake · ${r.suspicious_count} suspicious
+            ${r.integrity_penalty ? ` · ${r.integrity_penalty} pt consistency penalty` : ""}</div>
+        </div>
+      </div>
+
+      <div class="section-label">Eligibility verdict</div>
+      <div class="verdict-card ${decisionClass(v.decision)}">
+        <span class="badge-${decisionClass(v.decision)}">${esc((v.decision || "unknown").toUpperCase())}</span>
+        <p>${esc(v.explanation || "No explanation returned.")}</p>
+        ${missing ? `<div class="section-label">Missing documents</div><ul>${missing}</ul>` : ""}
+        ${flags ? `<div class="flags" style="margin-top:8px">${flags}</div>` : ""}
+      </div>
+
+      <div class="section-label">Document-by-document results</div>
+      ${docCards}
+
+      <div class="section-label">Government notice</div>
+      ${noticeHtml}`;
+  }
+
+  // ==================== MANUAL DOCUMENT VERIFICATION ======================
+  function initManualPage() {
+    $("#btn-manual-verify").addEventListener("click", runManualVerify);
+  }
+
+  async function runManualVerify() {
+    const err = $("#manual-error");
+    err.textContent = "";
+    const payload = {
+      full_name: $("#manual-name").value.trim(),
+      doc_type: $("#manual-doc-type").value,
+      issuer: $("#manual-issuer").value.trim(),
+      doc_number: $("#manual-doc-number").value.trim(),
+      issue_date: $("#manual-issue-date").value,
+      content_text: $("#manual-text").value.trim(),
+    };
+    if (!payload.content_text && !payload.issuer) {
+      err.textContent = "Enter the document text or at least the issuing authority.";
+      return;
+    }
+
+    const btn = $("#btn-manual-verify");
+    btn.disabled = true;
+    const oldLabel = btn.textContent;
+    btn.textContent = "Checking document…";
+    try {
+      const report = await api("/api/verify-manual-document", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      renderManualResult(report);
+      const card = $("#manual-result");
+      if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (ex) {
+      let message = String(ex.message || ex);
+      try { message = JSON.parse(message).detail || message; } catch (_) {}
+      err.textContent = message;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = oldLabel;
+    }
+  }
+
+  function renderManualResult(report) {
+    const color = VERIFY_STATUS_COLOR[report.status] || "var(--navy)";
+    const degree = Math.max(0, Math.min(100, report.score)) * 3.6;
+    const statusText = {
+      genuine: "Document looks genuine",
+      suspicious: "Manual review required",
+      fake: "Fake / could not be authenticated",
+    }[report.status] || report.status;
+    const meta = report.metadata || {};
+
+    const checks = report.checks.map((c) => {
+      const icon = c.status === "pass" ? "✓"
+        : c.status === "fail" ? "✕" : "•";
+      return `<li class="check ${esc(c.status)}"><span class="check-icon">${icon}</span>
+        <span><b>${esc(c.label)}</b><br><span class="muted">${esc(c.detail)}</span></span></li>`;
+    }).join("");
+
+    const metaLines = [
+      ["Document type", report.doc_type || "—"],
+      ["Issuing authority", meta.issuer || "—"],
+      ["Reference number", meta.doc_number || "—"],
+      ["Issue date", meta.issue_date || "—"],
+    ].map(([k, v]) => `<div class="meta-line"><span>${esc(k)}</span>
+      <b>${esc(v)}</b></div>`).join("");
+
+    const excerpt = report.text_excerpt
+      ? `<details class="doc-det"><summary>Entered text preview</summary>
+           <pre>${esc(report.text_excerpt)}</pre></details>` : "";
+
+    $("#manual-result").innerHTML = `
+      <div class="verify-hero">
+        <div class="score-ring" style="background:conic-gradient(${color} ${degree}deg, var(--line) 0)">
+          <div class="score-inner"><span>${report.score}</span><small>%</small></div>
+        </div>
+        <div class="verify-hero-text">
+          <div class="muted">${esc(report.doc_type || "Document")} · manual entry</div>
+          <h3>Document Verification Accuracy</h3>
+          <div class="verify-status ${esc(report.status)}">${esc(statusText)}</div>
+          <div class="muted">${report.checks.length} check(s) · ${report.size_bytes} characters entered</div>
+        </div>
+      </div>
+
+      <div class="section-label">Entered details</div>
+      <div class="verify-meta-grid">${metaLines}</div>
+
+      <div class="section-label">Check breakdown</div>
+      <div class="doc-report">
+        <div class="doc-report-head">
+          <div><div class="doc-name">${esc(report.filename)}</div>
+            <div class="muted">${esc(report.doc_type || "Document")} · manual</div></div>
+          <div class="doc-score ${esc(report.status)}">${report.score}%</div>
+        </div>
+        <div class="score-bar"><span style="width:${Math.max(2, report.score)}%;
+          background:${color}"></span></div>
+        <div class="doc-status ${esc(report.status)}">${esc(report.status_label)}</div>
+        <ul class="check-list">${checks}</ul>
+        ${excerpt}
+      </div>`;
+  }
+
   // ============================== BOOTSTRAP ================================
   async function loadFullSchemes() {
     await Promise.all(state.schemes.map(async (s) => {
@@ -1416,11 +2689,13 @@
     const options = state.schemes.map((s) =>
       `<option value="${esc(s.scheme_id)}">${esc(s.name)}</option>`).join("");
     $("#audit-scheme").innerHTML = options;
+    $("#verify-scheme").innerHTML = options;
     $("#bench-scheme").innerHTML = `<option value="">All schemes</option>` + options;
     $("#appeal-scheme").innerHTML = options;
     $("#mail-scheme").innerHTML = `<option value="">No scheme</option>` + options;
     $("#notice-scheme").innerHTML = options;
     $("#sandbox-scheme").innerHTML = options;
+    $("#report-scheme").innerHTML = options;
   }
 
   async function updateLlmPill() {
@@ -1439,11 +2714,16 @@
     renderDummyDashboard();
     // navigation
     document.querySelectorAll(".nav-item").forEach((b) =>
-      b.addEventListener("click", () => { if (b.dataset.page) showPage(b.dataset.page); }));
+      b.addEventListener("click", () => {
+        if (!b.dataset.page) return;
+        showPage(b.dataset.page);
+        if (b.dataset.page === "data") renderDataAnalysis();
+      }));
     $("#btn-refresh").addEventListener("click", () => refreshAll());
     $("#btn-quick-benchmark").addEventListener("click", runQuickBenchmark);
     $("#btn-accuracy-report").addEventListener("click", generateReport);
     $("#btn-leaderboard").addEventListener("click", loadLeaderboard);
+    $("#btn-open-verify").addEventListener("click", () => showPage("verify"));
     $("#btn-audit").addEventListener("click", runAudit);
     $("#audit-scheme").addEventListener("change", onSchemeChange);
     $("#sample-case").addEventListener("change", (e) => {
@@ -1458,6 +2738,8 @@
     $("#btn-run-sandbox-doc").addEventListener("click", runSandboxDoc);
     $("#appeal-scheme").addEventListener("change", renderAppealHierarchy);
     $("#btn-sync-replies").addEventListener("click", syncReplies);
+    const vbSynchronise = $("#vb-synchronise");
+    if (vbSynchronise) vbSynchronise.addEventListener("click", syncReplies);
     $("#btn-load-appeals").addEventListener("click", loadAppealRegister);
     $("#notice-channel").addEventListener("change", onNoticeChannelChange);
     $("#btn-notice-send").addEventListener("click", sendCaseNotice);
@@ -1465,6 +2747,36 @@
     $("#btn-mail-send").addEventListener("click", sendManualEmail);
     $("#btn-email-save").addEventListener("click", saveEmailSettings);
     $("#btn-email-test").addEventListener("click", testEmailConnection);
+    $("#btn-report-generate").addEventListener("click", renderDailyReport);
+    $("#btn-report-dummy").addEventListener("click", loadDummyReport);
+    $("#btn-report-download").addEventListener("click", downloadReportCsv);
+    $("#btn-report-analysis").addEventListener("click", () => { renderDataAnalysis(); showPage("data"); });
+    $("#btn-data-refresh").addEventListener("click", renderDataAnalysis);
+    const btnDataDocx = $("#btn-data-docx");
+    if (btnDataDocx) btnDataDocx.addEventListener("click", downloadDataDocx);
+    const btnDataEmail = $("#btn-data-email-docx");
+    if (btnDataEmail) btnDataEmail.addEventListener("click", emailDataDocx);
+    let dataResizeTimer = null;
+    window.addEventListener("resize", () => {
+      clearTimeout(dataResizeTimer);
+      dataResizeTimer = setTimeout(() => {
+        const page = $("#page-data");
+        if (page && page.classList.contains("active")) drawDataCharts(reportValues());
+      }, 150);
+    });
+    $("#btn-report-email").addEventListener("click", sendReportEmail);
+    $("#btn-report-notice").addEventListener("click", sendReportNotice);
+    const reportDate = $("#report-date");
+    if (reportDate && !reportDate.value) reportDate.value = new Date().toISOString().slice(0, 10);
+    [
+      "report-total", "report-eligible", "report-not-eligible", "report-received",
+      "report-traced", "report-sanctioned", "report-amount-per", "report-last-year-eligible",
+      "report-last-year-sanctioned", "report-scheme", "report-date",
+    ].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("input", renderDataAnalysis);
+      if (el) el.addEventListener("change", renderDataAnalysis);
+    });
 
     try {
       state.stats = await api("/api/stats");
@@ -1473,6 +2785,8 @@
       renderStats();
       fillSchemeSelects();
       await loadFullSchemes();
+      initVerifyPage();
+      initManualPage();
       renderSchemeGrid();
       await loadSandboxFields();
       await loadSampleCases();
@@ -1499,17 +2813,187 @@
   /* ---------------------- login gate ---------------------- */
   const TOKEN_KEY = "yb_token";
   let booted = false;
+  let currentUser = null;
+  let pendingPhoto = null;
+
+  function setText(sel, value) {
+    const el = $(sel);
+    if (el) el.textContent = value;
+  }
+
+  function photoKey(username) {
+    return "yb_profile_photo_" + username;
+  }
+
+  function storedPhoto() {
+    try {
+      return currentUser ? localStorage.getItem(photoKey(currentUser.username)) : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function applyPhoto() {
+    const src = pendingPhoto !== null ? pendingPhoto || null : storedPhoto();
+    const chipImg = $("#dash-photo");
+    if (chipImg) { chipImg.hidden = !src; chipImg.src = src || ""; }
+    const modalImg = $("#prof-photo-img");
+    if (modalImg) { modalImg.hidden = !src; modalImg.src = src || ""; }
+    const ini = $("#prof-avatar-initials");
+    if (ini) ini.style.visibility = src ? "hidden" : "visible";
+  }
 
   function showGate() {
     $("#auth-gate").classList.remove("hidden");
-    $("#dash-user").textContent = "Not signed in";
-    $("#btn-dash-logout").style.display = "none";
+    currentUser = null;
+    pendingPhoto = null;
+    setText("#dash-user", "Citizen Welfare Audit Portal");
+    setText("#dash-role", "Click YojanaBench to open profile");
+    setText("#dash-avatar", "YB");
+    applyPhoto();
   }
 
   function hideGate(user) {
     $("#auth-gate").classList.add("hidden");
-    $("#dash-user").textContent = (user.name || user.username) + " · " + user.role;
-    $("#btn-dash-logout").style.display = "block";
+    currentUser = user;
+    const name = (user && (user.name || user.username)) || "User";
+    const role = (user && user.role) || "";
+    setText("#dash-user", name);
+    setText("#dash-role", role ? role + " · Click to edit profile" : "Click YojanaBench to open profile");
+    setText("#dash-avatar", String(name).trim().charAt(0).toUpperCase() || "YB");
+    applyPhoto();
+  }
+
+  function openProfileModal() {
+    if (!currentUser) return;
+    const nameEl = $("#prof-name");
+    if (nameEl) nameEl.value = currentUser.name || "";
+    const emailEl = $("#prof-email");
+    if (emailEl) emailEl.value = currentUser.email || "";
+    const phoneEl = $("#prof-phone");
+    if (phoneEl) phoneEl.value = currentUser.phone || "";
+    setText("#prof-username", currentUser.username || "—");
+    setText("#prof-role-val", currentUser.role || "—");
+    setText("#prof-beneficiary", currentUser.beneficiary_id || "—");
+    setText("#prof-avatar-initials",
+      String(currentUser.name || currentUser.username || "U").trim().charAt(0).toUpperCase() || "U");
+    const cur = $("#prof-cur-pass");
+    const nxt = $("#prof-new-pass");
+    const err = $("#prof-error");
+    if (cur) cur.value = "";
+    if (nxt) nxt.value = "";
+    if (err) err.textContent = "";
+    const okMsg = $("#prof-success");
+    if (okMsg) okMsg.hidden = true;
+    pendingPhoto = null;
+    applyPhoto();
+    const modal = $("#profile-modal");
+    if (modal) modal.hidden = false;
+    if (nameEl) nameEl.focus();
+  }
+
+  function closeProfileModal() {
+    const modal = $("#profile-modal");
+    if (modal) modal.hidden = true;
+    pendingPhoto = null;
+    applyPhoto();
+  }
+
+  function onPhotoChosen(file) {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function () {
+      const img = new Image();
+      img.onload = function () {
+        const size = 160;
+        const canvas = document.createElement("canvas");
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext("2d");
+        const side = Math.min(img.width, img.height);
+        ctx.drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, size, size);
+        pendingPhoto = canvas.toDataURL("image/jpeg", 0.85);
+        applyPhoto();
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  async function authJson(path, options) {
+    const token = localStorage.getItem(TOKEN_KEY) || "";
+    const opts = Object.assign({}, options || {});
+    opts.headers = Object.assign(
+      { "Content-Type": "application/json", Authorization: "Bearer " + token },
+      (options && options.headers) || {});
+    const resp = await fetch(path, opts);
+    let data = {};
+    try { data = await resp.json(); } catch (e) { data = {}; }
+    if (!resp.ok) {
+      const msg = data && typeof data.detail === "string"
+        ? data.detail : "Request failed (" + resp.status + ")";
+      throw new Error(msg);
+    }
+    return data;
+  }
+
+  async function saveProfile() {
+    if (!currentUser) return;
+    const err = $("#prof-error");
+    if (err) err.textContent = "";
+    const name = ($("#prof-name") || {}).value ? $("#prof-name").value.trim() : "";
+    const email = ($("#prof-email") || {}).value ? $("#prof-email").value.trim() : "";
+    const phone = ($("#prof-phone") || {}).value ? $("#prof-phone").value.trim() : "";
+    const curPass = ($("#prof-cur-pass") || {}).value || "";
+    const newPass = ($("#prof-new-pass") || {}).value || "";
+    if (!name) { err.textContent = "Full name cannot be empty."; return; }
+    if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+      err.textContent = "Enter a valid email address."; return;
+    }
+    if (phone && phone.replace(/\D/g, "").length < 10) {
+      err.textContent = "Enter a valid mobile number (at least 10 digits)."; return;
+    }
+    if (newPass) {
+      if (!curPass) { err.textContent = "Enter your current password to set a new one."; return; }
+      if (newPass.length < 6) { err.textContent = "New password must be at least 6 characters."; return; }
+    }
+    const btn = $("#btn-save-profile");
+    if (btn) { btn.disabled = true; btn.textContent = "Saving…"; }
+    try {
+      const data = await authJson("/api/auth/me", {
+        method: "PUT",
+        body: JSON.stringify({ name: name, email: email, phone: phone }),
+      });
+      if (data.user) currentUser = data.user;
+      if (data.token) localStorage.setItem(TOKEN_KEY, data.token);
+      if (newPass) {
+        const pdata = await authJson("/api/auth/change-password", {
+          method: "POST",
+          body: JSON.stringify({ current_password: curPass, new_password: newPass }),
+        });
+        if (pdata.user) currentUser = pdata.user;
+        if (pdata.token) localStorage.setItem(TOKEN_KEY, pdata.token);
+      }
+      if (pendingPhoto !== null) {
+        try {
+          if (pendingPhoto) localStorage.setItem(photoKey(currentUser.username), pendingPhoto);
+          else localStorage.removeItem(photoKey(currentUser.username));
+        } catch (e) { void e; }
+        pendingPhoto = null;
+      }
+      hideGate(currentUser);
+      const okMsg = $("#prof-success");
+      if (okMsg) {
+        okMsg.hidden = false;
+        setTimeout(function () { okMsg.hidden = true; closeProfileModal(); }, 900);
+      } else {
+        closeProfileModal();
+      }
+    } catch (e) {
+      err.textContent = e.message;
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = "Save profile"; }
+    }
   }
 
   function initOnce() {
@@ -1550,6 +3034,41 @@
       localStorage.removeItem(TOKEN_KEY);
       sessionStorage.removeItem("yb_dash_auth");
       location.reload();
+    });
+    const brandBtn = $("#btn-brand-profile");
+    if (brandBtn) brandBtn.addEventListener("click", openProfileModal);
+    window.addEventListener("yb-theme-changed", () => {
+      const page = $("#page-data");
+      if (page && page.classList.contains("active")) drawDataCharts(reportValues());
+    });
+    const saveBtn = $("#btn-save-profile");
+    if (saveBtn) saveBtn.addEventListener("click", saveProfile);
+    const cancelBtn = $("#btn-cancel-profile");
+    if (cancelBtn) cancelBtn.addEventListener("click", closeProfileModal);
+    const closeBtn = $("#btn-close-profile");
+    if (closeBtn) closeBtn.addEventListener("click", closeProfileModal);
+    const photoInput = $("#prof-photo-input");
+    if (photoInput) photoInput.addEventListener("change", () => {
+      onPhotoChosen(photoInput.files && photoInput.files[0]);
+      photoInput.value = "";
+    });
+    const removeBtn = $("#btn-remove-photo");
+    if (removeBtn) removeBtn.addEventListener("click", () => {
+      pendingPhoto = "";
+      applyPhoto();
+    });
+    const backdrop = $("#profile-modal");
+    if (backdrop) backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop) closeProfileModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      const modal = $("#profile-modal");
+      const modalOpen = modal && !modal.hidden;
+      if (e.key === "Escape") { closeProfileModal(); }
+      if (e.key === "Enter" && modalOpen && e.target && e.target.tagName === "INPUT") {
+        e.preventDefault();
+        saveProfile();
+      }
     });
     const token = localStorage.getItem(TOKEN_KEY);
     const sameTab = sessionStorage.getItem("yb_dash_auth") === "1";

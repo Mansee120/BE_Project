@@ -1,0 +1,1001 @@
+utr,scheme_id,beneficiary_id,beneficiary_name,aadhaar_last4,sanctioned_amount,credited_amount,bank_name,expected_account_last4,credited_to_account_last4,credited_to_name,registry_account_last4,registry_name,credit_date,status,remarks,expected_verdict
+UTR2026S000206,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001948,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000986,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001051,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001308,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001941,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000558,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001222,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000689,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001088,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000382,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000666,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000062,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000829,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001186,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001189,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001141,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001528,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000778,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000442,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001881,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000886,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001208,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001246,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001802,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001529,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000882,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001781,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001171,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001622,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001814,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000514,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000081,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001926,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001218,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000387,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000821,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000868,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001026,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001509,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001598,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000846,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000328,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000808,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001414,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000108,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001541,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000742,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001367,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001247,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000702,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001108,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001488,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001069,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000489,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000548,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001869,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001307,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001406,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001087,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001181,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001787,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001921,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000534,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001731,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001322,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001801,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000338,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001546,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000998,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001271,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000051,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000246,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001111,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000391,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000508,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001527,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000929,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000071,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000101,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001778,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001486,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000691,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000529,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000582,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000646,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001131,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001668,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000188,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001647,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001442,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000946,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001498,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001387,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001882,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001914,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000068,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001449,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000891,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001611,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000526,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000947,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000851,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001346,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001867,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001094,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001502,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000568,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001068,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000401,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000787,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001669,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001301,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000934,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000746,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001766,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001828,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001789,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000927,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001302,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001366,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000801,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001002,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001011,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000231,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000118,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001591,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001606,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001974,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000287,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000788,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000331,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001468,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000194,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001571,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001961,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000958,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000058,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000642,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001118,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000109,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001891,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001408,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000606,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000428,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001947,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001351,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000727,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001782,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001581,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001718,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001818,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000448,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000871,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000941,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000066,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001018,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000447,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000134,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001287,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000446,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001562,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001278,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001101,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000989,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000022,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000038,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001807,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001089,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000767,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000028,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001187,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001689,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001169,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001269,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000142,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001681,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001838,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000408,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000789,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001038,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001128,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001067,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001001,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001586,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001114,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000694,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001871,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001642,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000074,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001358,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001749,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001054,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000441,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000809,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000321,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001082,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001682,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001918,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000966,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001981,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001447,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000551,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000091,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000409,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001821,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001369,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000386,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001726,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000722,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000506,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001461,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001129,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001382,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001854,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000881,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000668,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000126,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001688,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000669,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000587,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000418,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000426,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001167,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001849,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001548,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001988,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000614,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000427,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001078,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001491,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001671,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001146,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000847,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000327,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001931,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000594,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001429,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000009,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000394,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000329,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001008,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000511,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000869,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000747,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000471,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001522,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001967,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001291,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000266,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000307,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000187,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001889,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001441,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000034,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000902,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000171,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000674,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001162,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001646,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001238,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000089,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001868,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000709,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000308,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000707,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000968,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000087,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001711,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000309,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001521,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001418,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000831,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001127,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000281,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000291,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001481,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000741,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001306,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001986,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001618,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001098,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000571,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000729,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000361,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001194,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000649,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000149,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000686,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001286,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000967,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001761,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001991,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000527,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000588,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001014,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001667,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001722,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000121,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001314,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001627,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000274,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000898,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001482,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001378,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001848,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000651,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000469,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001829,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000082,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001438,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000278,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000049,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001331,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001394,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000226,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000254,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000794,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000267,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000106,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000381,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001009,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000586,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000322,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000094,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000189,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001466,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000854,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001161,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000731,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001329,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001822,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000366,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000858,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001827,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000827,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001034,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001708,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000346,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000969,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000622,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000461,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000342,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001182,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000701,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001968,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001474,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001294,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000811,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001198,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000921,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001058,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000628,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000334,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000458,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001769,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001229,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001028,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001426,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000574,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000341,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000141,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000751,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001318,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001798,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000889,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000754,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000974,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001061,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001361,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001348,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000762,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000818,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001949,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000609,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000589,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001567,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001861,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001402,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001126,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000288,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000214,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000654,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000438,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001214,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000581,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000688,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001954,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000354,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001808,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000389,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001289,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001588,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000954,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000949,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001191,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000661,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000987,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000294,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001542,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000029,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001518,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001894,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001582,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001349,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S000578,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000728,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000938,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000911,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000878,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000078,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001706,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S001321,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000451,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000218,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000748,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001609,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001554,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000258,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001047,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001398,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001578,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000398,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S001467,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000928,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001206,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000249,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,7000,7000,Bank of Maharashtra,9012,9012,Pooja Sharma,9012,Pooja Sharma,2026-02-10,credited,Scholarship credited to the student account.,received
+UTR2026S001251,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001751,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000431,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S001391,IGNWPS-2023,B-0009,Kanta Bai,6677,300,300,State Bank of India,5566,5566,Kanta Bai,5566,Kanta Bai,2026-04-01,credited,Widow pension credited.,received
+UTR2026S000798,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000894,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S001826,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000302,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S001607,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S001178,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000834,MGNREGA-2023,B-0012,Deepak Verma,3434,22100,22100,Bank of Baroda,8899,8899,Deepak Verma,8899,Deepak Verma,2026-03-30,credited,Full wage payment credited.,received
+UTR2026S000761,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S001326,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,2000,State Bank of India,7788,7788,Ramesh Yadav,7788,Ramesh Yadav,2026-03-12,credited,Full instalment credited.,received
+UTR2026S000467,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000888,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001121,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000838,MGNREGA-2023,B-0003,Mohan Lal,7712,6000,6000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-06-30,credited,Wages credited in full.,received
+UTR2026S000202,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000027,IGNOAPS-2023,B-0006,Shanti Bai,5566,200,200,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-04-01,credited,Pension credited on time.,received
+UTR2026S000468,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S000201,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-03-12,credited,Full instalment credited to the beneficiary account.,received
+UTR2026S000922,PMKISAN-2023,B-0001,Ravi Kumar,4821,2000,2000,State Bank of India,1122,1122,Ravi Kumar,1122,Ravi Kumar,2026-07-05,credited,Second instalment credited.,received
+UTR2026S000908,PMJAY-2023,B-0006,Shanti Bai,5566,500000,500000,Punjab National Bank,3344,3344,Shanti Bai,3344,Shanti Bai,2026-01-01,credited,"Annual health-cover entitlement available (notional, not cash).",received
+UTR2026S001475,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001950,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000456,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001810,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000916,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000213,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001856,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001153,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001650,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000973,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000035,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000590,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001473,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001816,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001333,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001985,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000595,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001425,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000885,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001453,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000065,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000616,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000365,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001395,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000290,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000913,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001495,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000195,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000615,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000375,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000130,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000690,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000585,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000405,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001656,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001093,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001605,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000530,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001590,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000575,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001056,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000505,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000196,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001536,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000270,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000233,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001365,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000730,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000605,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001476,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001313,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001315,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000865,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000535,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000773,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001633,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000210,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000216,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001873,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000955,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000990,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000275,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000225,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000433,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001250,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000875,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001595,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001396,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001076,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000716,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001035,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000415,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000090,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000136,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001433,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001636,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000436,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001116,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000345,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000750,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001175,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001470,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001530,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000695,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000753,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001710,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001373,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001135,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000016,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000230,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001795,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000525,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001485,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001050,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000053,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001736,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000795,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001995,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001956,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000810,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001430,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001125,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001345,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001876,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000316,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000096,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001316,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000115,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001336,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000930,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000953,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000116,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000413,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001465,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000755,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001195,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001785,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001573,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001096,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000565,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001310,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000030,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000785,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000396,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000353,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001105,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001613,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001085,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000285,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001875,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000025,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000533,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000816,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001290,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000655,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000793,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001295,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000495,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001070,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001793,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001915,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001850,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000256,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001775,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000733,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001753,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001655,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001350,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000165,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001165,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000815,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001033,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000013,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001556,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001490,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000265,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001705,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001325,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001993,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001173,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001893,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000250,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000796,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000996,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001815,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001296,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000176,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001895,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001675,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001090,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000425,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001670,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001235,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001935,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000445,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000385,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000370,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000305,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001233,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000335,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000050,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001213,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001075,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000856,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000173,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000455,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000756,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001790,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000653,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001730,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000450,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000095,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000770,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001193,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000295,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000705,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001690,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001456,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000073,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000635,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001405,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000555,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001150,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001845,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000735,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000645,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001016,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S001505,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001095,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000693,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001190,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001455,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000975,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001645,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000713,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001853,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000350,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001796,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000805,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000485,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000076,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000156,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000673,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000945,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001265,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S001610,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000736,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000015,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000470,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S000536,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000936,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000453,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000870,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001416,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000105,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000893,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S001596,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000610,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001496,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000133,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000036,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000510,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001745,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000670,PMS-SC-2023,B-0008,Neha Kumari,4455,13500,13500,UCO Bank,2299,9999,Agent XYZ Enterprises,2299,Neha Kumari,2026-02-15,diverted,Scholarship amount debited to an unrelated collection account.,diverted
+UTR2026S001545,PMAYG-2023,B-0004,Geeta Kumari,1890,120000,120000,Bank of India,6611,9999,Agent XYZ Enterprises,6611,Geeta Kumari,2026-01-18,diverted,Funds flagged to a third-party account unrelated to the beneficiary.,diverted
+UTR2026S000813,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000676,IGNDPS-2023,B-0010,Raju Prasad,1223,300,300,Allahabad Bank,4410,9999,Agent XYZ Enterprises,4410,Raju Prasad,2026-05-01,diverted,Disability pension siphoned to a third-party account.,diverted
+UTR2026S000395,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S001255,IGNOAPS-2023,B-0002,Sita Devi,3390,200,200,Punjab National Bank,2087,9999,Agent XYZ Enterprises,2087,Sita Devi,2026-05-01,diverted,Current-month pension routed to a mule account.,diverted
+UTR2026S000833,PMAYG-2023,B-0011,Laxmi Devi,8080,120000,120000,Punjab National Bank,7712,4444,Laxmi Devi,7712,Laxmi Devi,2026-01-18,diverted,Credited to a different account number held under a similar name (identity misuse).,diverted
+UTR2026S000839,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001319,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000819,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001379,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000779,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001259,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000359,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000219,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001559,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000119,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001679,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001359,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001719,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001839,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000799,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000879,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000279,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001859,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000999,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001199,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001159,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001819,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001499,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001239,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000899,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000439,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000519,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001279,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001879,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000399,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000979,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000299,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000739,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001579,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000659,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000479,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000579,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001899,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000099,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001119,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000679,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001799,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001059,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000079,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001639,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001919,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001079,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000419,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000759,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S001999,NSP-PREMATRIC-2023,B-0007,Pooja Sharma,9901,3500,0,Bank of Maharashtra,9012,,,9012,Pooja Sharma,2026-07-01,failed,Bank returned the credit (account dormant); amount reverted to the scheme.,failed
+UTR2026S000672,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000492,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000812,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001812,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001683,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001963,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000623,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001292,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000003,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000572,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000772,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001943,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000703,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001932,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000103,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000660,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001572,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001520,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001320,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001383,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001000,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001900,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001340,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000112,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000472,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001800,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000792,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001752,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001600,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001103,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001843,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001823,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001992,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001560,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000303,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001463,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001820,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001243,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001772,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001743,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001192,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000512,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001780,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000620,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000612,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001923,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000432,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000700,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000040,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001640,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000800,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000563,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001852,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000412,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000840,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000923,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000992,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001172,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001912,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001120,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000883,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000023,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000252,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001032,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000260,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001512,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000403,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000060,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001392,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000803,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001260,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001112,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000943,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001623,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001423,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000400,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000423,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001872,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001432,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000892,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001043,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000152,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000172,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000220,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001332,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000752,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001003,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000932,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000552,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000940,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001632,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000163,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001352,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001343,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001580,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000543,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001880,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000063,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000820,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000663,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000283,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001763,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001832,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000640,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001583,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001980,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000920,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000452,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000843,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000503,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000763,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000212,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001803,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001732,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001163,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001092,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001603,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001143,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000863,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001920,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001592,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001523,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001372,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000280,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000823,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000020,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000343,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001240,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001283,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S001180,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000692,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001612,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000540,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000132,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000783,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000032,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000743,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000072,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001080,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000123,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000603,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000860,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001972,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000912,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000652,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000223,IGNOAPS-2023,B-0002,Sita Devi,3390,200,0,Punjab National Bank,2087,,,2087,Sita Devi,2026-04-01,not_credited,Sanction order issued but no corresponding bank credit advice found.,needs_info
+UTR2026S000300,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S001140,PMKISAN-2023,B-0005,Ramesh Yadav,2234,2000,0,State Bank of India,7788,,,7788,Ramesh Yadav,2026-07-05,not_credited,Second instalment shown as paid but absent from the passbook.,needs_info
+UTR2026S000852,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S001252,IGNDPS-2023,B-0010,Raju Prasad,1223,300,0,Allahabad Bank,4410,,,4410,Raju Prasad,2026-04-01,not_credited,Disability pension not reflected in the beneficiary passbook.,needs_info
+UTR2026S000764,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001237,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000377,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000904,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000837,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001617,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000084,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001557,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001177,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000144,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001477,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001517,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001324,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000584,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001624,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000457,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000717,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000697,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001724,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000224,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000437,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000164,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001957,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000244,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001824,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000057,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000624,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000564,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001457,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001397,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001937,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001277,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001537,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000524,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000684,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000804,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000637,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000017,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001264,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001217,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000317,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001097,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001364,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000297,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001464,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001157,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000264,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000517,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000784,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001637,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001564,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001037,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000744,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001104,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000077,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000277,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001484,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001964,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001444,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001584,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001504,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000884,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001064,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001284,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000024,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000817,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000004,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001404,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001077,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000737,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001837,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001164,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001884,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001357,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000957,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001797,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000124,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000404,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001904,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001664,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001764,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001017,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001864,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000304,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001704,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001224,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000504,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001377,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001317,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000037,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000444,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001997,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000284,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001417,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000557,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000184,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S000657,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S001597,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial
+UTR2026S000344,MGNREGA-2023,B-0003,Mohan Lal,7712,8000,5000,Bank of Baroda,5540,5540,Mohan Lal,5540,Mohan Lal,2026-02-20,partial,Wage list approved for 8000 but only 5000 credited.,partial
+UTR2026S001197,PMS-SC-2023,B-0008,Neha Kumari,4455,7500,3000,UCO Bank,2299,2299,Neha Kumari,2299,Neha Kumari,2026-06-15,partial,Only part of the maintenance allowance credited.,partial

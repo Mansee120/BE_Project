@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dataset Used</title>
+<style>
+  body { font-family: "Times New Roman", serif; margin: 40px 50px; font-size: 12pt; line-height: 1.5; }
+  h1 { text-align: center; font-size: 16pt; font-weight: bold; text-decoration: underline; margin-bottom: 25px; }
+  p { text-align: justify; margin: 12px 0; }
+  ul { margin: 12px 0 12px 25px; }
+  li { margin: 10px 0; text-align: justify; }
+  .split { margin-top: 18px; }
+  .note { margin-top: 18px; text-align: justify; }
+</style>
+</head>
+<body>
+  <h1>4. DATASET USED</h1>
+
+  <p>Since no existing benchmark covers Indian welfare schemes for eligibility, entitlement, document verification, appeal routing and DBT grievance tracing, we created our own custom dataset <b>YojanaBench</b> by referring to the official scheme guidelines from <b>myScheme.gov.in</b>.</p>
+
+  <ul>
+    <li><b>Scheme Corpus</b> – Welfare schemes were structured into eligibility clauses, entitlement rules, required documents and appeal hierarchy to form the rule-based knowledge base.</li>
+    <li><b>YojanaBench QA Benchmark</b> – Question–answer pairs covering <i>Eligibility, Entitlement, Documents</i> and <i>Appeal</i> were prepared. A portion was hand-authored directly from scheme guidelines, while the rest were rule-derived by modifying applicant details to cover boundary, edge and counterfactual cases. Each pair includes a ground-truth verdict, evidence clause IDs, expected entitlement value and a reference answer.</li>
+    <li><b>Applicant Test Cases</b> – Realistic applicant profiles with details such as age, gender, category, income, family size, residence and submitted documents were created to test the complete multi-agent audit pipeline.</li>
+    <li><b>DBT &amp; Beneficiary Data</b> – Beneficiary and DBT transaction records were used to simulate real-life <i>"Money Never Arrived"</i> grievance cases such as amount not credited, partial payment, amount diverted to a different account, failed transactions and mule-ring detection.</li>
+  </ul>
+
+  <p class="split"><b>Dataset Split:</b> The prepared dataset was divided into <b>Training</b> and <b>Testing</b> sets. We used the <b>training dataset</b> to train the individual AI agents, while the <b>testing dataset</b> was used to evaluate their performance and check the accuracy of the system.</p>
+
+  <p><b>Usage:</b> The dataset is used for <b>rule-grounding, rule execution, training and testing of individual AI agents, independent verification and performance evaluation</b> of the system.</p>
+
+  <p class="note"><b>Note:</b> Since <b>YojanaBench</b> is a <b>deterministic rule-based multi-agent system</b>, the dataset is not used to train a single large model. Instead, it is used to train and test each individual agent separately to ensure correct reasoning and decision-making.</p>
+</body>
+</html>
